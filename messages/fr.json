@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "Passage — deux villes, un départ",
+    "description": "Comparez le coût de la vie, le salaire net et les démarches entre deux villes, au bon découpage administratif."
+  },
+  "brand": "Passage",
+  "tagline": "Deux villes. Le coût, le net, et ce qu'il reste à faire.",
+  "locale": { "fr": "FR", "en": "EN" },
+  "examples": {
+    "kicker": "Trajets d'exemple",
+    "use": "Charger ce trajet"
+  },
+  "places": {
+    "kicker": "01 — Lieux",
+    "title": "D'où, et vers où",
+    "origin": "Origine",
+    "destination": "Destination",
+    "search": "Chercher une ville",
+    "searchPlaceholder": "Montréal, Dubaï, San José…",
+    "country": "Pays",
+    "division": "Division",
+    "city": "Ville",
+    "noCity": "Aucune ville semée pour cette division. Ajoutez-en une dans le fichier du pays, sous data/locations.",
+    "partial": "Liste partielle",
+    "emptyOption": "Choisir",
+    "metro": "Région"
+  },
+  "money": {
+    "kicker": "03 — Salaire net",
+    "title": "Ce qui reste après l'impôt",
+    "gross": "Salaire brut annuel à l'origine",
+    "offerToggle": "J'ai une offre libellée à destination",
+    "offer": "Brut annuel de l'offre",
+    "takeHome": "Net annuel",
+    "monthly": "Net mensuel",
+    "effective": "Taux effectif",
+    "grossRow": "Brut",
+    "incomeTax": "Impôt",
+    "social": "Cotisations",
+    "details": "Détail du calcul",
+    "taxable": "Revenu imposable",
+    "deduction": "Déduction",
+    "credit": "Crédit",
+    "needCities": "Choisissez deux villes pour lancer le calcul.",
+    "needSalary": "Indiquez un brut annuel pour voir le net. Le panier de dépenses, plus bas, n'attend pas le salaire.",
+    "incomplete": "Il manque un échelon d'impôt. Le net affiché est trop haut tant que ce fichier n'existe pas.",
+    "rate": "1 {from} = {rate} {to}",
+    "asOf": "Taux du {date}",
+    "live": "Taux du jour",
+    "cache": "Taux en cache",
+    "fallback": "Taux de secours",
+    "identity": "Même devise",
+    "converted": "Le brut à destination est le brut d'origine converti.",
+    "offerUsed": "Le brut à destination est l'offre saisie, pas une conversion.",
+    "limitations": "Ce que le modèle laisse de côté",
+    "none": "Pas d'impôt sur le revenu à cet échelon",
+    "filing": "Personne seule · revenu d'emploi · {year}"
+  },
+  "col": {
+    "kicker": "04 — Coût de la vie",
+    "title": "Le panier, poste par poste",
+    "typical": "1 chambre, loyer typique",
+    "asking": "1 chambre, loyer demandé",
+    "three": "3 chambres, loyer typique",
+    "line": "Poste",
+    "origin": "Origine",
+    "destination": "Destination",
+    "delta": "Écart en {currency}",
+    "sampleWarn": "Au moins une ligne est un exemple. Elle est marquée, et elle ne doit pas être lue comme une mesure.",
+    "mismatch": "Les paniers n'ont pas les mêmes postes. L'écart ne porte que sur les lignes présentes des deux côtés.",
+    "noSnapshot": "Pas encore de panier pour cette ville.",
+    "missingItem": "Ce loyer n'est pas dans le panier.",
+    "rentShare": "Le loyer choisi représente {share} du net mensuel.",
+    "known": "Panier connu",
+    "sources": "Sources",
+    "asOf": "Au {date}",
+    "add": "Pour l'ajouter : copiez data/col/_template.json vers data/col/{city}.json."
+  },
+  "move": {
+    "kicker": "02 — Départ",
+    "title": "Compte à rebours",
+    "date": "Date du déménagement",
+    "days": "{count} jours",
+    "weeks": "{count} semaines",
+    "past": "Parti depuis {count} jours",
+    "empty": "Choisissez une date. Le compte à rebours et la liste s'en servent comme repère, pas comme un calendrier de visa.",
+    "phaseLater": "Encore loin. Les pièces d'identité et le statut d'entrée peuvent attendre une vérification, pas une improvisation.",
+    "phaseQuarter": "Le trimestre est là. Logement, argent et couverture santé méritent une date.",
+    "phaseMonth": "Le mois est là. Ce qui n'est pas réservé maintenant se fera dans la précipitation.",
+    "phaseWeek": "La semaine est là. Copies, clés, et le numéro d'urgence.",
+    "phaseDone": "La date est passée. La liste sert encore pour ce qui n'est pas coché."
+  },
+  "check": {
+    "kicker": "05 — Démarches",
+    "title": "Liste adaptée à la destination",
+    "progress": "{done} sur {total}",
+    "empty": "La liste apparaît quand l'origine et la destination sont choisies.",
+    "adapted": "Liste pour un départ de {origin} vers {destination}.",
+    "categories": {
+      "documents": "Documents",
+      "status": "Statut et visa",
+      "housing": "Logement",
+      "money": "Argent",
+      "health": "Santé",
+      "admin": "Démarches",
+      "arrival": "Arrivée",
+      "work": "Travail"
+    }
+  },
+  "gaps": {
+    "no_country_rules": "Pas de règles d'impôt pour {country} en {year}. Ajoutez un fichier dans data/tax/{year}/.",
+    "no_division_rules": "Pas de règles pour {division} ({country}) en {year}. Le net ignore cet échelon et il est donc trop haut.",
+    "no_col": "Pas de panier de coût pour {city}.",
+    "no_col_item": "Le poste {item} manque pour {city}."
+  },
+  "quality": {
+    "official": "Officiel",
+    "official_rounded": "Officiel, arrondi",
+    "published_secondary": "Source secondaire",
+    "sample": "Exemple",
+    "simplified": "Simplifié"
+  },
+  "footer": {
+    "disclaimer": "Passage est un outil de planification. Ce n'est pas un avis fiscal, juridique ou d'immigration. Les lignes marquées « exemple » ou « simplifié » ne sont pas des mesures officielles.",
+    "local": "Le trajet reste sur cet ordinateur.",
+    "extension": "Un suivi de candidatures séparé peut lire ce trajet. Le contrat est dans le README."
+  },
+  "states": {
+    "loading": "Chargement des lieux…",
+    "error": "Le calcul n'a pas abouti.",
+    "retry": "Réessayer",
+    "saved": "Enregistré sur cet ordinateur",
+    "calculating": "Calcul…",
+    "reset": "Effacer le trajet"
+  },
+  "sameCity": "Même ville des deux côtés. L'écart de change est nul si la devise l'est aussi."
+}

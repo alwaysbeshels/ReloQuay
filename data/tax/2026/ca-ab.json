@@ -1,0 +1,65 @@
+{
+  "id": "ca-ab-2026",
+  "taxYear": 2026,
+  "countryCode": "CA",
+  "divisionCode": "AB",
+  "currency": "CAD",
+  "name": { "en": "Alberta income tax", "fr": "Impôt de l'Alberta" },
+  "sources": [
+    {
+      "title": "CRA — Alberta income tax rates for 2026",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "retrieved": "2026-11-29",
+      "publisher": "Canada Revenue Agency"
+    },
+    {
+      "title": "CRA — T4127 other rates and amounts, 2026 (Alberta basic amount $22,769)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "retrieved": "2026-11-29",
+      "publisher": "Canada Revenue Agency"
+    }
+  ],
+  "notes": {
+    "en": "Alberta brackets for 2026. The basic personal amount of $22,769 is credited at 8%.",
+    "fr": "Tranches de l'Alberta pour 2026. Le montant personnel de base de 22 769 $ est crédité à 8 %."
+  },
+  "limitations": {
+    "en": "Basic personal amount, CPP and EI credits only. No Alberta child and family benefit.",
+    "fr": "Montant personnel de base et crédits pour le RPC et l'AE seulement. Pas de prestation pour la famille et les enfants."
+  },
+  "profiles": {
+    "single": {
+      "brackets": [
+        { "upTo": 61200, "rate": 0.08 },
+        { "upTo": 154259, "rate": 0.1 },
+        { "upTo": 185111, "rate": 0.12 },
+        { "upTo": 246813, "rate": 0.13 },
+        { "upTo": 370220, "rate": 0.14 },
+        { "upTo": null, "rate": 0.15 }
+      ],
+      "credits": [
+        {
+          "id": "bpa",
+          "type": "fixed_base",
+          "label": { "en": "Basic personal amount", "fr": "Montant personnel de base" },
+          "base": 22769,
+          "rate": 0.08
+        },
+        {
+          "id": "pension-credit",
+          "type": "tagged_contributions",
+          "label": { "en": "Credit on base CPP", "fr": "Crédit sur la cotisation de base au RPC" },
+          "tag": "pension_base",
+          "rate": 0.08
+        },
+        {
+          "id": "ei-credit",
+          "type": "tagged_contributions",
+          "label": { "en": "Credit on EI premiums", "fr": "Crédit sur les cotisations d'assurance-emploi" },
+          "tag": "employment_insurance",
+          "rate": 0.08
+        }
+      ]
+    }
+  }
+}

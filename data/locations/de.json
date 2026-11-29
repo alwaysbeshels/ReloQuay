@@ -1,0 +1,254 @@
+{
+  "code": "DE",
+  "iso3": "DEU",
+  "name": {
+    "en": "Germany",
+    "fr": "Allemagne"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Land",
+    "fr": "Land"
+  },
+  "divisionCoverage": "complete",
+  "coverageNote": {
+    "en": "All Länder are listed. A handful of cities are seeded.",
+    "fr": "Tous les Länder sont listés. Quelques villes sont semées."
+  },
+  "divisions": [
+    {
+      "code": "BW",
+      "iso": "DE-BW",
+      "name": {
+        "en": "Baden-Württemberg",
+        "fr": "Bade-Wurtemberg"
+      },
+      "type": "land",
+      "cities": []
+    },
+    {
+      "code": "BY",
+      "iso": "DE-BY",
+      "name": {
+        "en": "Bavaria",
+        "fr": "Bavière"
+      },
+      "type": "land",
+      "cities": [
+        {
+          "id": "de-by-munich",
+          "name": {
+            "en": "Munich",
+            "fr": "Munich"
+          },
+          "aliases": [
+            "Munich",
+            "München"
+          ],
+          "metro": null,
+          "lat": 48.1351,
+          "lon": 11.582
+        }
+      ]
+    },
+    {
+      "code": "BE",
+      "iso": "DE-BE",
+      "name": {
+        "en": "Berlin",
+        "fr": "Berlin"
+      },
+      "type": "land",
+      "cities": [
+        {
+          "id": "de-be-berlin",
+          "name": {
+            "en": "Berlin",
+            "fr": "Berlin"
+          },
+          "aliases": [
+            "Berlin"
+          ],
+          "metro": null,
+          "lat": 52.52,
+          "lon": 13.405
+        }
+      ]
+    },
+    {
+      "code": "BB",
+      "iso": "DE-BB",
+      "name": {
+        "en": "Brandenburg",
+        "fr": "Brandebourg"
+      },
+      "type": "land",
+      "cities": []
+    },
+    {
+      "code": "HB",
+      "iso": "DE-HB",
+      "name": {
+        "en": "Bremen",
+        "fr": "Brême"
+      },
+      "type": "land",
+      "cities": []
+    },
+    {
+      "code": "HH",
+      "iso": "DE-HH",
+      "name": {
+        "en": "Hamburg",
+        "fr": "Hambourg"
+      },
+      "type": "land",
+      "cities": [
+        {
+          "id": "de-hh-hamburg",
+          "name": {
+            "en": "Hamburg",
+            "fr": "Hambourg"
+          },
+          "aliases": [
+            "Hamburg",
+            "Hambourg"
+          ],
+          "metro": null,
+          "lat": 53.5511,
+          "lon": 9.9937
+        }
+      ]
+    },
+    {
+      "code": "HE",
+      "iso": "DE-HE",
+      "name": {
+        "en": "Hesse",
+        "fr": "Hesse"
+      },
+      "type": "land",
+      "cities": [
+        {
+          "id": "de-he-frankfurt",
+          "name": {
+            "en": "Frankfurt",
+            "fr": "Francfort"
+          },
+          "aliases": [
+            "Frankfurt",
+            "Francfort"
+          ],
+          "metro": null,
+          "lat": 50.1109,
+          "lon": 8.6821
+        }
+      ]
+    },
+    {
+      "code": "MV",
+      "iso": "DE-MV",
+      "name": {
+        "en": "Mecklenburg-Vorpommern",
+        "fr": "Mecklembourg-Poméranie-Occidentale"
+      },
+      "type": "land",
+      "cities": []
+    },
+    {
+      "code": "NI",
+      "iso": "DE-NI",
+      "name": {
+        "en": "Lower Saxony",
+        "fr": "Basse-Saxe"
+      },
+      "type": "land",
+      "cities": []
+    },
+    {
+      "code": "NW",
+      "iso": "DE-NW",
+      "name": {
+        "en": "North Rhine-Westphalia",
+        "fr": "Rhénanie-du-Nord-Westphalie"
+      },
+      "type": "land",
+      "cities": [
+        {
+          "id": "de-nw-cologne",
+          "name": {
+            "en": "Cologne",
+            "fr": "Cologne"
+          },
+          "aliases": [
+            "Cologne",
+            "Köln"
+          ],
+          "metro": null,
+          "lat": 50.9375,
+          "lon": 6.9603
+        }
+      ]
+    },
+    {
+      "code": "RP",
+      "iso": "DE-RP",
+      "name": {
+        "en": "Rhineland-Palatinate",
+        "fr": "Rhénanie-Palatinat"
+      },
+      "type": "land",
+      "cities": []
+    },
+    {
+      "code": "SL",
+      "iso": "DE-SL",
+      "name": {
+        "en": "Saarland",
+        "fr": "Sarre"
+      },
+      "type": "land",
+      "cities": []
+    },
+    {
+      "code": "SN",
+      "iso": "DE-SN",
+      "name": {
+        "en": "Saxony",
+        "fr": "Saxe"
+      },
+      "type": "land",
+      "cities": []
+    },
+    {
+      "code": "ST",
+      "iso": "DE-ST",
+      "name": {
+        "en": "Saxony-Anhalt",
+        "fr": "Saxe-Anhalt"
+      },
+      "type": "land",
+      "cities": []
+    },
+    {
+      "code": "SH",
+      "iso": "DE-SH",
+      "name": {
+        "en": "Schleswig-Holstein",
+        "fr": "Schleswig-Holstein"
+      },
+      "type": "land",
+      "cities": []
+    },
+    {
+      "code": "TH",
+      "iso": "DE-TH",
+      "name": {
+        "en": "Thuringia",
+        "fr": "Thuringe"
+      },
+      "type": "land",
+      "cities": []
+    }
+  ]
+}

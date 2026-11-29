@@ -1,0 +1,66 @@
+{
+  "id": "ca-bc-2026",
+  "taxYear": 2026,
+  "countryCode": "CA",
+  "divisionCode": "BC",
+  "currency": "CAD",
+  "name": { "en": "British Columbia income tax", "fr": "Impôt de la Colombie-Britannique" },
+  "sources": [
+    {
+      "title": "CRA — British Columbia income tax rates for 2026",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "retrieved": "2026-11-29",
+      "publisher": "Canada Revenue Agency"
+    },
+    {
+      "title": "CRA — T4127 other rates and amounts, 2026 (BC basic amount $13,216)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "retrieved": "2026-11-29",
+      "publisher": "Canada Revenue Agency"
+    }
+  ],
+  "notes": {
+    "en": "British Columbia brackets for 2026 and the basic personal amount of $13,216, credited at the 5.6% first-bracket rate.",
+    "fr": "Tranches de la Colombie-Britannique pour 2026 et montant personnel de base de 13 216 $, crédité au taux de 5,6 % de la première tranche."
+  },
+  "limitations": {
+    "en": "The BC tax reduction is not modelled, so low incomes are overtaxed in this estimate. No BC climate action tax credit.",
+    "fr": "La réduction d'impôt de la Colombie-Britannique n'est pas modélisée : les revenus modestes sont donc trop imposés dans cette estimation. Pas de crédit d'action pour le climat."
+  },
+  "profiles": {
+    "single": {
+      "brackets": [
+        { "upTo": 50363, "rate": 0.056 },
+        { "upTo": 100728, "rate": 0.077 },
+        { "upTo": 115648, "rate": 0.105 },
+        { "upTo": 140430, "rate": 0.1229 },
+        { "upTo": 190405, "rate": 0.147 },
+        { "upTo": 265545, "rate": 0.168 },
+        { "upTo": null, "rate": 0.205 }
+      ],
+      "credits": [
+        {
+          "id": "bpa",
+          "type": "fixed_base",
+          "label": { "en": "Basic personal amount", "fr": "Montant personnel de base" },
+          "base": 13216,
+          "rate": 0.056
+        },
+        {
+          "id": "pension-credit",
+          "type": "tagged_contributions",
+          "label": { "en": "Credit on base CPP", "fr": "Crédit sur la cotisation de base au RPC" },
+          "tag": "pension_base",
+          "rate": 0.056
+        },
+        {
+          "id": "ei-credit",
+          "type": "tagged_contributions",
+          "label": { "en": "Credit on EI premiums", "fr": "Crédit sur les cotisations d'assurance-emploi" },
+          "tag": "employment_insurance",
+          "rate": 0.056
+        }
+      ]
+    }
+  }
+}

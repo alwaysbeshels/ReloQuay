@@ -1,0 +1,44 @@
+{
+  "code": "IE",
+  "iso3": "IRL",
+  "name": {
+    "en": "Ireland",
+    "fr": "Irlande"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "County",
+    "fr": "Comté"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "County Dublin is the seeded first-level division.",
+    "fr": "Le comté de Dublin est le premier niveau semé."
+  },
+  "divisions": [
+    {
+      "code": "D",
+      "iso": "IE-D",
+      "name": {
+        "en": "County Dublin",
+        "fr": "Comté de Dublin"
+      },
+      "type": "county",
+      "cities": [
+        {
+          "id": "ie-d-dublin",
+          "name": {
+            "en": "Dublin",
+            "fr": "Dublin"
+          },
+          "aliases": [
+            "Dublin"
+          ],
+          "metro": null,
+          "lat": 53.3498,
+          "lon": -6.2603
+        }
+      ]
+    }
+  ]
+}

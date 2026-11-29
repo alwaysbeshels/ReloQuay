@@ -1,0 +1,287 @@
+{
+  "code": "FR",
+  "iso3": "FRA",
+  "name": {
+    "en": "France",
+    "fr": "France"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Region",
+    "fr": "Région"
+  },
+  "divisionCoverage": "complete",
+  "coverageNote": {
+    "en": "The first level used here is the region, the division people actually move between. Income tax is national.",
+    "fr": "Le premier niveau retenu ici est la région, le découpage dans lequel on se relocalise. L'impôt sur le revenu est national."
+  },
+  "divisions": [
+    {
+      "code": "IDF",
+      "iso": "FR-IDF",
+      "name": {
+        "en": "Île-de-France",
+        "fr": "Île-de-France"
+      },
+      "type": "region",
+      "cities": [
+        {
+          "id": "fr-idf-paris",
+          "name": {
+            "en": "Paris",
+            "fr": "Paris"
+          },
+          "aliases": [
+            "Paris"
+          ],
+          "metro": {
+            "en": "Île-de-France",
+            "fr": "Île-de-France"
+          },
+          "lat": 48.8566,
+          "lon": 2.3522
+        }
+      ]
+    },
+    {
+      "code": "ARA",
+      "iso": "FR-ARA",
+      "name": {
+        "en": "Auvergne-Rhône-Alpes",
+        "fr": "Auvergne-Rhône-Alpes"
+      },
+      "type": "region",
+      "cities": [
+        {
+          "id": "fr-ara-lyon",
+          "name": {
+            "en": "Lyon",
+            "fr": "Lyon"
+          },
+          "aliases": [
+            "Lyon"
+          ],
+          "metro": null,
+          "lat": 45.764,
+          "lon": 4.8357
+        }
+      ]
+    },
+    {
+      "code": "BFC",
+      "iso": "FR-BFC",
+      "name": {
+        "en": "Bourgogne-Franche-Comté",
+        "fr": "Bourgogne-Franche-Comté"
+      },
+      "type": "region",
+      "cities": []
+    },
+    {
+      "code": "BRE",
+      "iso": "FR-BRE",
+      "name": {
+        "en": "Brittany",
+        "fr": "Bretagne"
+      },
+      "type": "region",
+      "cities": []
+    },
+    {
+      "code": "CVL",
+      "iso": "FR-CVL",
+      "name": {
+        "en": "Centre-Val de Loire",
+        "fr": "Centre-Val de Loire"
+      },
+      "type": "region",
+      "cities": []
+    },
+    {
+      "code": "COR",
+      "iso": "FR-COR",
+      "name": {
+        "en": "Corsica",
+        "fr": "Corse"
+      },
+      "type": "region",
+      "cities": []
+    },
+    {
+      "code": "GES",
+      "iso": "FR-GES",
+      "name": {
+        "en": "Grand Est",
+        "fr": "Grand Est"
+      },
+      "type": "region",
+      "cities": []
+    },
+    {
+      "code": "HDF",
+      "iso": "FR-HDF",
+      "name": {
+        "en": "Hauts-de-France",
+        "fr": "Hauts-de-France"
+      },
+      "type": "region",
+      "cities": [
+        {
+          "id": "fr-hdf-lille",
+          "name": {
+            "en": "Lille",
+            "fr": "Lille"
+          },
+          "aliases": [
+            "Lille"
+          ],
+          "metro": null,
+          "lat": 50.6292,
+          "lon": 3.0573
+        }
+      ]
+    },
+    {
+      "code": "NOR",
+      "iso": "FR-NOR",
+      "name": {
+        "en": "Normandy",
+        "fr": "Normandie"
+      },
+      "type": "region",
+      "cities": []
+    },
+    {
+      "code": "NAQ",
+      "iso": "FR-NAQ",
+      "name": {
+        "en": "Nouvelle-Aquitaine",
+        "fr": "Nouvelle-Aquitaine"
+      },
+      "type": "region",
+      "cities": [
+        {
+          "id": "fr-naq-bordeaux",
+          "name": {
+            "en": "Bordeaux",
+            "fr": "Bordeaux"
+          },
+          "aliases": [
+            "Bordeaux"
+          ],
+          "metro": null,
+          "lat": 44.8378,
+          "lon": -0.5792
+        }
+      ]
+    },
+    {
+      "code": "OCC",
+      "iso": "FR-OCC",
+      "name": {
+        "en": "Occitanie",
+        "fr": "Occitanie"
+      },
+      "type": "region",
+      "cities": [
+        {
+          "id": "fr-occ-toulouse",
+          "name": {
+            "en": "Toulouse",
+            "fr": "Toulouse"
+          },
+          "aliases": [
+            "Toulouse"
+          ],
+          "metro": null,
+          "lat": 43.6047,
+          "lon": 1.4442
+        }
+      ]
+    },
+    {
+      "code": "PDL",
+      "iso": "FR-PDL",
+      "name": {
+        "en": "Pays de la Loire",
+        "fr": "Pays de la Loire"
+      },
+      "type": "region",
+      "cities": []
+    },
+    {
+      "code": "PAC",
+      "iso": "FR-PAC",
+      "name": {
+        "en": "Provence-Alpes-Côte d'Azur",
+        "fr": "Provence-Alpes-Côte d'Azur"
+      },
+      "type": "region",
+      "cities": [
+        {
+          "id": "fr-pac-marseille",
+          "name": {
+            "en": "Marseille",
+            "fr": "Marseille"
+          },
+          "aliases": [
+            "Marseille"
+          ],
+          "metro": null,
+          "lat": 43.2965,
+          "lon": 5.3698
+        }
+      ]
+    },
+    {
+      "code": "GUA",
+      "iso": "FR-GUA",
+      "name": {
+        "en": "Guadeloupe",
+        "fr": "Guadeloupe"
+      },
+      "type": "region",
+      "cities": []
+    },
+    {
+      "code": "MTQ",
+      "iso": "FR-MTQ",
+      "name": {
+        "en": "Martinique",
+        "fr": "Martinique"
+      },
+      "type": "region",
+      "cities": []
+    },
+    {
+      "code": "GUF",
+      "iso": "FR-GUF",
+      "name": {
+        "en": "French Guiana",
+        "fr": "Guyane"
+      },
+      "type": "region",
+      "cities": []
+    },
+    {
+      "code": "LRE",
+      "iso": "FR-LRE",
+      "name": {
+        "en": "Réunion",
+        "fr": "La Réunion"
+      },
+      "type": "region",
+      "cities": []
+    },
+    {
+      "code": "MAY",
+      "iso": "FR-MAY",
+      "name": {
+        "en": "Mayotte",
+        "fr": "Mayotte"
+      },
+      "type": "region",
+      "cities": []
+    }
+  ]
+}

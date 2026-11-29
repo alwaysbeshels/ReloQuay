@@ -1,0 +1,364 @@
+{
+  "items": [
+    {
+      "id": "budget",
+      "category": "money",
+      "when": { "always": true },
+      "title": { "en": "Set a moving budget and a cash buffer", "fr": "Fixer un budget de déménagement et une réserve" },
+      "detail": {
+        "en": "Deposit, first month, flights, and a month of overlap between two rents.",
+        "fr": "Dépôt, premier mois, billets, et un mois de chevauchement entre deux loyers."
+      }
+    },
+    {
+      "id": "inventory",
+      "category": "admin",
+      "when": { "always": true },
+      "title": { "en": "Decide what is shipped, sold, or stored", "fr": "Décider ce qui part, se vend ou se stocke" },
+      "detail": {
+        "en": "A short list beats a surprise invoice from the mover.",
+        "fr": "Une liste courte vaut mieux qu'une facture surprise du déménageur."
+      }
+    },
+    {
+      "id": "copies",
+      "category": "documents",
+      "when": { "always": true },
+      "title": { "en": "Scan identity, diplomas, and the employment letter", "fr": "Numériser l'identité, les diplômes et la lettre d'emploi" },
+      "detail": {
+        "en": "Keep a copy that does not live only on the laptop you are shipping.",
+        "fr": "Gardez une copie qui ne vit pas seulement sur l'ordinateur que vous expédiez."
+      }
+    },
+    {
+      "id": "notice",
+      "category": "housing",
+      "when": { "always": true },
+      "title": { "en": "Give notice on the current lease", "fr": "Donner le préavis du bail actuel" },
+      "detail": {
+        "en": "Check the notice period before you book the flight.",
+        "fr": "Vérifiez la durée du préavis avant de réserver le vol."
+      }
+    },
+    {
+      "id": "mail",
+      "category": "admin",
+      "when": { "always": true },
+      "title": { "en": "Redirect mail", "fr": "Faire suivre le courrier" },
+      "detail": {
+        "en": "Tax slips from the year you leave still need a real address.",
+        "fr": "Les feuillets fiscaux de l'année du départ ont encore besoin d'une vraie adresse."
+      }
+    },
+    {
+      "id": "address",
+      "category": "admin",
+      "when": { "always": true },
+      "title": { "en": "Update the address with the employer, the bank, and the tax office", "fr": "Mettre à jour l'adresse auprès de l'employeur, de la banque et du fisc" },
+      "detail": {
+        "en": "Do this in both places if the move crosses a border.",
+        "fr": "Faites-le des deux côtés si le déménagement traverse une frontière."
+      }
+    },
+    {
+      "id": "clinic",
+      "category": "arrival",
+      "when": { "always": true },
+      "title": { "en": "Save a clinic, a pharmacy, and the local emergency number", "fr": "Noter une clinique, une pharmacie et le numéro d'urgence" },
+      "detail": {
+        "en": "Before you need them.",
+        "fr": "Avant d'en avoir besoin."
+      }
+    },
+    {
+      "id": "passport",
+      "category": "documents",
+      "when": { "international": true },
+      "title": { "en": "Check the destination's passport-validity rule", "fr": "Vérifier la règle de validité du passeport à destination" },
+      "detail": {
+        "en": "Many countries want six months beyond the date you arrive. Confirm the rule that applies to you, including any visa you will use.",
+        "fr": "Beaucoup de pays demandent six mois au-delà de la date d'arrivée. Confirmez la règle qui vous concerne, y compris le visa que vous utiliserez."
+      }
+    },
+    {
+      "id": "status",
+      "category": "status",
+      "when": { "international": true },
+      "title": { "en": "Confirm the status that lets you live there, and work if you will work", "fr": "Confirmer le statut qui permet d'y vivre, et d'y travailler si vous travaillez" },
+      "detail": {
+        "en": "A tourist entry is not a work permit. This line is a reminder to check, not an immigration opinion.",
+        "fr": "Une entrée touristique n'est pas un permis de travail. Cette ligne est un rappel de vérifier, pas un avis d'immigration."
+      }
+    },
+    {
+      "id": "tax-exit",
+      "category": "money",
+      "when": { "international": true },
+      "title": { "en": "Ask an advisor about the tax residence you are leaving", "fr": "Demander à un conseiller la résidence fiscale que vous quittez" },
+      "detail": {
+        "en": "Leaving Canada can trigger departure tax. Leaving the United States can keep filing duties if you remain a citizen or a permanent resident. Passage does not compute either.",
+        "fr": "Quitter le Canada peut déclencher l'impôt de départ. Quitter les États-Unis peut maintenir des obligations de déclaration si vous restez citoyen ou résident permanent. Passage ne calcule ni l'un ni l'autre."
+      }
+    },
+    {
+      "id": "gap-cover",
+      "category": "health",
+      "when": { "international": true },
+      "title": { "en": "Cover the days between the two health systems", "fr": "Couvrir les jours entre les deux régimes de santé" },
+      "detail": {
+        "en": "Provincial coverage and a new employer plan rarely start the morning you land.",
+        "fr": "La couverture provinciale et le régime d'un nouvel employeur commencent rarement le matin de l'arrivée."
+      }
+    },
+    {
+      "id": "money-path",
+      "category": "money",
+      "when": { "international": true },
+      "title": { "en": "Choose how the first transfers will move", "fr": "Choisir comment passeront les premiers virements" },
+      "detail": {
+        "en": "Fees and the FX spread matter more than the mid-market rate on the dashboard.",
+        "fr": "Les frais et l'écart de change comptent plus que le taux médian affiché sur le tableau."
+      }
+    },
+    {
+      "id": "offer-letter",
+      "category": "work",
+      "when": { "always": true },
+      "title": { "en": "Keep the offer, the start date, and the salary next to this plan", "fr": "Garder l'offre, la date de début et le salaire à côté de ce plan" },
+      "detail": {
+        "en": "Keep the letter with this move. Passage does not track applications; a separate project can read the move.",
+        "fr": "Gardez la lettre avec ce trajet. Passage ne suit pas les candidatures ; un projet séparé peut lire le trajet."
+      }
+    },
+    {
+      "id": "licence-exchange",
+      "category": "admin",
+      "when": { "sameCountry": true, "divisionChange": true },
+      "title": { "en": "Exchange the driver's licence for the new division", "fr": "Échanger le permis de conduire pour la nouvelle division" },
+      "detail": {
+        "en": "Deadlines are often measured in weeks after you become a resident.",
+        "fr": "Les délais se comptent souvent en semaines après que vous devenez résident."
+      }
+    },
+    {
+      "id": "ca-health-switch",
+      "category": "health",
+      "when": { "sameCountry": true, "divisionChange": true, "destination": { "country": "CA" } },
+      "title": { "en": "Move provincial health coverage", "fr": "Transférer la couverture santé provinciale" },
+      "detail": {
+        "en": "The new province may apply a waiting period. Keep proof of coverage from the old one.",
+        "fr": "La nouvelle province peut appliquer un délai de carence. Gardez la preuve de couverture de l'ancienne."
+      }
+    },
+    {
+      "id": "ae-visa",
+      "category": "status",
+      "when": { "destination": { "country": "AE" } },
+      "title": { "en": "Residence visa and the medical fitness test", "fr": "Visa de résidence et examen médical" },
+      "detail": {
+        "en": "Employees are usually sponsored. The medical test is part of the residence process, not a substitute for a visa.",
+        "fr": "Les salariés sont en général parrainés. L'examen médical fait partie de la résidence, il ne remplace pas le visa."
+      }
+    },
+    {
+      "id": "ae-eid",
+      "category": "documents",
+      "when": { "destination": { "country": "AE" } },
+      "title": { "en": "Apply for the Emirates ID", "fr": "Demander l'Emirates ID" },
+      "detail": {
+        "en": "Banks, SIM cards, and many leases ask for it.",
+        "fr": "Les banques, les cartes SIM et beaucoup de baux le demandent."
+      }
+    },
+    {
+      "id": "ae-iloe",
+      "category": "money",
+      "when": { "destination": { "country": "AE" } },
+      "title": { "en": "Subscribe to ILOE unemployment insurance", "fr": "Souscrire à l'assurance chômage ILOE" },
+      "detail": {
+        "en": "The employee pays the premium. The basic package is at most AED 5 or AED 10 a month.",
+        "fr": "La personne salariée paie la prime. La formule de base est d'au plus 5 ou 10 AED par mois."
+      }
+    },
+    {
+      "id": "ae-bank",
+      "category": "money",
+      "when": { "destination": { "country": "AE" } },
+      "title": { "en": "Open a UAE account once the visa is stamped", "fr": "Ouvrir un compte aux Émirats une fois le visa tamponné" },
+      "detail": {
+        "en": "Salary transfer is often a condition of the account.",
+        "fr": "Le virement du salaire est souvent une condition du compte."
+      }
+    },
+    {
+      "id": "ae-licence",
+      "category": "admin",
+      "when": { "destination": { "country": "AE" } },
+      "title": { "en": "Convert the driving licence", "fr": "Convertir le permis de conduire" },
+      "detail": {
+        "en": "The emirate that issues the licence is the one where you are resident.",
+        "fr": "L'émirat qui délivre le permis est celui où vous résidez."
+      }
+    },
+    {
+      "id": "ae-du-ejari",
+      "category": "housing",
+      "when": { "destination": { "country": "AE", "division": "DU" } },
+      "title": { "en": "Register the tenancy on Ejari", "fr": "Enregistrer le bail à Ejari" },
+      "detail": {
+        "en": "Dubai tenancy registration. Utilities and some visas ask for the certificate.",
+        "fr": "Enregistrement du bail à Dubaï. Les services publics et certains visas demandent le certificat."
+      }
+    },
+    {
+      "id": "ae-du-dewa",
+      "category": "housing",
+      "when": { "destination": { "country": "AE", "division": "DU" } },
+      "title": { "en": "Put DEWA in your name", "fr": "Mettre DEWA à votre nom" },
+      "detail": {
+        "en": "Electricity and water for Dubai.",
+        "fr": "Électricité et eau à Dubaï."
+      }
+    },
+    {
+      "id": "ae-az-tawtheeq",
+      "category": "housing",
+      "when": { "destination": { "country": "AE", "division": "AZ" } },
+      "title": { "en": "Register the Abu Dhabi tenancy", "fr": "Enregistrer le bail d'Abou Dhabi" },
+      "detail": {
+        "en": "Abu Dhabi uses its own tenancy registration, not Dubai's Ejari.",
+        "fr": "Abou Dhabi a son propre enregistrement de bail, pas l'Ejari de Dubaï."
+      }
+    },
+    {
+      "id": "ae-az-addc",
+      "category": "housing",
+      "when": { "destination": { "country": "AE", "division": "AZ" } },
+      "title": { "en": "Open the Abu Dhabi utility account", "fr": "Ouvrir le compte de services publics d'Abou Dhabi" },
+      "detail": {
+        "en": "Electricity and water are not on the Dubai DEWA account.",
+        "fr": "L'électricité et l'eau ne passent pas par le compte DEWA de Dubaï."
+      }
+    },
+    {
+      "id": "us-ssn",
+      "category": "documents",
+      "when": { "destination": { "country": "US" } },
+      "title": { "en": "Apply for a Social Security number if you will work", "fr": "Demander un numéro de Social Security si vous travaillez" },
+      "detail": {
+        "en": "Payroll cannot run a normal withholding without it. A visa that does not allow work will not produce one.",
+        "fr": "La paie ne peut pas faire une retenue normale sans ce numéro. Un visa qui n'autorise pas le travail n'en donnera pas."
+      }
+    },
+    {
+      "id": "us-health",
+      "category": "health",
+      "when": { "destination": { "country": "US" } },
+      "title": { "en": "Line up health insurance", "fr": "Prévoir une assurance maladie" },
+      "detail": {
+        "en": "There is no automatic provincial plan. Employer coverage or a marketplace plan is the usual path.",
+        "fr": "Il n'y a pas de régime provincial automatique. La couverture de l'employeur ou un régime du marché est le chemin habituel."
+      }
+    },
+    {
+      "id": "us-licence",
+      "category": "admin",
+      "when": { "destination": { "country": "US" } },
+      "title": { "en": "Get the state driver's licence after you establish residency", "fr": "Obtenir le permis de l'État une fois la résidence établie" },
+      "detail": {
+        "en": "The deadline depends on the state.",
+        "fr": "Le délai dépend de l'État."
+      }
+    },
+    {
+      "id": "us-bank",
+      "category": "money",
+      "when": { "destination": { "country": "US" } },
+      "title": { "en": "Open a US account and a plan for credit history", "fr": "Ouvrir un compte américain et un plan pour l'historique de crédit" },
+      "detail": {
+        "en": "A foreign credit file does not follow you. Some landlords ask for it anyway.",
+        "fr": "Un dossier de crédit étranger ne vous suit pas. Certains propriétaires le demandent quand même."
+      }
+    },
+    {
+      "id": "us-ca-stub",
+      "category": "money",
+      "when": { "destination": { "country": "US", "division": "CA" } },
+      "title": { "en": "Read the first California pay stub", "fr": "Lire le premier bulletin de paie californien" },
+      "detail": {
+        "en": "Expect federal tax, California tax, Social Security, Medicare, and SDI. SDI has had no wage ceiling since 2024.",
+        "fr": "Attendez-vous à l'impôt fédéral, à l'impôt de la Californie, à Social Security, à Medicare et au SDI. Le SDI n'a plus de plafond de salaire depuis 2024."
+      }
+    },
+    {
+      "id": "ca-sin",
+      "category": "documents",
+      "when": { "destination": { "country": "CA" }, "international": true },
+      "title": { "en": "Apply for a social insurance number", "fr": "Demander un numéro d'assurance sociale" },
+      "detail": {
+        "en": "You need it to work and to file. Skip this if you already have one.",
+        "fr": "Il faut l'avoir pour travailler et pour déclarer. Passez cette ligne si vous en avez déjà un."
+      }
+    },
+    {
+      "id": "ca-qc-ramq",
+      "category": "health",
+      "when": { "destination": { "country": "CA", "division": "QC" } },
+      "title": { "en": "Register with the RAMQ", "fr": "S'inscrire à la RAMQ" },
+      "detail": {
+        "en": "People arriving from outside Quebec can face a waiting period. Private cover fills the gap.",
+        "fr": "Les personnes qui arrivent de l'extérieur du Québec peuvent avoir un délai de carence. Une couverture privée comble le trou."
+      }
+    },
+    {
+      "id": "ca-on-ohip",
+      "category": "health",
+      "when": { "destination": { "country": "CA", "division": "ON" } },
+      "title": { "en": "Register for OHIP", "fr": "S'inscrire à l'Assurance-santé de l'Ontario" },
+      "detail": {
+        "en": "Bring proof of residency in Ontario and of your status in Canada.",
+        "fr": "Apportez une preuve de résidence en Ontario et de votre statut au Canada."
+      }
+    },
+    {
+      "id": "ca-bank",
+      "category": "money",
+      "when": { "destination": { "country": "CA" }, "international": true },
+      "title": { "en": "Open a Canadian account", "fr": "Ouvrir un compte canadien" },
+      "detail": {
+        "en": "Payroll and rent both want a local account.",
+        "fr": "La paie et le loyer veulent tous les deux un compte local."
+      }
+    },
+    {
+      "id": "fr-bank",
+      "category": "money",
+      "when": { "destination": { "country": "FR" } },
+      "title": { "en": "Open a French account and get a local number", "fr": "Ouvrir un compte français et obtenir un numéro local" },
+      "detail": {
+        "en": "The RIB and a phone number unlock most of the administrative portals.",
+        "fr": "Le RIB et un numéro de téléphone ouvrent la plupart des portails administratifs."
+      }
+    },
+    {
+      "id": "fr-insurance",
+      "category": "housing",
+      "when": { "destination": { "country": "FR" } },
+      "title": { "en": "Buy home insurance before the keys", "fr": "Prendre l'assurance habitation avant les clés" },
+      "detail": {
+        "en": "Landlords ask for the attestation. It is not optional in a normal lease.",
+        "fr": "Les propriétaires demandent l'attestation. Elle n'est pas facultative dans un bail ordinaire."
+      }
+    },
+    {
+      "id": "fr-health",
+      "category": "health",
+      "when": { "destination": { "country": "FR" }, "international": true },
+      "title": { "en": "Start the health-cover registration", "fr": "Lancer l'affiliation à l'assurance maladie" },
+      "detail": {
+        "en": "A mutuelle on top of the public scheme is what most employees actually use.",
+        "fr": "Une mutuelle au-dessus du régime public est ce qu'utilisent la plupart des salariés."
+      }
+    }
+  ]
+}

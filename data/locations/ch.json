@@ -1,0 +1,110 @@
+{
+  "code": "CH",
+  "iso3": "CHE",
+  "name": {
+    "en": "Switzerland",
+    "fr": "Suisse"
+  },
+  "currency": "CHF",
+  "divisionLabel": {
+    "en": "Canton",
+    "fr": "Canton"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Starter set of cantons, not all 26. Add the others in data/locations/ch.json.",
+    "fr": "Jeu de départ de cantons, pas les 26. Ajoutez les autres dans data/locations/ch.json."
+  },
+  "divisions": [
+    {
+      "code": "ZH",
+      "iso": "CH-ZH",
+      "name": {
+        "en": "Zurich",
+        "fr": "Zurich"
+      },
+      "type": "canton",
+      "cities": [
+        {
+          "id": "ch-zh-zurich",
+          "name": {
+            "en": "Zurich",
+            "fr": "Zurich"
+          },
+          "aliases": [
+            "Zurich",
+            "Zürich"
+          ],
+          "metro": null,
+          "lat": 47.3769,
+          "lon": 8.5417
+        }
+      ]
+    },
+    {
+      "code": "BE",
+      "iso": "CH-BE",
+      "name": {
+        "en": "Bern",
+        "fr": "Berne"
+      },
+      "type": "canton",
+      "cities": []
+    },
+    {
+      "code": "GE",
+      "iso": "CH-GE",
+      "name": {
+        "en": "Geneva",
+        "fr": "Genève"
+      },
+      "type": "canton",
+      "cities": [
+        {
+          "id": "ch-ge-geneva",
+          "name": {
+            "en": "Geneva",
+            "fr": "Genève"
+          },
+          "aliases": [
+            "Geneva",
+            "Genève"
+          ],
+          "metro": null,
+          "lat": 46.2044,
+          "lon": 6.1432
+        }
+      ]
+    },
+    {
+      "code": "VD",
+      "iso": "CH-VD",
+      "name": {
+        "en": "Vaud",
+        "fr": "Vaud"
+      },
+      "type": "canton",
+      "cities": []
+    },
+    {
+      "code": "BS",
+      "iso": "CH-BS",
+      "name": {
+        "en": "Basel-Stadt",
+        "fr": "Bâle-Ville"
+      },
+      "type": "canton",
+      "cities": []
+    },
+    {
+      "code": "TI",
+      "iso": "CH-TI",
+      "name": {
+        "en": "Ticino",
+        "fr": "Tessin"
+      },
+      "type": "canton",
+      "cities": []
+    }
+  ]
+}

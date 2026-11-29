@@ -1,0 +1,31 @@
+{
+  "id": "us-fl-2026",
+  "taxYear": 2026,
+  "countryCode": "US",
+  "divisionCode": "FL",
+  "currency": "USD",
+  "name": { "en": "Florida income tax", "fr": "Impôt de la Floride" },
+  "sources": [
+    {
+      "title": "Florida Constitution, article VII, section 5 — no personal income tax",
+      "url": "https://www.flsenate.gov/Laws/Constitution#A7S05",
+      "retrieved": "2026-11-29",
+      "publisher": "Florida Legislature"
+    }
+  ],
+  "notes": {
+    "en": "Florida has no personal income tax.",
+    "fr": "La Floride n'a pas d'impôt sur le revenu des particuliers."
+  },
+  "limitations": {
+    "en": "Sales tax and property tax are not in this model.",
+    "fr": "La taxe de vente et la taxe foncière ne sont pas dans ce modèle."
+  },
+  "profiles": {
+    "single": {
+      "noIncomeTax": {
+        "label": { "en": "No Florida personal income tax", "fr": "Pas d'impôt sur le revenu en Floride" }
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "code": "SG",
+  "iso3": "SGP",
+  "name": {
+    "en": "Singapore",
+    "fr": "Singapour"
+  },
+  "currency": "SGD",
+  "divisionLabel": {
+    "en": "City-state",
+    "fr": "Cité-État"
+  },
+  "divisionCoverage": "complete",
+  "coverageNote": {
+    "en": "Singapore has no province. One division keeps the country → division → city shape.",
+    "fr": "Singapour n'a pas de province. Une seule division conserve la forme pays → division → ville."
+  },
+  "divisions": [
+    {
+      "code": "SG",
+      "iso": "SG-SG",
+      "name": {
+        "en": "Singapore",
+        "fr": "Singapour"
+      },
+      "type": "city_state",
+      "cities": [
+        {
+          "id": "sg-sg-singapore",
+          "name": {
+            "en": "Singapore",
+            "fr": "Singapour"
+          },
+          "aliases": [
+            "Singapore",
+            "Singapour"
+          ],
+          "metro": null,
+          "lat": 1.3521,
+          "lon": 103.8198
+        }
+      ]
+    }
+  ]
+}

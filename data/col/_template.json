@@ -1,0 +1,33 @@
+{
+  "cityId": "country-division-city",
+  "asOf": "YYYY-MM-DD",
+  "currency": "XXX",
+  "household": "one_adult",
+  "summary": {
+    "en": "One sentence on what was measured and what is a placeholder.",
+    "fr": "Une phrase sur ce qui a été mesuré et ce qui est un substitut."
+  },
+  "sources": [
+    {
+      "id": "your-source-id",
+      "title": "Name of the table or article",
+      "url": "https://example.com/source",
+      "retrieved": "YYYY-MM-DD",
+      "publisher": "Who published it"
+    }
+  ],
+  "items": [
+    {
+      "id": "rent_1br_typical",
+      "label": { "en": "1-bedroom, typical", "fr": "1 chambre, typique" },
+      "monthly": 0,
+      "quality": "sample",
+      "sourceId": "your-source-id",
+      "basket": "rent",
+      "note": {
+        "en": "Use official, official_rounded, published_secondary, or sample.",
+        "fr": "Utilisez official, official_rounded, published_secondary ou sample."
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "code": "AE",
+  "iso3": "ARE",
+  "name": {
+    "en": "United Arab Emirates",
+    "fr": "Émirats arabes unis"
+  },
+  "currency": "AED",
+  "divisionLabel": {
+    "en": "Emirate",
+    "fr": "Émirat"
+  },
+  "divisionCoverage": "complete",
+  "coverageNote": null,
+  "divisions": [
+    {
+      "code": "AZ",
+      "iso": "AE-AZ",
+      "name": {
+        "en": "Abu Dhabi",
+        "fr": "Abou Dhabi"
+      },
+      "type": "emirate",
+      "cities": [
+        {
+          "id": "ae-az-abudhabi",
+          "name": {
+            "en": "Abu Dhabi",
+            "fr": "Abou Dhabi"
+          },
+          "aliases": [
+            "Abu Dhabi",
+            "Abou Dhabi"
+          ],
+          "metro": null,
+          "lat": 24.4539,
+          "lon": 54.3773
+        }
+      ]
+    },
+    {
+      "code": "AJ",
+      "iso": "AE-AJ",
+      "name": {
+        "en": "Ajman",
+        "fr": "Ajman"
+      },
+      "type": "emirate",
+      "cities": []
+    },
+    {
+      "code": "DU",
+      "iso": "AE-DU",
+      "name": {
+        "en": "Dubai",
+        "fr": "Dubaï"
+      },
+      "type": "emirate",
+      "cities": [
+        {
+          "id": "ae-du-dubai",
+          "name": {
+            "en": "Dubai",
+            "fr": "Dubaï"
+          },
+          "aliases": [
+            "Dubai",
+            "Dubaï",
+            "DXB"
+          ],
+          "metro": null,
+          "lat": 25.2048,
+          "lon": 55.2708
+        }
+      ]
+    },
+    {
+      "code": "FU",
+      "iso": "AE-FU",
+      "name": {
+        "en": "Fujairah",
+        "fr": "Foudjaïrah"
+      },
+      "type": "emirate",
+      "cities": []
+    },
+    {
+      "code": "RK",
+      "iso": "AE-RK",
+      "name": {
+        "en": "Ras Al Khaimah",
+        "fr": "Ras el Khaïmah"
+      },
+      "type": "emirate",
+      "cities": []
+    },
+    {
+      "code": "SH",
+      "iso": "AE-SH",
+      "name": {
+        "en": "Sharjah",
+        "fr": "Charjah"
+      },
+      "type": "emirate",
+      "cities": [
+        {
+          "id": "ae-sh-sharjah",
+          "name": {
+            "en": "Sharjah",
+            "fr": "Charjah"
+          },
+          "aliases": [
+            "Sharjah",
+            "Charjah"
+          ],
+          "metro": null,
+          "lat": 25.3463,
+          "lon": 55.4209
+        }
+      ]
+    },
+    {
+      "code": "UQ",
+      "iso": "AE-UQ",
+      "name": {
+        "en": "Umm Al Quwain",
+        "fr": "Oumm al Qaïwaïn"
+      },
+      "type": "emirate",
+      "cities": []
+    }
+  ]
+}

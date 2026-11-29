@@ -1,0 +1,100 @@
+{
+  "code": "GB",
+  "iso3": "GBR",
+  "name": {
+    "en": "United Kingdom",
+    "fr": "Royaume-Uni"
+  },
+  "currency": "GBP",
+  "divisionLabel": {
+    "en": "Country",
+    "fr": "Nation"
+  },
+  "divisionCoverage": "complete",
+  "coverageNote": null,
+  "divisions": [
+    {
+      "code": "ENG",
+      "iso": "GB-ENG",
+      "name": {
+        "en": "England",
+        "fr": "Angleterre"
+      },
+      "type": "constituent_country",
+      "cities": [
+        {
+          "id": "gb-eng-london",
+          "name": {
+            "en": "London",
+            "fr": "Londres"
+          },
+          "aliases": [
+            "London",
+            "Londres"
+          ],
+          "metro": null,
+          "lat": 51.5074,
+          "lon": -0.1278
+        },
+        {
+          "id": "gb-eng-manchester",
+          "name": {
+            "en": "Manchester",
+            "fr": "Manchester"
+          },
+          "aliases": [
+            "Manchester"
+          ],
+          "metro": null,
+          "lat": 53.4808,
+          "lon": -2.2426
+        }
+      ]
+    },
+    {
+      "code": "SCT",
+      "iso": "GB-SCT",
+      "name": {
+        "en": "Scotland",
+        "fr": "Écosse"
+      },
+      "type": "constituent_country",
+      "cities": [
+        {
+          "id": "gb-sct-edinburgh",
+          "name": {
+            "en": "Edinburgh",
+            "fr": "Édimbourg"
+          },
+          "aliases": [
+            "Edinburgh",
+            "Édimbourg"
+          ],
+          "metro": null,
+          "lat": 55.9533,
+          "lon": -3.1883
+        }
+      ]
+    },
+    {
+      "code": "WLS",
+      "iso": "GB-WLS",
+      "name": {
+        "en": "Wales",
+        "fr": "Pays de Galles"
+      },
+      "type": "constituent_country",
+      "cities": []
+    },
+    {
+      "code": "NIR",
+      "iso": "GB-NIR",
+      "name": {
+        "en": "Northern Ireland",
+        "fr": "Irlande du Nord"
+      },
+      "type": "constituent_country",
+      "cities": []
+    }
+  ]
+}

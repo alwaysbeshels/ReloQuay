@@ -1,0 +1,126 @@
+{
+  "cityId": "ca-qc-montreal",
+  "asOf": "2026-07-01",
+  "currency": "CAD",
+  "household": "one_adult",
+  "summary": {
+    "en": "Rent is the October 2025 CMHC purpose-built average and the April 2026 Statistics Canada asking-rent estimate. The monthly transit pass is the STM zone A ordinary fare in force on 1 July 2026. Groceries, utilities, and internet are labelled sample placeholders.",
+    "fr": "Le loyer est la moyenne des logements construits à cette fin de la SCHL en octobre 2025 et l'estimation de loyer demandé de Statistique Canada en avril 2026. Le titre mensuel est le tarif ordinaire STM de la zone A en vigueur le 1er juillet 2026. L'épicerie, les services publics et l'internet sont des exemples, clairement marqués."
+  },
+  "sources": [
+    {
+      "id": "cmhc-rms-2025",
+      "title": "CMHC Rental Market Survey, Montréal CMA, average rent by bedroom, October 2025",
+      "url": "https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/TableMatchingCriteria?CategoryLevel1=Primary+Rental+Market&CategoryLevel2=Average+Rent+%28%24%29&ColumnField=2&GeographyId=1060&GeographyType=MetropolitanMajorArea&RowField=TIMESERIES",
+      "retrieved": "2026-11-29",
+      "publisher": "Canada Mortgage and Housing Corporation"
+    },
+    {
+      "id": "statcan-asking-2026",
+      "title": "Statistics Canada experimental asking rent, Montréal, 1-bedroom apartment, reference 1 April 2026, as republished by Canada Housing Market Data from the CMHC and StatCan series",
+      "url": "https://canadahousingmarketdata.ca/rental-market/montreal",
+      "retrieved": "2026-11-29",
+      "publisher": "Statistics Canada, via Canada Housing Market Data"
+    },
+    {
+      "id": "stm-2026-07",
+      "title": "STM fare table in force 1 July 2026 — monthly pass, zone A, ordinary fare $110",
+      "url": "https://www.stm.info/titres-tarifs/passe-mensuelle",
+      "retrieved": "2026-11-29",
+      "publisher": "Société de transport de Montréal"
+    },
+    {
+      "id": "passage-sample",
+      "title": "Passage sample basket. Round placeholders, not a price survey. Replace them in this file.",
+      "url": "data/col/ca-qc-montreal.json",
+      "retrieved": "2026-11-29",
+      "publisher": "Passage"
+    }
+  ],
+  "items": [
+    {
+      "id": "rent_1br_typical",
+      "label": { "en": "1-bedroom, typical occupied rent", "fr": "1 chambre, loyer occupé typique" },
+      "monthly": 1131,
+      "quality": "official",
+      "sourceId": "cmhc-rms-2025",
+      "basket": "rent",
+      "note": {
+        "en": "CMHC October 2025 average for a one-bedroom purpose-built rental in the Montréal CMA. This is the stock tenants already occupy, not a downtown asking rent.",
+        "fr": "Moyenne SCHL d'octobre 2025 pour un logement d'une chambre construit à cette fin dans la région de Montréal. C'est le parc déjà occupé, pas un loyer demandé au centre-ville."
+      }
+    },
+    {
+      "id": "rent_1br_asking",
+      "label": { "en": "1-bedroom, asking rent", "fr": "1 chambre, loyer demandé" },
+      "monthly": 1480,
+      "quality": "official",
+      "sourceId": "statcan-asking-2026",
+      "basket": "rent",
+      "note": {
+        "en": "Statistics Canada experimental asking rent for a 1-bedroom apartment, reference 1 April 2026. Closer to what a newcomer is quoted. Not a city-centre-only figure.",
+        "fr": "Loyer demandé expérimental de Statistique Canada pour un appartement d'une chambre, référence du 1er avril 2026. Plus proche de ce qu'on propose à une personne qui arrive. Ce n'est pas un chiffre limité au centre-ville."
+      }
+    },
+    {
+      "id": "rent_3br_typical",
+      "label": { "en": "3-bedroom or more, typical occupied rent", "fr": "3 chambres et plus, loyer occupé typique" },
+      "monthly": 1625,
+      "quality": "official",
+      "sourceId": "cmhc-rms-2025",
+      "basket": "rent",
+      "note": {
+        "en": "CMHC October 2025 average, three-bedroom and larger, Montréal CMA purpose-built rental.",
+        "fr": "Moyenne SCHL d'octobre 2025, trois chambres et plus, logements construits à cette fin dans la région de Montréal."
+      }
+    },
+    {
+      "id": "transport_pass",
+      "label": { "en": "Monthly transit pass", "fr": "Titre de transport mensuel" },
+      "monthly": 110,
+      "quality": "official",
+      "sourceId": "stm-2026-07",
+      "basket": "baseline",
+      "note": {
+        "en": "STM ordinary monthly pass, zone A (agglomeration of Montréal), fare in force 1 July 2026.",
+        "fr": "Titre mensuel ordinaire de la STM, zone A (agglomération de Montréal), tarif en vigueur le 1er juillet 2026."
+      }
+    },
+    {
+      "id": "groceries",
+      "label": { "en": "Groceries", "fr": "Épicerie" },
+      "monthly": 450,
+      "quality": "sample",
+      "sourceId": "passage-sample",
+      "basket": "baseline",
+      "note": {
+        "en": "Sample placeholder for one adult. Not measured.",
+        "fr": "Exemple pour une personne adulte. Ce n'est pas une mesure."
+      }
+    },
+    {
+      "id": "utilities",
+      "label": { "en": "Utilities", "fr": "Électricité et chauffage" },
+      "monthly": 150,
+      "quality": "sample",
+      "sourceId": "passage-sample",
+      "basket": "baseline",
+      "note": {
+        "en": "Sample placeholder. Hydro-Québec bills vary with the building.",
+        "fr": "Exemple. La facture d'Hydro-Québec dépend de l'immeuble."
+      }
+    },
+    {
+      "id": "internet",
+      "label": { "en": "Home internet", "fr": "Internet à la maison" },
+      "monthly": 70,
+      "quality": "sample",
+      "sourceId": "passage-sample",
+      "basket": "baseline",
+      "note": {
+        "en": "Sample placeholder.",
+        "fr": "Exemple."
+      }
+    }
+  ]
+}

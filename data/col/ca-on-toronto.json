@@ -1,0 +1,57 @@
+{
+  "cityId": "ca-on-toronto",
+  "asOf": "2026-11-29",
+  "currency": "CAD",
+  "household": "one_adult",
+  "summary": {
+    "en": "Entirely sample data. Toronto is here so a domestic comparison renders, and so the sample badge is obvious. Replace every line before you trust it.",
+    "fr": "Entièrement des données d'exemple. Toronto est là pour qu'une comparaison intérieure s'affiche, et pour que le badge « exemple » soit évident. Remplacez chaque ligne avant de vous y fier."
+  },
+  "sources": [
+    {
+      "id": "passage-sample",
+      "title": "Passage sample basket for Toronto. Not a CMHC or Statistics Canada figure.",
+      "url": "data/col/ca-on-toronto.json",
+      "retrieved": "2026-11-29",
+      "publisher": "Passage"
+    }
+  ],
+  "items": [
+    {
+      "id": "rent_1br_typical",
+      "label": { "en": "1-bedroom, typical (sample)", "fr": "1 chambre, typique (exemple)" },
+      "monthly": 1800,
+      "quality": "sample",
+      "sourceId": "passage-sample",
+      "basket": "rent",
+      "note": { "en": "Round sample, not a survey.", "fr": "Exemple rond, pas une enquête." }
+    },
+    {
+      "id": "rent_1br_asking",
+      "label": { "en": "1-bedroom, asking (sample)", "fr": "1 chambre, demandé (exemple)" },
+      "monthly": 2300,
+      "quality": "sample",
+      "sourceId": "passage-sample",
+      "basket": "rent",
+      "note": { "en": "Round sample, not a survey.", "fr": "Exemple rond, pas une enquête." }
+    },
+    {
+      "id": "groceries",
+      "label": { "en": "Groceries", "fr": "Épicerie" },
+      "monthly": 500,
+      "quality": "sample",
+      "sourceId": "passage-sample",
+      "basket": "baseline",
+      "note": { "en": "Sample placeholder.", "fr": "Exemple." }
+    },
+    {
+      "id": "transport_pass",
+      "label": { "en": "Monthly transit pass", "fr": "Titre de transport mensuel" },
+      "monthly": 156,
+      "quality": "sample",
+      "sourceId": "passage-sample",
+      "basket": "baseline",
+      "note": { "en": "Sample placeholder, not the current TTC fare.", "fr": "Exemple, pas le tarif actuel de la TTC." }
+    }
+  ]
+}

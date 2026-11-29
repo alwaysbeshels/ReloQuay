@@ -1,0 +1,89 @@
+{
+  "id": "fr-national-2026",
+  "taxYear": 2026,
+  "countryCode": "FR",
+  "divisionCode": null,
+  "currency": "EUR",
+  "name": { "en": "French income tax", "fr": "Impôt sur le revenu" },
+  "divisionIncomeTax": "none",
+  "sources": [
+    {
+      "title": "Service-Public — tranches et taux 2026, applicables aux revenus de 2025 (loi de finances pour 2026)",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18045",
+      "retrieved": "2026-11-29",
+      "publisher": "Direction de l'information légale et administrative"
+    },
+    {
+      "title": "Service-Public — calcul de l'impôt, décote 2026 (célibataire : 897 € − 45,25 % de l'impôt, si l'impôt brut ne dépasse pas 1 982 €)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34328",
+      "retrieved": "2026-11-29",
+      "publisher": "Direction de l'information légale et administrative"
+    },
+    {
+      "title": "Service-Public — frais professionnels, abattement de 10 % (minimum 509 €, maximum 14 555 €) pour les revenus de 2025",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1989",
+      "retrieved": "2026-11-29",
+      "publisher": "Direction de l'information légale et administrative"
+    }
+  ],
+  "notes": {
+    "en": "The income-tax scale, the 10% professional-expense deduction, and the single-filer décote are the official 2026 rules for 2025 income — the latest enacted scale as of 29 November 2026. Employee social contributions are NOT that scale: they are a flat 22% planning rate.",
+    "fr": "Le barème, l'abattement de 10 % pour frais professionnels et la décote pour une personne seule sont les règles officielles de 2026 applicables aux revenus de 2025 — le dernier barème voté au 29 novembre 2026. Les cotisations salariales ne font PAS partie de ce barème : c'est un taux forfaitaire de planification de 22 %."
+  },
+  "limitations": {
+    "en": "One tax share, no children, no quotient familial beyond 1, and the standard 10% deduction rather than actual expenses. The 22% employee social rate is a simplified average for a private-sector employee and will not match a payslip (cadre status, CSG deductible share, and overtime all move the rate). Regions do not levy a personal income tax; taxe foncière and taxe d'habitation on second homes are ignored.",
+    "fr": "Une part, sans enfant, sans quotient familial au-delà de 1, et l'abattement de 10 % plutôt que les frais réels. Le taux salarial de 22 % est une moyenne simplifiée pour un salarié du privé et ne correspondra pas à un bulletin de paie (statut cadre, part déductible de la CSG, heures supplémentaires). Les régions ne lèvent pas d'impôt sur le revenu ; la taxe foncière et la taxe d'habitation sur les résidences secondaires sont ignorées."
+  },
+  "profiles": {
+    "single": {
+      "deductions": [
+        {
+          "id": "frais-pro",
+          "type": "percent",
+          "of": "after_shared",
+          "rate": 0.1,
+          "min": 509,
+          "max": 14555,
+          "label": {
+            "en": "10% professional-expense deduction",
+            "fr": "Abattement de 10 % pour frais professionnels"
+          }
+        }
+      ],
+      "brackets": [
+        { "upTo": 11600, "rate": 0 },
+        { "upTo": 29579, "rate": 0.11 },
+        { "upTo": 84577, "rate": 0.3 },
+        { "upTo": 181917, "rate": 0.41 },
+        { "upTo": null, "rate": 0.45 }
+      ],
+      "decote": {
+        "maxTax": 1982,
+        "base": 897,
+        "rate": 0.4525,
+        "label": { "en": "Décote", "fr": "Décote" }
+      },
+      "social": [
+        {
+          "id": "fr-employee-social",
+          "label": { "en": "Employee social contributions (simplified 22%)", "fr": "Cotisations salariales (22 %, simplifié)" },
+          "quality": "simplified",
+          "deductFromTaxableIncome": true,
+          "above": 0,
+          "upTo": null,
+          "rate": 0.22,
+          "notes": {
+            "en": "Sample planning rate, not an URSSAF assessment. Replace this block with a cotisation table when you have one.",
+            "fr": "Taux d'exemple pour la planification, pas un calcul URSSAF. Remplacez ce bloc par un tableau de cotisations quand vous en avez un."
+          },
+          "source": {
+            "title": "Passage planning assumption — flat 22% employee contribution. Not an official single rate.",
+            "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteurs-prive.html",
+            "retrieved": "2026-11-29",
+            "publisher": "Passage (simplified); URSSAF publishes the real sector rates"
+          }
+        }
+      ]
+    }
+  }
+}

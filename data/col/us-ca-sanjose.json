@@ -1,0 +1,96 @@
+{
+  "cityId": "us-ca-sanjose",
+  "asOf": "2026-06-01",
+  "currency": "USD",
+  "household": "one_adult",
+  "summary": {
+    "en": "Crowdsourced Numbeo prices for San Jose as of 1 June 2026, as published by Expatica. These are user-reported averages, not an official index. Internet is not separated in that snapshot and is not invented here.",
+    "fr": "Prix participatifs Numbeo pour San José au 1er juin 2026, tels que publiés par Expatica. Ce sont des moyennes déclarées par des utilisateurs, pas un indice officiel. L'internet n'est pas séparé dans cet instantané et il n'est pas inventé ici."
+  },
+  "sources": [
+    {
+      "id": "expatica-numbeo-2026-06",
+      "title": "Expatica, cost of living in San Jose, Numbeo snapshot of 1 June 2026",
+      "url": "https://www.expatica.com/us/cost-of-living/san-jose-ca/",
+      "retrieved": "2026-11-29",
+      "publisher": "Expatica, citing Numbeo"
+    }
+  ],
+  "items": [
+    {
+      "id": "rent_1br_typical",
+      "label": { "en": "1-bedroom outside the centre", "fr": "1 chambre hors du centre" },
+      "monthly": 2746,
+      "quality": "published_secondary",
+      "sourceId": "expatica-numbeo-2026-06",
+      "basket": "rent",
+      "note": {
+        "en": "Numbeo label: one-bedroom apartment outside the city centre. User-reported.",
+        "fr": "Libellé Numbeo : appartement d'une chambre hors du centre. Déclaré par des utilisateurs."
+      }
+    },
+    {
+      "id": "rent_1br_asking",
+      "label": { "en": "1-bedroom in the centre", "fr": "1 chambre dans le centre" },
+      "monthly": 3163,
+      "quality": "published_secondary",
+      "sourceId": "expatica-numbeo-2026-06",
+      "basket": "rent",
+      "note": {
+        "en": "Numbeo label: one-bedroom apartment in the city centre. User-reported.",
+        "fr": "Libellé Numbeo : appartement d'une chambre dans le centre. Déclaré par des utilisateurs."
+      }
+    },
+    {
+      "id": "rent_3br_typical",
+      "label": { "en": "3-bedroom outside the centre", "fr": "3 chambres hors du centre" },
+      "monthly": 4290,
+      "quality": "published_secondary",
+      "sourceId": "expatica-numbeo-2026-06",
+      "basket": "rent",
+      "note": {
+        "en": "Numbeo three-bedroom outside the centre, 1 June 2026.",
+        "fr": "Trois chambres hors du centre selon Numbeo, 1er juin 2026."
+      }
+    },
+    {
+      "id": "groceries",
+      "label": { "en": "Groceries", "fr": "Épicerie" },
+      "monthly": 490,
+      "quality": "published_secondary",
+      "sourceId": "expatica-numbeo-2026-06",
+      "basket": "baseline",
+      "note": null
+    },
+    {
+      "id": "transport_pass",
+      "label": { "en": "Transport", "fr": "Transport" },
+      "monthly": 90,
+      "quality": "published_secondary",
+      "sourceId": "expatica-numbeo-2026-06",
+      "basket": "baseline",
+      "note": {
+        "en": "Numbeo's monthly transport line for one person, not a named VTA pass.",
+        "fr": "Ligne transport mensuelle de Numbeo pour une personne, pas un titre VTA nommé."
+      }
+    },
+    {
+      "id": "utilities",
+      "label": { "en": "Utilities", "fr": "Services publics" },
+      "monthly": 316,
+      "quality": "published_secondary",
+      "sourceId": "expatica-numbeo-2026-06",
+      "basket": "baseline",
+      "note": null
+    },
+    {
+      "id": "restaurants",
+      "label": { "en": "Eating out", "fr": "Restaurants" },
+      "monthly": 271,
+      "quality": "published_secondary",
+      "sourceId": "expatica-numbeo-2026-06",
+      "basket": "baseline",
+      "note": null
+    }
+  ]
+}

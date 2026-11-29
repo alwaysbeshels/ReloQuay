@@ -1,0 +1,309 @@
+{
+  "code": "CA",
+  "iso3": "CAN",
+  "name": {
+    "en": "Canada",
+    "fr": "Canada"
+  },
+  "currency": "CAD",
+  "divisionLabel": {
+    "en": "Province or territory",
+    "fr": "Province ou territoire"
+  },
+  "divisionCoverage": "complete",
+  "coverageNote": {
+    "en": "Every province and territory is listed. Cities are seeded for Quebec, Ontario, British Columbia, Alberta, and Nova Scotia.",
+    "fr": "Toutes les provinces et tous les territoires sont listés. Des villes sont semées pour le Québec, l'Ontario, la Colombie-Britannique, l'Alberta et la Nouvelle-Écosse."
+  },
+  "divisions": [
+    {
+      "code": "AB",
+      "iso": "CA-AB",
+      "name": {
+        "en": "Alberta",
+        "fr": "Alberta"
+      },
+      "type": "province",
+      "cities": [
+        {
+          "id": "ca-ab-calgary",
+          "name": {
+            "en": "Calgary",
+            "fr": "Calgary"
+          },
+          "aliases": [
+            "Calgary"
+          ],
+          "metro": null,
+          "lat": 51.0447,
+          "lon": -114.0719
+        },
+        {
+          "id": "ca-ab-edmonton",
+          "name": {
+            "en": "Edmonton",
+            "fr": "Edmonton"
+          },
+          "aliases": [
+            "Edmonton"
+          ],
+          "metro": null,
+          "lat": 53.5461,
+          "lon": -113.4938
+        }
+      ]
+    },
+    {
+      "code": "BC",
+      "iso": "CA-BC",
+      "name": {
+        "en": "British Columbia",
+        "fr": "Colombie-Britannique"
+      },
+      "type": "province",
+      "cities": [
+        {
+          "id": "ca-bc-vancouver",
+          "name": {
+            "en": "Vancouver",
+            "fr": "Vancouver"
+          },
+          "aliases": [
+            "Vancouver"
+          ],
+          "metro": null,
+          "lat": 49.2827,
+          "lon": -123.1207
+        },
+        {
+          "id": "ca-bc-victoria",
+          "name": {
+            "en": "Victoria",
+            "fr": "Victoria"
+          },
+          "aliases": [
+            "Victoria"
+          ],
+          "metro": null,
+          "lat": 48.4284,
+          "lon": -123.3656
+        }
+      ]
+    },
+    {
+      "code": "MB",
+      "iso": "CA-MB",
+      "name": {
+        "en": "Manitoba",
+        "fr": "Manitoba"
+      },
+      "type": "province",
+      "cities": []
+    },
+    {
+      "code": "NB",
+      "iso": "CA-NB",
+      "name": {
+        "en": "New Brunswick",
+        "fr": "Nouveau-Brunswick"
+      },
+      "type": "province",
+      "cities": []
+    },
+    {
+      "code": "NL",
+      "iso": "CA-NL",
+      "name": {
+        "en": "Newfoundland and Labrador",
+        "fr": "Terre-Neuve-et-Labrador"
+      },
+      "type": "province",
+      "cities": []
+    },
+    {
+      "code": "NS",
+      "iso": "CA-NS",
+      "name": {
+        "en": "Nova Scotia",
+        "fr": "Nouvelle-Écosse"
+      },
+      "type": "province",
+      "cities": [
+        {
+          "id": "ca-ns-halifax",
+          "name": {
+            "en": "Halifax",
+            "fr": "Halifax"
+          },
+          "aliases": [
+            "Halifax"
+          ],
+          "metro": null,
+          "lat": 44.6488,
+          "lon": -63.5752
+        }
+      ]
+    },
+    {
+      "code": "NT",
+      "iso": "CA-NT",
+      "name": {
+        "en": "Northwest Territories",
+        "fr": "Territoires du Nord-Ouest"
+      },
+      "type": "territory",
+      "cities": []
+    },
+    {
+      "code": "NU",
+      "iso": "CA-NU",
+      "name": {
+        "en": "Nunavut",
+        "fr": "Nunavut"
+      },
+      "type": "territory",
+      "cities": []
+    },
+    {
+      "code": "ON",
+      "iso": "CA-ON",
+      "name": {
+        "en": "Ontario",
+        "fr": "Ontario"
+      },
+      "type": "province",
+      "cities": [
+        {
+          "id": "ca-on-toronto",
+          "name": {
+            "en": "Toronto",
+            "fr": "Toronto"
+          },
+          "aliases": [
+            "Toronto",
+            "YYZ"
+          ],
+          "metro": {
+            "en": "Greater Toronto",
+            "fr": "Grand Toronto"
+          },
+          "lat": 43.6532,
+          "lon": -79.3832
+        },
+        {
+          "id": "ca-on-ottawa",
+          "name": {
+            "en": "Ottawa",
+            "fr": "Ottawa"
+          },
+          "aliases": [
+            "Ottawa"
+          ],
+          "metro": null,
+          "lat": 45.4215,
+          "lon": -75.6972
+        },
+        {
+          "id": "ca-on-mississauga",
+          "name": {
+            "en": "Mississauga",
+            "fr": "Mississauga"
+          },
+          "aliases": [
+            "Mississauga"
+          ],
+          "metro": null,
+          "lat": 43.589,
+          "lon": -79.6441
+        }
+      ]
+    },
+    {
+      "code": "PE",
+      "iso": "CA-PE",
+      "name": {
+        "en": "Prince Edward Island",
+        "fr": "Île-du-Prince-Édouard"
+      },
+      "type": "province",
+      "cities": []
+    },
+    {
+      "code": "QC",
+      "iso": "CA-QC",
+      "name": {
+        "en": "Quebec",
+        "fr": "Québec"
+      },
+      "type": "province",
+      "cities": [
+        {
+          "id": "ca-qc-montreal",
+          "name": {
+            "en": "Montreal",
+            "fr": "Montréal"
+          },
+          "aliases": [
+            "Montreal",
+            "Montréal",
+            "YUL"
+          ],
+          "metro": {
+            "en": "Greater Montreal",
+            "fr": "Grand Montréal"
+          },
+          "lat": 45.5017,
+          "lon": -73.5673
+        },
+        {
+          "id": "ca-qc-quebec",
+          "name": {
+            "en": "Quebec City",
+            "fr": "Québec"
+          },
+          "aliases": [
+            "Quebec City",
+            "Québec",
+            "Ville de Québec"
+          ],
+          "metro": null,
+          "lat": 46.8139,
+          "lon": -71.208
+        },
+        {
+          "id": "ca-qc-laval",
+          "name": {
+            "en": "Laval",
+            "fr": "Laval"
+          },
+          "aliases": [
+            "Laval"
+          ],
+          "metro": null,
+          "lat": 45.6066,
+          "lon": -73.7124
+        }
+      ]
+    },
+    {
+      "code": "SK",
+      "iso": "CA-SK",
+      "name": {
+        "en": "Saskatchewan",
+        "fr": "Saskatchewan"
+      },
+      "type": "province",
+      "cities": []
+    },
+    {
+      "code": "YT",
+      "iso": "CA-YT",
+      "name": {
+        "en": "Yukon",
+        "fr": "Yukon"
+      },
+      "type": "territory",
+      "cities": []
+    }
+  ]
+}

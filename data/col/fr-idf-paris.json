@@ -1,0 +1,57 @@
+{
+  "cityId": "fr-idf-paris",
+  "asOf": "2026-11-29",
+  "currency": "EUR",
+  "household": "one_adult",
+  "summary": {
+    "en": "Entirely sample data for Paris, so the French salary model has a basket to sit next to. Every line is a placeholder.",
+    "fr": "Entièrement des données d'exemple pour Paris, pour que le modèle de salaire français ait un panier à côté. Chaque ligne est un substitut."
+  },
+  "sources": [
+    {
+      "id": "passage-sample",
+      "title": "Passage sample basket for Paris.",
+      "url": "data/col/fr-idf-paris.json",
+      "retrieved": "2026-11-29",
+      "publisher": "Passage"
+    }
+  ],
+  "items": [
+    {
+      "id": "rent_1br_typical",
+      "label": { "en": "1-bedroom, typical (sample)", "fr": "1 chambre, typique (exemple)" },
+      "monthly": 1400,
+      "quality": "sample",
+      "sourceId": "passage-sample",
+      "basket": "rent",
+      "note": { "en": "Round sample, not an INSEE or observatory figure.", "fr": "Exemple rond, pas un chiffre de l'Insee ni d'un observatoire." }
+    },
+    {
+      "id": "rent_1br_asking",
+      "label": { "en": "1-bedroom, asking (sample)", "fr": "1 chambre, demandé (exemple)" },
+      "monthly": 1800,
+      "quality": "sample",
+      "sourceId": "passage-sample",
+      "basket": "rent",
+      "note": { "en": "Round sample.", "fr": "Exemple rond." }
+    },
+    {
+      "id": "groceries",
+      "label": { "en": "Groceries", "fr": "Courses" },
+      "monthly": 350,
+      "quality": "sample",
+      "sourceId": "passage-sample",
+      "basket": "baseline",
+      "note": { "en": "Sample placeholder.", "fr": "Exemple." }
+    },
+    {
+      "id": "transport_pass",
+      "label": { "en": "Monthly transit pass", "fr": "Forfait de transport mensuel" },
+      "monthly": 90,
+      "quality": "sample",
+      "sourceId": "passage-sample",
+      "basket": "baseline",
+      "note": { "en": "Sample placeholder, not the current Navigo fare.", "fr": "Exemple, pas le tarif Navigo en vigueur." }
+    }
+  ]
+}

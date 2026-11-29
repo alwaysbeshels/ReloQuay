@@ -1,0 +1,147 @@
+{
+  "id": "ca-qc-2026",
+  "taxYear": 2026,
+  "countryCode": "CA",
+  "divisionCode": "QC",
+  "currency": "CAD",
+  "name": { "en": "Quebec income tax", "fr": "Impôt du Québec" },
+  "sources": [
+    {
+      "title": "Revenu Québec — Taux d'imposition pour 2026",
+      "url": "https://www.revenuquebec.ca/fr/citoyens/declaration-de-revenus/produire-votre-declaration-de-revenus/taux-dimposition/",
+      "retrieved": "2026-11-29",
+      "publisher": "Revenu Québec"
+    },
+    {
+      "title": "Revenu Québec — Principaux changements 2026 (montant personnel de base 18 952 $, déduction pour travailleur 1 450 $)",
+      "url": "https://www.revenuquebec.ca/fr/entreprises/retenues-a-la-source-et-cotisations-de-lemployeur/employeur-principaux-changements-2027/employeur-principaux-changements-2026/",
+      "retrieved": "2026-11-29",
+      "publisher": "Revenu Québec"
+    },
+    {
+      "title": "Ministère des Finances du Québec — Paramètres du régime d'imposition des particuliers pour 2026 (novembre 2025)",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTFR_RegimeImpot2026.pdf",
+      "retrieved": "2026-11-29",
+      "publisher": "Gouvernement du Québec"
+    }
+  ],
+  "notes": {
+    "en": "Quebec brackets for 2026: 14% / 19% / 24% / 25.75%. The basic personal amount of $18,952 is credited at 14%. The worker deduction is 6% of gross employment income, maximum $1,450, and it reduces Quebec income only.",
+    "fr": "Tranches québécoises de 2026 : 14 % / 19 % / 24 % / 25,75 %. Le montant personnel de base de 18 952 $ est crédité à 14 %. La déduction pour travailleur est de 6 % du revenu brut d'emploi, maximum 1 450 $, et elle ne réduit que le revenu du Québec."
+  },
+  "limitations": {
+    "en": "No solidarity tax credit, no amount for a person living alone, no age amount, and no union dues. The QPP base/additional split treats 1.00 point of the official 6.30% combined rate as the deductible first additional contribution (parallel to the CPP) and the remaining 5.30 points as the creditable base. Revenu Québec publishes the combined rate and the $4,479.30 maximum; confirm the split on the TP-1015 worksheet before relying on the credit.",
+    "fr": "Pas de crédit d'impôt pour solidarité, pas de montant pour personne vivant seule, pas de montant en raison de l'âge, pas de cotisation syndicale. Le partage RRQ de base / supplémentaire traite 1,00 point du taux officiel combiné de 6,30 % comme la première cotisation supplémentaire déductible (comme au RPC) et les 5,30 points restants comme la base qui donne droit au crédit. Revenu Québec publie le taux combiné et le maximum de 4 479,30 $ ; confirmez le partage sur le formulaire TP-1015 avant de vous y fier."
+  },
+  "profiles": {
+    "single": {
+      "deductions": [
+        {
+          "id": "worker",
+          "type": "percent",
+          "of": "gross",
+          "rate": 0.06,
+          "max": 1450,
+          "label": { "en": "Worker deduction", "fr": "Déduction pour travailleur" }
+        }
+      ],
+      "brackets": [
+        { "upTo": 54345, "rate": 0.14 },
+        { "upTo": 108680, "rate": 0.19 },
+        { "upTo": 132245, "rate": 0.24 },
+        { "upTo": null, "rate": 0.2575 }
+      ],
+      "credits": [
+        {
+          "id": "bpa",
+          "type": "fixed_base",
+          "label": { "en": "Basic personal amount", "fr": "Montant personnel de base" },
+          "base": 18952,
+          "rate": 0.14
+        },
+        {
+          "id": "qpp-credit",
+          "type": "tagged_contributions",
+          "label": { "en": "Credit on base QPP", "fr": "Crédit sur la cotisation de base au RRQ" },
+          "tag": "pension_base",
+          "rate": 0.14
+        },
+        {
+          "id": "qpip-credit",
+          "type": "tagged_contributions",
+          "label": { "en": "Credit on the QPIP premium", "fr": "Crédit sur la cotisation au RQAP" },
+          "tag": "parental_insurance",
+          "rate": 0.14
+        }
+      ],
+      "social": [
+        {
+          "id": "qpp-base",
+          "label": { "en": "QPP, base employee contribution", "fr": "RRQ, cotisation salariale de base" },
+          "tag": "pension_base",
+          "quality": "official",
+          "above": 3500,
+          "upTo": 74600,
+          "rate": 0.053,
+          "notes": {
+            "en": "Planning split: 5.30 points of the official 6.30% combined employee rate. See the ruleset limitations.",
+            "fr": "Partage de planification : 5,30 points du taux salarial officiel combiné de 6,30 %. Voir les limites du jeu de règles."
+          },
+          "source": {
+            "title": "Revenu Québec — Maximum pensionable earnings and QPP contribution rate, 2026 (YMPE $74,600, exemption $3,500, combined rate 6.30%, maximum $4,479.30)",
+            "url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/qpp-contributions/maximum-pensionable-earnings-and-contribution-rate/",
+            "retrieved": "2026-11-29",
+            "publisher": "Revenu Québec"
+          }
+        },
+        {
+          "id": "qpp-additional",
+          "label": { "en": "QPP, first additional contribution", "fr": "RRQ, première cotisation supplémentaire" },
+          "tag": "pension_additional",
+          "quality": "official",
+          "deductFromTaxableIncome": true,
+          "above": 3500,
+          "upTo": 74600,
+          "rate": 0.01,
+          "source": {
+            "title": "Revenu Québec — 2026 combined QPP rate of 6.30% includes the base rate and the first additional contribution. This file assigns 1.00 point to the first additional contribution.",
+            "url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/qpp-contributions/maximum-pensionable-earnings-and-contribution-rate/",
+            "retrieved": "2026-11-29",
+            "publisher": "Revenu Québec"
+          }
+        },
+        {
+          "id": "qpp2",
+          "label": { "en": "QPP2, second additional contribution", "fr": "RRQ2, deuxième cotisation supplémentaire" },
+          "tag": "pension_additional",
+          "quality": "official",
+          "deductFromTaxableIncome": true,
+          "above": 74600,
+          "upTo": 85000,
+          "rate": 0.04,
+          "source": {
+            "title": "Revenu Québec — Second additional QPP contribution, 2026 (additional maximum $85,000, rate 4%, maximum $416)",
+            "url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/qpp-contributions/maximum-pensionable-earnings-and-contribution-rate/",
+            "retrieved": "2026-11-29",
+            "publisher": "Revenu Québec"
+          }
+        },
+        {
+          "id": "qpip",
+          "label": { "en": "QPIP premium", "fr": "Cotisation au RQAP" },
+          "tag": "parental_insurance",
+          "quality": "official",
+          "above": 0,
+          "upTo": 103000,
+          "rate": 0.0043,
+          "source": {
+            "title": "Revenu Québec — QPIP maximum insurable earnings and premium rate, 2026 (employee 0.430%, ceiling $103,000, maximum $442.90)",
+            "url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/qpip-premiums/maximum-insurable-earnings-and-premium-rate/",
+            "retrieved": "2026-11-29",
+            "publisher": "Revenu Québec"
+          }
+        }
+      ]
+    }
+  }
+}

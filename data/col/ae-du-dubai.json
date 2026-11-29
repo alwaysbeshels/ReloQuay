@@ -1,0 +1,69 @@
+{
+  "cityId": "ae-du-dubai",
+  "asOf": "2026-08-24",
+  "currency": "AED",
+  "household": "one_adult",
+  "summary": {
+    "en": "Rents and the single-person cost excluding rent are the Numbeo figures DMCC published on 24 August 2026 (snapshot described as August 2026). The ex-rent total is kept as one line because the article does not split groceries, transport, and utilities. It is not broken apart here.",
+    "fr": "Les loyers et le coût hors loyer pour une personne sont les chiffres Numbeo publiés par DMCC le 24 août 2026 (instantané décrit comme étant d'août 2026). Le total hors loyer reste sur une seule ligne parce que l'article ne sépare pas l'épicerie, le transport et les services publics. Il n'est pas découpé ici."
+  },
+  "sources": [
+    {
+      "id": "dmcc-numbeo-2026-08",
+      "title": "DMCC, cost of living in Dubai for expats, Numbeo figures updated August 2026, article 24 August 2026",
+      "url": "https://dmcc.ae/blog/cost-of-living-in-dubai-for-expats",
+      "retrieved": "2026-11-29",
+      "publisher": "DMCC, citing Numbeo"
+    }
+  ],
+  "items": [
+    {
+      "id": "rent_1br_typical",
+      "label": { "en": "1-bedroom outside the centre", "fr": "1 chambre hors du centre" },
+      "monthly": 5501,
+      "quality": "published_secondary",
+      "sourceId": "dmcc-numbeo-2026-08",
+      "basket": "rent",
+      "note": {
+        "en": "Published as AED 5,500.89, rounded to the dirham. Numbeo via DMCC, August 2026.",
+        "fr": "Publié à 5 500,89 AED, arrondi au dirham. Numbeo via DMCC, août 2026."
+      }
+    },
+    {
+      "id": "rent_1br_asking",
+      "label": { "en": "1-bedroom in the centre", "fr": "1 chambre dans le centre" },
+      "monthly": 8974,
+      "quality": "published_secondary",
+      "sourceId": "dmcc-numbeo-2026-08",
+      "basket": "rent",
+      "note": {
+        "en": "Published as AED 8,973.68, rounded to the dirham.",
+        "fr": "Publié à 8 973,68 AED, arrondi au dirham."
+      }
+    },
+    {
+      "id": "rent_3br_typical",
+      "label": { "en": "3-bedroom outside the centre", "fr": "3 chambres hors du centre" },
+      "monthly": 10907,
+      "quality": "published_secondary",
+      "sourceId": "dmcc-numbeo-2026-08",
+      "basket": "rent",
+      "note": {
+        "en": "Published as AED 10,907.14, rounded to the dirham.",
+        "fr": "Publié à 10 907,14 AED, arrondi au dirham."
+      }
+    },
+    {
+      "id": "living_ex_rent",
+      "label": { "en": "Living costs excluding rent", "fr": "Coût de la vie hors loyer" },
+      "monthly": 4127,
+      "quality": "published_secondary",
+      "sourceId": "dmcc-numbeo-2026-08",
+      "basket": "baseline",
+      "note": {
+        "en": "Single person, monthly, excluding rent. AED 4,127 as published. Not split into groceries or transport.",
+        "fr": "Une personne, par mois, hors loyer. 4 127 AED tels que publiés. Pas ventilé entre épicerie et transport."
+      }
+    }
+  ]
+}

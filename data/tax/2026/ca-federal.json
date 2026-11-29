@@ -1,0 +1,163 @@
+{
+  "id": "ca-federal-2026",
+  "taxYear": 2026,
+  "countryCode": "CA",
+  "divisionCode": null,
+  "currency": "CAD",
+  "name": { "en": "Federal income tax", "fr": "Impôt fédéral" },
+  "divisionIncomeTax": "required",
+  "sources": [
+    {
+      "title": "CRA — Federal income tax rates for 2026",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "retrieved": "2026-11-29",
+      "publisher": "Canada Revenue Agency"
+    },
+    {
+      "title": "CRA — T4127 Payroll Deductions Formulas, 122nd edition, effective 1 January 2026 (basic personal amount and brackets)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jan-122nd-edition-effective-january-1-2026/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+      "retrieved": "2026-11-29",
+      "publisher": "Canada Revenue Agency"
+    },
+    {
+      "title": "CRA — T4032-QC January 2026, Canada employment amount $1,501 and Quebec abatement 16.5%",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032qc-jan/t4032qc-january-general-information.html",
+      "retrieved": "2026-11-29",
+      "publisher": "Canada Revenue Agency"
+    }
+  ],
+  "notes": {
+    "en": "Federal brackets for 2026. The lowest rate is 14%. The basic personal amount is $16,452 up to $181,440 of income and phases down to $14,829 at $258,482. Residents of Quebec receive the 16.5% abatement on basic federal tax.",
+    "fr": "Tranches fédérales de 2026. Le taux le plus bas est de 14 %. Le montant personnel de base est de 16 452 $ jusqu'à 181 440 $ de revenu, puis il diminue jusqu'à 14 829 $ à 258 482 $. Les résidents du Québec ont l'abattement de 16,5 % sur l'impôt fédéral de base."
+  },
+  "limitations": {
+    "en": "Single filer, one employment income, basic personal amount and the Canada employment amount only. No pension income, donations, medical expenses, tuition, Canada workers benefit, or GST credit.",
+    "fr": "Personne seule, un seul revenu d'emploi, montant personnel de base et montant canadien pour emploi seulement. Pas de revenu de pension, de dons, de frais médicaux, de frais de scolarité, d'allocation canadienne pour les travailleurs ni de crédit de TPS."
+  },
+  "profiles": {
+    "single": {
+      "brackets": [
+        { "upTo": 58523, "rate": 0.14 },
+        { "upTo": 117045, "rate": 0.205 },
+        { "upTo": 181440, "rate": 0.26 },
+        { "upTo": 258482, "rate": 0.29 },
+        { "upTo": null, "rate": 0.33 }
+      ],
+      "credits": [
+        {
+          "id": "bpa",
+          "type": "phased_base",
+          "label": { "en": "Basic personal amount", "fr": "Montant personnel de base" },
+          "maxBase": 16452,
+          "minBase": 14829,
+          "phaseOutStart": 181440,
+          "phaseOutEnd": 258482,
+          "rate": 0.14
+        },
+        {
+          "id": "cea",
+          "type": "fixed_base",
+          "label": { "en": "Canada employment amount", "fr": "Montant canadien pour emploi" },
+          "base": 1501,
+          "rate": 0.14,
+          "capBaseAtGross": true
+        },
+        {
+          "id": "pension-credit",
+          "type": "tagged_contributions",
+          "label": { "en": "Credit on base CPP or QPP", "fr": "Crédit sur la cotisation de base au RPC ou au RRQ" },
+          "tag": "pension_base",
+          "rate": 0.14
+        },
+        {
+          "id": "ei-credit",
+          "type": "tagged_contributions",
+          "label": { "en": "Credit on EI premiums", "fr": "Crédit sur les cotisations d'assurance-emploi" },
+          "tag": "employment_insurance",
+          "rate": 0.14
+        }
+      ],
+      "abatement": {
+        "whenDivisionIn": ["QC"],
+        "rate": 0.165,
+        "label": { "en": "Quebec abatement (16.5%)", "fr": "Abattement du Québec (16,5 %)" }
+      },
+      "social": [
+        {
+          "id": "cpp-base",
+          "label": { "en": "CPP, base employee contribution", "fr": "RPC, cotisation salariale de base" },
+          "tag": "pension_base",
+          "quality": "official",
+          "when": { "divisionNotIn": ["QC"] },
+          "above": 3500,
+          "upTo": 74600,
+          "rate": 0.0495,
+          "notes": {
+            "en": "4.95 of the 5.95 combined points. The other 1.00 point is the deductible first additional contribution.",
+            "fr": "4,95 des 5,95 points combinés. L'autre point est la première cotisation supplémentaire, déductible."
+          },
+          "source": {
+            "title": "CRA — CPP contribution rates, maximums and exemptions (2026: YMPE $74,600, exemption $3,500, combined employee rate 5.95%, maximum $4,230.45). The 4.95/1.00 split is the base and first-additional design still used in the 2026 T4032 worksheets (0.0495/0.0595).",
+            "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+            "retrieved": "2026-11-29",
+            "publisher": "Canada Revenue Agency"
+          }
+        },
+        {
+          "id": "cpp-additional",
+          "label": { "en": "CPP, first additional contribution", "fr": "RPC, première cotisation supplémentaire" },
+          "tag": "pension_additional",
+          "quality": "official",
+          "deductFromTaxableIncome": true,
+          "when": { "divisionNotIn": ["QC"] },
+          "above": 3500,
+          "upTo": 74600,
+          "rate": 0.01,
+          "source": {
+            "title": "CRA — CPP rates 2026. First additional employee contribution of 1%, deducted in computing income rather than credited.",
+            "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+            "retrieved": "2026-11-29",
+            "publisher": "Canada Revenue Agency"
+          }
+        },
+        {
+          "id": "cpp2",
+          "label": { "en": "CPP2, second additional contribution", "fr": "RPC2, deuxième cotisation supplémentaire" },
+          "tag": "pension_additional",
+          "quality": "official",
+          "deductFromTaxableIncome": true,
+          "when": { "divisionNotIn": ["QC"] },
+          "above": 74600,
+          "upTo": 85000,
+          "rate": 0.04,
+          "source": {
+            "title": "ESDC — CPP exemptions and pensionable earnings, 2026 (YAMPE $85,000, second additional rate 4%, maximum $416)",
+            "url": "https://www.canada.ca/en/employment-social-development/programs/pensions/pension/statistics/2026-quarterly-october-december.html",
+            "retrieved": "2026-11-29",
+            "publisher": "Employment and Social Development Canada"
+          }
+        },
+        {
+          "id": "ei",
+          "label": { "en": "Employment Insurance premium", "fr": "Cotisation d'assurance-emploi" },
+          "tag": "employment_insurance",
+          "quality": "official",
+          "above": 0,
+          "upTo": 68900,
+          "rate": 0.0163,
+          "overrides": [{ "divisionIn": ["QC"], "rate": 0.013 }],
+          "notes": {
+            "en": "2026 employee rate 1.63% outside Quebec (maximum $1,123.07) and 1.30% in Quebec (maximum $895.70), on maximum insurable earnings of $68,900.",
+            "fr": "Taux salarial 2026 de 1,63 % hors Québec (maximum 1 123,07 $) et de 1,30 % au Québec (maximum 895,70 $), sur un maximum de rémunération assurable de 68 900 $."
+          },
+          "source": {
+            "title": "2026 EI employee rates and maximums as published from CRA payroll parameters (reviewed 23 November 2026): 1.63% / 1.30% and $68,900. Confirm against the CRA EI premium page if you extend the file.",
+            "url": "https://www.teamed.global/ca-employment-law/cpp-ei-payroll-2026",
+            "retrieved": "2026-11-29",
+            "publisher": "Teamed, citing Canada Revenue Agency payroll parameters"
+          }
+        }
+      ]
+    }
+  }
+}

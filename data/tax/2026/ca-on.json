@@ -1,0 +1,98 @@
+{
+  "id": "ca-on-2026",
+  "taxYear": 2026,
+  "countryCode": "CA",
+  "divisionCode": "ON",
+  "currency": "CAD",
+  "name": { "en": "Ontario income tax", "fr": "Impôt de l'Ontario" },
+  "sources": [
+    {
+      "title": "CRA — Ontario tax rates for 2026 and T4032-ON (brackets, basic personal amount $12,989, surtax, tax reduction)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "retrieved": "2026-11-29",
+      "publisher": "Canada Revenue Agency"
+    },
+    {
+      "title": "CRA — T4127 other rates and amounts, 2026 edition (Ontario surtax thresholds $5,818 and $7,446)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "retrieved": "2026-11-29",
+      "publisher": "Canada Revenue Agency"
+    },
+    {
+      "title": "Ontario — Health premium",
+      "url": "https://www.ontario.ca/page/health-premium",
+      "retrieved": "2026-11-29",
+      "publisher": "Government of Ontario"
+    }
+  ],
+  "notes": {
+    "en": "Ontario tax after non-refundable credits, then the surtax on basic Ontario tax (20% over $5,818 and a further 36% over $7,446), the basic tax reduction of $300, and the Ontario Health Premium. Surtax and the reduction do not overlap: the reduction disappears once basic tax reaches $600, and the surtax starts at $5,818.",
+    "fr": "Impôt de l'Ontario après les crédits non remboursables, puis la surtaxe sur l'impôt de base (20 % au-dessus de 5 818 $ et 36 % de plus au-dessus de 7 446 $), la réduction d'impôt de base de 300 $ et la contribution-santé. La surtaxe et la réduction ne se chevauchent pas : la réduction tombe à zéro dès que l'impôt de base atteint 600 $, et la surtaxe commence à 5 818 $."
+  },
+  "limitations": {
+    "en": "The health-premium dollar bands are the long-standing statutory schedule (they are not inflation-indexed). Only the basic reduction amount of $300 is modelled, not the dependant amounts. No Ontario Trillium benefit.",
+    "fr": "Les paliers de la contribution-santé sont le barème légal de longue date (ils ne sont pas indexés). Seul le montant de base de 300 $ de la réduction est modélisé, pas les montants pour personnes à charge. Pas de crédit pour les coûts d'énergie et les impôts fonciers."
+  },
+  "profiles": {
+    "single": {
+      "brackets": [
+        { "upTo": 53891, "rate": 0.0505 },
+        { "upTo": 107785, "rate": 0.0915 },
+        { "upTo": 150000, "rate": 0.1116 },
+        { "upTo": 220000, "rate": 0.1216 },
+        { "upTo": null, "rate": 0.1316 }
+      ],
+      "credits": [
+        {
+          "id": "bpa",
+          "type": "fixed_base",
+          "label": { "en": "Basic personal amount", "fr": "Montant personnel de base" },
+          "base": 12989,
+          "rate": 0.0505
+        },
+        {
+          "id": "pension-credit",
+          "type": "tagged_contributions",
+          "label": { "en": "Credit on base CPP", "fr": "Crédit sur la cotisation de base au RPC" },
+          "tag": "pension_base",
+          "rate": 0.0505
+        },
+        {
+          "id": "ei-credit",
+          "type": "tagged_contributions",
+          "label": { "en": "Credit on EI premiums", "fr": "Crédit sur les cotisations d'assurance-emploi" },
+          "tag": "employment_insurance",
+          "rate": 0.0505
+        }
+      ],
+      "surtax": {
+        "label": { "en": "Ontario surtax", "fr": "Surtaxe de l'Ontario" },
+        "layers": [
+          { "above": 5818, "rate": 0.2 },
+          { "above": 7446, "rate": 0.36 }
+        ]
+      },
+      "reduction": {
+        "type": "ontario_basic",
+        "basicAmount": 300,
+        "label": { "en": "Ontario tax reduction", "fr": "Réduction d'impôt de l'Ontario" }
+      },
+      "healthPremium": {
+        "label": { "en": "Ontario Health Premium", "fr": "Contribution-santé de l'Ontario" },
+        "steps": [
+          { "upTo": 20000, "flat": 0 },
+          { "upTo": 25000, "base": 0, "threshold": 20000, "rate": 0.06 },
+          { "upTo": 36000, "flat": 300 },
+          { "upTo": 38500, "base": 300, "threshold": 36000, "rate": 0.06 },
+          { "upTo": 48000, "flat": 450 },
+          { "upTo": 48600, "base": 450, "threshold": 48000, "rate": 0.25 },
+          { "upTo": 72000, "flat": 600 },
+          { "upTo": 72600, "base": 600, "threshold": 72000, "rate": 0.25 },
+          { "upTo": 200000, "flat": 750 },
+          { "upTo": 200600, "base": 750, "threshold": 200000, "rate": 0.25 },
+          { "upTo": null, "flat": 900 }
+        ]
+      }
+    }
+  }
+}

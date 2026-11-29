@@ -1,0 +1,26 @@
+[
+  {
+    "id": "montreal-dubai",
+    "originCityId": "ca-qc-montreal",
+    "destinationCityId": "ae-du-dubai",
+    "grossAnnual": 95000,
+    "moveDate": "2027-06-01",
+    "title": { "en": "Montreal to Dubai", "fr": "Montréal vers Dubaï" },
+    "blurb": {
+      "en": "Quebec tax and the Quebec abatement, then a destination with no personal income tax.",
+      "fr": "L'impôt du Québec et l'abattement, puis une destination sans impôt sur le revenu des particuliers."
+    }
+  },
+  {
+    "id": "montreal-sanjose",
+    "originCityId": "ca-qc-montreal",
+    "destinationCityId": "us-ca-sanjose",
+    "grossAnnual": 120000,
+    "moveDate": "2027-09-01",
+    "title": { "en": "Montreal to San Jose", "fr": "Montréal vers San José" },
+    "blurb": {
+      "en": "Silicon Valley: US federal tax, California tax, Social Security, Medicare, and SDI.",
+      "fr": "Silicon Valley : impôt fédéral américain, impôt californien, Social Security, Medicare et SDI."
+    }
+  }
+]

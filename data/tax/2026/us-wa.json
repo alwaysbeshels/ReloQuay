@@ -1,0 +1,31 @@
+{
+  "id": "us-wa-2026",
+  "taxYear": 2026,
+  "countryCode": "US",
+  "divisionCode": "WA",
+  "currency": "USD",
+  "name": { "en": "Washington income tax", "fr": "Impôt de l'État de Washington" },
+  "sources": [
+    {
+      "title": "Washington Department of Revenue — no personal income tax on wages. A separate capital-gains excise tax does not apply to employment income.",
+      "url": "https://dor.wa.gov/taxes-rates/other-taxes/capital-gains-tax",
+      "retrieved": "2026-11-29",
+      "publisher": "Washington State Department of Revenue"
+    }
+  ],
+  "notes": {
+    "en": "No wage income tax. The capital gains excise tax is out of scope because this model is employment income only.",
+    "fr": "Pas d'impôt sur les salaires. La taxe d'accise sur les gains en capital est hors périmètre : ce modèle ne couvre que le revenu d'emploi."
+  },
+  "limitations": {
+    "en": "Washington Cares and paid family leave payroll premiums are not modelled.",
+    "fr": "Les cotisations Washington Cares et le congé familial payé ne sont pas modélisés."
+  },
+  "profiles": {
+    "single": {
+      "noIncomeTax": {
+        "label": { "en": "No Washington wage income tax", "fr": "Pas d'impôt sur les salaires dans l'État de Washington" }
+      }
+    }
+  }
+}

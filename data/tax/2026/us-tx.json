@@ -1,0 +1,31 @@
+{
+  "id": "us-tx-2026",
+  "taxYear": 2026,
+  "countryCode": "US",
+  "divisionCode": "TX",
+  "currency": "USD",
+  "name": { "en": "Texas income tax", "fr": "Impôt du Texas" },
+  "sources": [
+    {
+      "title": "Texas Constitution, article VIII, section 24-a — prohibition on an individual income tax",
+      "url": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm",
+      "retrieved": "2026-11-29",
+      "publisher": "Texas Legislature"
+    }
+  ],
+  "notes": {
+    "en": "Texas has no individual income tax on wages.",
+    "fr": "Le Texas n'a pas d'impôt sur le revenu des particuliers applicable aux salaires."
+  },
+  "limitations": {
+    "en": "Property tax and sales tax are not in this model.",
+    "fr": "La taxe foncière et la taxe de vente ne sont pas dans ce modèle."
+  },
+  "profiles": {
+    "single": {
+      "noIncomeTax": {
+        "label": { "en": "No Texas individual income tax", "fr": "Pas d'impôt sur le revenu au Texas" }
+      }
+    }
+  }
+}

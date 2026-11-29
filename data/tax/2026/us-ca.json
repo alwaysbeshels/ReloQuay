@@ -1,0 +1,82 @@
+{
+  "id": "us-ca-2026",
+  "taxYear": 2026,
+  "countryCode": "US",
+  "divisionCode": "CA",
+  "currency": "USD",
+  "name": { "en": "California income tax", "fr": "Impôt de la Californie" },
+  "sources": [
+    {
+      "title": "FTB — 2026 California tax rate schedules and standard deduction ($5,900 single) and personal exemption credit ($158)",
+      "url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved": "2026-11-29",
+      "publisher": "California Franchise Tax Board"
+    },
+    {
+      "title": "EDD — 2026 SDI withholding rate 1.3%, no wage limit",
+      "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
+      "retrieved": "2026-11-29",
+      "publisher": "California Employment Development Department"
+    }
+  ],
+  "notes": {
+    "en": "Schedule X for a single filer, the $5,900 standard deduction, the $158 personal exemption credit, 1% Mental Health Services Tax on taxable income over $1,000,000, and SDI at 1.3% with no wage ceiling.",
+    "fr": "Schedule X pour une personne seule, déduction forfaitaire de 5 900 $, crédit d'exemption personnelle de 158 $, Mental Health Services Tax de 1 % sur le revenu imposable au-dessus de 1 000 000 $, et SDI à 1,3 % sans plafond."
+  },
+  "limitations": {
+    "en": "No renter's credit, no California earned income tax credit, and no deduction for federal tax. SDI is modelled as an employee contribution, not as a deduction.",
+    "fr": "Pas de crédit pour locataire, pas de crédit pour revenu gagné de la Californie, et pas de déduction de l'impôt fédéral. Le SDI est une cotisation salariale, pas une déduction."
+  },
+  "profiles": {
+    "single": {
+      "deductions": [
+        {
+          "id": "standard",
+          "type": "fixed",
+          "amount": 5900,
+          "label": { "en": "California standard deduction", "fr": "Déduction forfaitaire de la Californie" }
+        }
+      ],
+      "brackets": [
+        { "upTo": 11456, "rate": 0.01 },
+        { "upTo": 27157, "rate": 0.02 },
+        { "upTo": 42861, "rate": 0.04 },
+        { "upTo": 59498, "rate": 0.06 },
+        { "upTo": 75197, "rate": 0.08 },
+        { "upTo": 384109, "rate": 0.093 },
+        { "upTo": 460927, "rate": 0.103 },
+        { "upTo": 768213, "rate": 0.113 },
+        { "upTo": null, "rate": 0.123 }
+      ],
+      "credits": [
+        {
+          "id": "exemption",
+          "type": "fixed_credit",
+          "label": { "en": "Personal exemption credit", "fr": "Crédit d'exemption personnelle" },
+          "amount": 158
+        }
+      ],
+      "extraTax": {
+        "label": { "en": "Mental Health Services Tax", "fr": "Mental Health Services Tax" },
+        "rate": 0.01,
+        "taxableIncomeAbove": 1000000
+      },
+      "social": [
+        {
+          "id": "ca-sdi",
+          "label": { "en": "California SDI", "fr": "SDI de la Californie" },
+          "quality": "official",
+          "above": 0,
+          "upTo": null,
+          "rate": 0.013,
+          "source": {
+            "title": "EDD — 2026 SDI withholding rate 1.3 percent, no taxable wage limit since 2024",
+            "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
+            "retrieved": "2026-11-29",
+            "publisher": "California Employment Development Department"
+          }
+        }
+      ]
+    }
+  }
+}

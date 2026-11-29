@@ -1,0 +1,78 @@
+{
+  "code": "NL",
+  "iso3": "NLD",
+  "name": {
+    "en": "Netherlands",
+    "fr": "Pays-Bas"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Province",
+    "fr": "Province"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Noord-Holland, Zuid-Holland, and Utrecht only.",
+    "fr": "Hollande-Septentrionale, Hollande-Méridionale et Utrecht seulement."
+  },
+  "divisions": [
+    {
+      "code": "NH",
+      "iso": "NL-NH",
+      "name": {
+        "en": "North Holland",
+        "fr": "Hollande-Septentrionale"
+      },
+      "type": "province",
+      "cities": [
+        {
+          "id": "nl-nh-amsterdam",
+          "name": {
+            "en": "Amsterdam",
+            "fr": "Amsterdam"
+          },
+          "aliases": [
+            "Amsterdam"
+          ],
+          "metro": null,
+          "lat": 52.3676,
+          "lon": 4.9041
+        }
+      ]
+    },
+    {
+      "code": "ZH",
+      "iso": "NL-ZH",
+      "name": {
+        "en": "South Holland",
+        "fr": "Hollande-Méridionale"
+      },
+      "type": "province",
+      "cities": [
+        {
+          "id": "nl-zh-rotterdam",
+          "name": {
+            "en": "Rotterdam",
+            "fr": "Rotterdam"
+          },
+          "aliases": [
+            "Rotterdam"
+          ],
+          "metro": null,
+          "lat": 51.9244,
+          "lon": 4.4777
+        }
+      ]
+    },
+    {
+      "code": "UT",
+      "iso": "NL-UT",
+      "name": {
+        "en": "Utrecht",
+        "fr": "Utrecht"
+      },
+      "type": "province",
+      "cities": []
+    }
+  ]
+}

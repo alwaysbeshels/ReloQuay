@@ -1,0 +1,128 @@
+{
+  "code": "AU",
+  "iso3": "AUS",
+  "name": {
+    "en": "Australia",
+    "fr": "Australie"
+  },
+  "currency": "AUD",
+  "divisionLabel": {
+    "en": "State or territory",
+    "fr": "État ou territoire"
+  },
+  "divisionCoverage": "complete",
+  "coverageNote": {
+    "en": "All states and territories are listed. Only Sydney and Melbourne have cities in the seed.",
+    "fr": "Tous les États et territoires sont listés. Seules Sydney et Melbourne ont une ville dans le jeu initial."
+  },
+  "divisions": [
+    {
+      "code": "NSW",
+      "iso": "AU-NSW",
+      "name": {
+        "en": "New South Wales",
+        "fr": "Nouvelle-Galles du Sud"
+      },
+      "type": "state",
+      "cities": [
+        {
+          "id": "au-nsw-sydney",
+          "name": {
+            "en": "Sydney",
+            "fr": "Sydney"
+          },
+          "aliases": [
+            "Sydney"
+          ],
+          "metro": null,
+          "lat": -33.8688,
+          "lon": 151.2093
+        }
+      ]
+    },
+    {
+      "code": "VIC",
+      "iso": "AU-VIC",
+      "name": {
+        "en": "Victoria",
+        "fr": "Victoria"
+      },
+      "type": "state",
+      "cities": [
+        {
+          "id": "au-vic-melbourne",
+          "name": {
+            "en": "Melbourne",
+            "fr": "Melbourne"
+          },
+          "aliases": [
+            "Melbourne"
+          ],
+          "metro": null,
+          "lat": -37.8136,
+          "lon": 144.9631
+        }
+      ]
+    },
+    {
+      "code": "QLD",
+      "iso": "AU-QLD",
+      "name": {
+        "en": "Queensland",
+        "fr": "Queensland"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "WA",
+      "iso": "AU-WA",
+      "name": {
+        "en": "Western Australia",
+        "fr": "Australie-Occidentale"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "SA",
+      "iso": "AU-SA",
+      "name": {
+        "en": "South Australia",
+        "fr": "Australie-Méridionale"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "TAS",
+      "iso": "AU-TAS",
+      "name": {
+        "en": "Tasmania",
+        "fr": "Tasmanie"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "ACT",
+      "iso": "AU-ACT",
+      "name": {
+        "en": "Australian Capital Territory",
+        "fr": "Territoire de la capitale australienne"
+      },
+      "type": "territory",
+      "cities": []
+    },
+    {
+      "code": "NT",
+      "iso": "AU-NT",
+      "name": {
+        "en": "Northern Territory",
+        "fr": "Territoire du Nord"
+      },
+      "type": "territory",
+      "cities": []
+    }
+  ]
+}

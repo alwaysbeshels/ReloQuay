@@ -1,0 +1,106 @@
+{
+  "id": "us-federal-2026",
+  "taxYear": 2026,
+  "countryCode": "US",
+  "divisionCode": null,
+  "currency": "USD",
+  "name": { "en": "Federal income tax", "fr": "Impôt fédéral" },
+  "divisionIncomeTax": "required",
+  "sources": [
+    {
+      "title": "IRS Revenue Procedure 2025-32 — 2026 inflation adjustments, including the standard deduction and rate tables",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "retrieved": "2026-11-29",
+      "publisher": "Internal Revenue Service"
+    },
+    {
+      "title": "IRS — Topic 751, Social Security and Medicare withholding (2026 wage base $184,500)",
+      "url": "https://www.irs.gov/taxtopics/tc751",
+      "retrieved": "2026-11-29",
+      "publisher": "Internal Revenue Service"
+    },
+    {
+      "title": "IRS Publication 15 (2026), Circular E",
+      "url": "https://www.irs.gov/publications/p15",
+      "retrieved": "2026-11-29",
+      "publisher": "Internal Revenue Service"
+    }
+  ],
+  "notes": {
+    "en": "Single filer rate table for 2026 and the $16,100 standard deduction. Employee Social Security is 6.2% up to $184,500. Medicare is 1.45%, plus 0.9% Additional Medicare tax on wages over $200,000.",
+    "fr": "Barème de la personne seule pour 2026 et déduction forfaitaire de 16 100 $. La part salariale de Social Security est de 6,2 % jusqu'à 184 500 $. Medicare est de 1,45 %, plus 0,9 % d'Additional Medicare Tax sur le salaire au-delà de 200 000 $."
+  },
+  "limitations": {
+    "en": "Standard deduction, not itemized deductions, so state income tax is not deducted federally. No credits other than the deduction itself: no child tax credit, no earned income credit, no retirement contributions. Wages only.",
+    "fr": "Déduction forfaitaire, pas de déductions détaillées : l'impôt de l'État n'est donc pas déduit au fédéral. Aucun crédit d'impôt pour enfants, aucun crédit pour revenu gagné, aucune cotisation de retraite. Salaires seulement."
+  },
+  "profiles": {
+    "single": {
+      "deductions": [
+        {
+          "id": "standard",
+          "type": "fixed",
+          "amount": 16100,
+          "label": { "en": "Standard deduction", "fr": "Déduction forfaitaire" }
+        }
+      ],
+      "brackets": [
+        { "upTo": 12400, "rate": 0.1 },
+        { "upTo": 50400, "rate": 0.12 },
+        { "upTo": 105700, "rate": 0.22 },
+        { "upTo": 201775, "rate": 0.24 },
+        { "upTo": 256225, "rate": 0.32 },
+        { "upTo": 640600, "rate": 0.35 },
+        { "upTo": null, "rate": 0.37 }
+      ],
+      "social": [
+        {
+          "id": "us-ss",
+          "label": { "en": "Social Security (employee)", "fr": "Social Security (part salariale)" },
+          "quality": "official",
+          "above": 0,
+          "upTo": 184500,
+          "rate": 0.062,
+          "source": {
+            "title": "IRS Publication 15 (2026) — Social Security 6.2%, wage base $184,500",
+            "url": "https://www.irs.gov/publications/p15",
+            "retrieved": "2026-11-29",
+            "publisher": "Internal Revenue Service"
+          }
+        },
+        {
+          "id": "us-medicare",
+          "label": { "en": "Medicare (employee)", "fr": "Medicare (part salariale)" },
+          "quality": "official",
+          "above": 0,
+          "upTo": null,
+          "rate": 0.0145,
+          "source": {
+            "title": "IRS Topic 751 — Medicare 1.45%, no wage base",
+            "url": "https://www.irs.gov/taxtopics/tc751",
+            "retrieved": "2026-11-29",
+            "publisher": "Internal Revenue Service"
+          }
+        },
+        {
+          "id": "us-medicare-additional",
+          "label": { "en": "Additional Medicare tax", "fr": "Additional Medicare Tax" },
+          "quality": "official",
+          "above": 200000,
+          "upTo": null,
+          "rate": 0.009,
+          "notes": {
+            "en": "0.9% on wages above $200,000. For a single filer the statutory threshold is the same $200,000 figure the employer withholds on.",
+            "fr": "0,9 % sur le salaire au-dessus de 200 000 $. Pour une personne seule, le seuil légal est le même montant de 200 000 $ sur lequel l'employeur retient l'impôt."
+          },
+          "source": {
+            "title": "IRS Topic 751 — Additional Medicare Tax of 0.9% above $200,000 of wages",
+            "url": "https://www.irs.gov/taxtopics/tc751",
+            "retrieved": "2026-11-29",
+            "publisher": "Internal Revenue Service"
+          }
+        }
+      ]
+    }
+  }
+}

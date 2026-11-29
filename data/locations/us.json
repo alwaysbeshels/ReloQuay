@@ -1,0 +1,708 @@
+{
+  "code": "US",
+  "iso3": "USA",
+  "name": {
+    "en": "United States",
+    "fr": "États-Unis"
+  },
+  "currency": "USD",
+  "divisionLabel": {
+    "en": "State",
+    "fr": "État"
+  },
+  "divisionCoverage": "complete",
+  "coverageNote": {
+    "en": "All states and the District of Columbia are listed. Cities are seeded where a move example or a tax file needs them.",
+    "fr": "Tous les États et le district de Columbia sont listés. Des villes sont semées là où un exemple de déménagement ou un fichier d'impôt en a besoin."
+  },
+  "divisions": [
+    {
+      "code": "AL",
+      "iso": "US-AL",
+      "name": {
+        "en": "Alabama",
+        "fr": "Alabama"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "AK",
+      "iso": "US-AK",
+      "name": {
+        "en": "Alaska",
+        "fr": "Alaska"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "AZ",
+      "iso": "US-AZ",
+      "name": {
+        "en": "Arizona",
+        "fr": "Arizona"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "AR",
+      "iso": "US-AR",
+      "name": {
+        "en": "Arkansas",
+        "fr": "Arkansas"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "CA",
+      "iso": "US-CA",
+      "name": {
+        "en": "California",
+        "fr": "Californie"
+      },
+      "type": "state",
+      "cities": [
+        {
+          "id": "us-ca-sanjose",
+          "name": {
+            "en": "San Jose",
+            "fr": "San José"
+          },
+          "aliases": [
+            "San Jose",
+            "San José",
+            "Silicon Valley",
+            "San Jose Silicon Valley"
+          ],
+          "metro": {
+            "en": "Silicon Valley",
+            "fr": "Silicon Valley"
+          },
+          "lat": 37.3382,
+          "lon": -121.8863
+        },
+        {
+          "id": "us-ca-sanfrancisco",
+          "name": {
+            "en": "San Francisco",
+            "fr": "San Francisco"
+          },
+          "aliases": [
+            "SF",
+            "San Francisco"
+          ],
+          "metro": {
+            "en": "Bay Area",
+            "fr": "Baie de San Francisco"
+          },
+          "lat": 37.7749,
+          "lon": -122.4194
+        },
+        {
+          "id": "us-ca-losangeles",
+          "name": {
+            "en": "Los Angeles",
+            "fr": "Los Angeles"
+          },
+          "aliases": [
+            "LA",
+            "Los Angeles"
+          ],
+          "metro": null,
+          "lat": 34.0522,
+          "lon": -118.2437
+        },
+        {
+          "id": "us-ca-sandiego",
+          "name": {
+            "en": "San Diego",
+            "fr": "San Diego"
+          },
+          "aliases": [
+            "San Diego"
+          ],
+          "metro": null,
+          "lat": 32.7157,
+          "lon": -117.1611
+        }
+      ]
+    },
+    {
+      "code": "CO",
+      "iso": "US-CO",
+      "name": {
+        "en": "Colorado",
+        "fr": "Colorado"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "CT",
+      "iso": "US-CT",
+      "name": {
+        "en": "Connecticut",
+        "fr": "Connecticut"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "DE",
+      "iso": "US-DE",
+      "name": {
+        "en": "Delaware",
+        "fr": "Delaware"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "DC",
+      "iso": "US-DC",
+      "name": {
+        "en": "District of Columbia",
+        "fr": "District de Columbia"
+      },
+      "type": "district",
+      "cities": []
+    },
+    {
+      "code": "FL",
+      "iso": "US-FL",
+      "name": {
+        "en": "Florida",
+        "fr": "Floride"
+      },
+      "type": "state",
+      "cities": [
+        {
+          "id": "us-fl-miami",
+          "name": {
+            "en": "Miami",
+            "fr": "Miami"
+          },
+          "aliases": [
+            "Miami"
+          ],
+          "metro": null,
+          "lat": 25.7617,
+          "lon": -80.1918
+        }
+      ]
+    },
+    {
+      "code": "GA",
+      "iso": "US-GA",
+      "name": {
+        "en": "Georgia",
+        "fr": "Géorgie"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "HI",
+      "iso": "US-HI",
+      "name": {
+        "en": "Hawaii",
+        "fr": "Hawaï"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "ID",
+      "iso": "US-ID",
+      "name": {
+        "en": "Idaho",
+        "fr": "Idaho"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "IL",
+      "iso": "US-IL",
+      "name": {
+        "en": "Illinois",
+        "fr": "Illinois"
+      },
+      "type": "state",
+      "cities": [
+        {
+          "id": "us-il-chicago",
+          "name": {
+            "en": "Chicago",
+            "fr": "Chicago"
+          },
+          "aliases": [
+            "Chicago"
+          ],
+          "metro": null,
+          "lat": 41.8781,
+          "lon": -87.6298
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "iso": "US-IN",
+      "name": {
+        "en": "Indiana",
+        "fr": "Indiana"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "IA",
+      "iso": "US-IA",
+      "name": {
+        "en": "Iowa",
+        "fr": "Iowa"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "KS",
+      "iso": "US-KS",
+      "name": {
+        "en": "Kansas",
+        "fr": "Kansas"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "KY",
+      "iso": "US-KY",
+      "name": {
+        "en": "Kentucky",
+        "fr": "Kentucky"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "LA",
+      "iso": "US-LA",
+      "name": {
+        "en": "Louisiana",
+        "fr": "Louisiane"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "ME",
+      "iso": "US-ME",
+      "name": {
+        "en": "Maine",
+        "fr": "Maine"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "MD",
+      "iso": "US-MD",
+      "name": {
+        "en": "Maryland",
+        "fr": "Maryland"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "MA",
+      "iso": "US-MA",
+      "name": {
+        "en": "Massachusetts",
+        "fr": "Massachusetts"
+      },
+      "type": "state",
+      "cities": [
+        {
+          "id": "us-ma-boston",
+          "name": {
+            "en": "Boston",
+            "fr": "Boston"
+          },
+          "aliases": [
+            "Boston"
+          ],
+          "metro": null,
+          "lat": 42.3601,
+          "lon": -71.0589
+        }
+      ]
+    },
+    {
+      "code": "MI",
+      "iso": "US-MI",
+      "name": {
+        "en": "Michigan",
+        "fr": "Michigan"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "MN",
+      "iso": "US-MN",
+      "name": {
+        "en": "Minnesota",
+        "fr": "Minnesota"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "MS",
+      "iso": "US-MS",
+      "name": {
+        "en": "Mississippi",
+        "fr": "Mississippi"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "MO",
+      "iso": "US-MO",
+      "name": {
+        "en": "Missouri",
+        "fr": "Missouri"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "MT",
+      "iso": "US-MT",
+      "name": {
+        "en": "Montana",
+        "fr": "Montana"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "NE",
+      "iso": "US-NE",
+      "name": {
+        "en": "Nebraska",
+        "fr": "Nebraska"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "NV",
+      "iso": "US-NV",
+      "name": {
+        "en": "Nevada",
+        "fr": "Nevada"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "NH",
+      "iso": "US-NH",
+      "name": {
+        "en": "New Hampshire",
+        "fr": "New Hampshire"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "NJ",
+      "iso": "US-NJ",
+      "name": {
+        "en": "New Jersey",
+        "fr": "New Jersey"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "NM",
+      "iso": "US-NM",
+      "name": {
+        "en": "New Mexico",
+        "fr": "Nouveau-Mexique"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "NY",
+      "iso": "US-NY",
+      "name": {
+        "en": "New York",
+        "fr": "New York"
+      },
+      "type": "state",
+      "cities": [
+        {
+          "id": "us-ny-newyork",
+          "name": {
+            "en": "New York",
+            "fr": "New York"
+          },
+          "aliases": [
+            "NYC",
+            "New York City"
+          ],
+          "metro": {
+            "en": "New York City",
+            "fr": "New York"
+          },
+          "lat": 40.7128,
+          "lon": -74.006
+        }
+      ]
+    },
+    {
+      "code": "NC",
+      "iso": "US-NC",
+      "name": {
+        "en": "North Carolina",
+        "fr": "Caroline du Nord"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "ND",
+      "iso": "US-ND",
+      "name": {
+        "en": "North Dakota",
+        "fr": "Dakota du Nord"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "OH",
+      "iso": "US-OH",
+      "name": {
+        "en": "Ohio",
+        "fr": "Ohio"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "OK",
+      "iso": "US-OK",
+      "name": {
+        "en": "Oklahoma",
+        "fr": "Oklahoma"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "OR",
+      "iso": "US-OR",
+      "name": {
+        "en": "Oregon",
+        "fr": "Oregon"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "PA",
+      "iso": "US-PA",
+      "name": {
+        "en": "Pennsylvania",
+        "fr": "Pennsylvanie"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "RI",
+      "iso": "US-RI",
+      "name": {
+        "en": "Rhode Island",
+        "fr": "Rhode Island"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "SC",
+      "iso": "US-SC",
+      "name": {
+        "en": "South Carolina",
+        "fr": "Caroline du Sud"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "SD",
+      "iso": "US-SD",
+      "name": {
+        "en": "South Dakota",
+        "fr": "Dakota du Sud"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "TN",
+      "iso": "US-TN",
+      "name": {
+        "en": "Tennessee",
+        "fr": "Tennessee"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "TX",
+      "iso": "US-TX",
+      "name": {
+        "en": "Texas",
+        "fr": "Texas"
+      },
+      "type": "state",
+      "cities": [
+        {
+          "id": "us-tx-austin",
+          "name": {
+            "en": "Austin",
+            "fr": "Austin"
+          },
+          "aliases": [
+            "Austin"
+          ],
+          "metro": null,
+          "lat": 30.2672,
+          "lon": -97.7431
+        },
+        {
+          "id": "us-tx-houston",
+          "name": {
+            "en": "Houston",
+            "fr": "Houston"
+          },
+          "aliases": [
+            "Houston"
+          ],
+          "metro": null,
+          "lat": 29.7604,
+          "lon": -95.3698
+        },
+        {
+          "id": "us-tx-dallas",
+          "name": {
+            "en": "Dallas",
+            "fr": "Dallas"
+          },
+          "aliases": [
+            "Dallas"
+          ],
+          "metro": null,
+          "lat": 32.7767,
+          "lon": -96.797
+        }
+      ]
+    },
+    {
+      "code": "UT",
+      "iso": "US-UT",
+      "name": {
+        "en": "Utah",
+        "fr": "Utah"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "VT",
+      "iso": "US-VT",
+      "name": {
+        "en": "Vermont",
+        "fr": "Vermont"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "VA",
+      "iso": "US-VA",
+      "name": {
+        "en": "Virginia",
+        "fr": "Virginie"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "WA",
+      "iso": "US-WA",
+      "name": {
+        "en": "Washington",
+        "fr": "Washington"
+      },
+      "type": "state",
+      "cities": [
+        {
+          "id": "us-wa-seattle",
+          "name": {
+            "en": "Seattle",
+            "fr": "Seattle"
+          },
+          "aliases": [
+            "Seattle"
+          ],
+          "metro": null,
+          "lat": 47.6062,
+          "lon": -122.3321
+        }
+      ]
+    },
+    {
+      "code": "WV",
+      "iso": "US-WV",
+      "name": {
+        "en": "West Virginia",
+        "fr": "Virginie-Occidentale"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "WI",
+      "iso": "US-WI",
+      "name": {
+        "en": "Wisconsin",
+        "fr": "Wisconsin"
+      },
+      "type": "state",
+      "cities": []
+    },
+    {
+      "code": "WY",
+      "iso": "US-WY",
+      "name": {
+        "en": "Wyoming",
+        "fr": "Wyoming"
+      },
+      "type": "state",
+      "cities": []
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "code": "JP",
+  "iso3": "JPN",
+  "name": {
+    "en": "Japan",
+    "fr": "Japon"
+  },
+  "currency": "JPY",
+  "divisionLabel": {
+    "en": "Prefecture",
+    "fr": "Préfecture"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Tokyo, Osaka, and Kanagawa only.",
+    "fr": "Tokyo, Osaka et Kanagawa seulement."
+  },
+  "divisions": [
+    {
+      "code": "13",
+      "iso": "JP-13",
+      "name": {
+        "en": "Tokyo",
+        "fr": "Tokyo"
+      },
+      "type": "prefecture",
+      "cities": [
+        {
+          "id": "jp-13-tokyo",
+          "name": {
+            "en": "Tokyo",
+            "fr": "Tokyo"
+          },
+          "aliases": [
+            "Tokyo",
+            "Tōkyō"
+          ],
+          "metro": null,
+          "lat": 35.6762,
+          "lon": 139.6503
+        }
+      ]
+    },
+    {
+      "code": "27",
+      "iso": "JP-27",
+      "name": {
+        "en": "Osaka",
+        "fr": "Osaka"
+      },
+      "type": "prefecture",
+      "cities": [
+        {
+          "id": "jp-27-osaka",
+          "name": {
+            "en": "Osaka",
+            "fr": "Osaka"
+          },
+          "aliases": [
+            "Osaka"
+          ],
+          "metro": null,
+          "lat": 34.6937,
+          "lon": 135.5023
+        }
+      ]
+    },
+    {
+      "code": "14",
+      "iso": "JP-14",
+      "name": {
+        "en": "Kanagawa",
+        "fr": "Kanagawa"
+      },
+      "type": "prefecture",
+      "cities": [
+        {
+          "id": "jp-14-yokohama",
+          "name": {
+            "en": "Yokohama",
+            "fr": "Yokohama"
+          },
+          "aliases": [
+            "Yokohama"
+          ],
+          "metro": null,
+          "lat": 35.4437,
+          "lon": 139.638
+        }
+      ]
+    }
+  ]
+}

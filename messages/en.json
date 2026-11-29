@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "Passage — two cities, one move",
+    "description": "Compare cost of living, take-home pay, and the paperwork between two cities, at the right administrative level."
+  },
+  "brand": "Passage",
+  "tagline": "Two cities. The cost, the take-home, and what is left to do.",
+  "locale": { "fr": "FR", "en": "EN" },
+  "examples": {
+    "kicker": "Example moves",
+    "use": "Load this move"
+  },
+  "places": {
+    "kicker": "01 — Places",
+    "title": "From where, and to where",
+    "origin": "Origin",
+    "destination": "Destination",
+    "search": "Search for a city",
+    "searchPlaceholder": "Montreal, Dubai, San Jose…",
+    "country": "Country",
+    "division": "Division",
+    "city": "City",
+    "noCity": "No city is seeded for this division. Add one in the country file under data/locations.",
+    "partial": "Partial list",
+    "emptyOption": "Choose",
+    "metro": "Area"
+  },
+  "money": {
+    "kicker": "03 — Take-home",
+    "title": "What is left after tax",
+    "gross": "Annual gross salary at origin",
+    "offerToggle": "I have an offer denominated at the destination",
+    "offer": "Annual gross of the offer",
+    "takeHome": "Annual take-home",
+    "monthly": "Monthly take-home",
+    "effective": "Effective rate",
+    "grossRow": "Gross",
+    "incomeTax": "Income tax",
+    "social": "Contributions",
+    "details": "How it was calculated",
+    "taxable": "Taxable income",
+    "deduction": "Deduction",
+    "credit": "Credit",
+    "needCities": "Pick two cities to run the estimate.",
+    "needSalary": "Enter an annual gross to see take-home. The cost basket below does not wait for a salary.",
+    "incomplete": "A tax level is missing. Take-home below is too high until that file exists.",
+    "rate": "1 {from} = {rate} {to}",
+    "asOf": "Rate of {date}",
+    "live": "Live rate",
+    "cache": "Cached rate",
+    "fallback": "Fallback rate",
+    "identity": "Same currency",
+    "converted": "Destination gross is the origin gross, converted.",
+    "offerUsed": "Destination gross is the offer you typed, not a conversion.",
+    "limitations": "What the model leaves out",
+    "none": "No income tax at this level",
+    "filing": "Single filer · employment income · {year}"
+  },
+  "col": {
+    "kicker": "04 — Cost of living",
+    "title": "The basket, line by line",
+    "typical": "1 bedroom, typical rent",
+    "asking": "1 bedroom, asking rent",
+    "three": "3 bedrooms, typical rent",
+    "line": "Item",
+    "origin": "Origin",
+    "destination": "Destination",
+    "delta": "Gap in {currency}",
+    "sampleWarn": "At least one line is sample data. It is badged, and it is not a measurement.",
+    "mismatch": "The baskets do not share every line. The gap only covers lines present on both sides.",
+    "noSnapshot": "No cost basket for this city yet.",
+    "missingItem": "That rent is not in the basket.",
+    "rentShare": "The selected rent is {share} of monthly take-home.",
+    "known": "Known basket",
+    "sources": "Sources",
+    "asOf": "As of {date}",
+    "add": "To add one: copy data/col/_template.json to data/col/{city}.json."
+  },
+  "move": {
+    "kicker": "02 — Departure",
+    "title": "Countdown",
+    "date": "Move date",
+    "days": "{count} days",
+    "weeks": "{count} weeks",
+    "past": "Left {count} days ago",
+    "empty": "Pick a date. The countdown and the list use it as a marker, not as a visa calendar.",
+    "phaseLater": "Still far. Identity papers and entry status can be checked now, not improvised later.",
+    "phaseQuarter": "Inside three months. Housing, money, and health cover deserve a date.",
+    "phaseMonth": "Inside a month. What is not booked now gets done in a rush.",
+    "phaseWeek": "Inside a week. Copies, keys, and the emergency number.",
+    "phaseDone": "The date has passed. The list still covers whatever is unchecked."
+  },
+  "check": {
+    "kicker": "05 — Paperwork",
+    "title": "A list shaped by the destination",
+    "progress": "{done} of {total}",
+    "empty": "The list appears once origin and destination are set.",
+    "adapted": "List for a move from {origin} to {destination}.",
+    "categories": {
+      "documents": "Documents",
+      "status": "Status and visa",
+      "housing": "Housing",
+      "money": "Money",
+      "health": "Health",
+      "admin": "Admin",
+      "arrival": "Arrival",
+      "work": "Work"
+    }
+  },
+  "gaps": {
+    "no_country_rules": "No income-tax rules for {country} in {year}. Add a file under data/tax/{year}/.",
+    "no_division_rules": "No rules for {division} ({country}) in {year}. Take-home ignores that level, so it is too high.",
+    "no_col": "No cost basket for {city}.",
+    "no_col_item": "Item {item} is missing for {city}."
+  },
+  "quality": {
+    "official": "Official",
+    "official_rounded": "Official, rounded",
+    "published_secondary": "Secondary source",
+    "sample": "Sample",
+    "simplified": "Simplified"
+  },
+  "footer": {
+    "disclaimer": "Passage is a planning tool. It is not tax, legal, or immigration advice. Lines marked sample or simplified are not official measurements.",
+    "local": "The move stays on this computer.",
+    "extension": "A separate job tracker can read this move. The contract is in the README."
+  },
+  "states": {
+    "loading": "Loading places…",
+    "error": "The estimate did not complete.",
+    "retry": "Try again",
+    "saved": "Saved on this computer",
+    "calculating": "Calculating…",
+    "reset": "Clear this move"
+  },
+  "sameCity": "Same city on both sides. The exchange gap is zero when the currency is, too."
+}

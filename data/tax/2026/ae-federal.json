@@ -1,0 +1,59 @@
+{
+  "id": "ae-federal-2026",
+  "taxYear": 2026,
+  "countryCode": "AE",
+  "divisionCode": null,
+  "currency": "AED",
+  "name": { "en": "UAE personal income tax", "fr": "Impôt sur le revenu aux Émirats" },
+  "divisionIncomeTax": "none",
+  "sources": [
+    {
+      "title": "UAE government portal — the UAE does not levy income tax on individuals",
+      "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation",
+      "retrieved": "2026-11-29",
+      "publisher": "Government of the United Arab Emirates"
+    },
+    {
+      "title": "UAE government portal — unemployment insurance premiums (at most AED 5 or AED 10 a month)",
+      "url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
+      "retrieved": "2026-11-29",
+      "publisher": "Government of the United Arab Emirates"
+    }
+  ],
+  "notes": {
+    "en": "No personal income tax, in every emirate. The mandatory ILOE unemployment-insurance premium is AED 5 a month when monthly basic salary is AED 16,000 or less, and AED 10 a month above that. This model treats annual gross divided by 12 as a stand-in for basic salary.",
+    "fr": "Pas d'impôt sur le revenu des particuliers, dans tous les émirats. La prime obligatoire d'assurance chômage (ILOE) est de 5 AED par mois si le salaire de base mensuel est de 16 000 AED ou moins, et de 10 AED au-dessus. Ce modèle utilise le brut annuel divisé par 12 comme approximation du salaire de base."
+  },
+  "limitations": {
+    "en": "Expatriates are not in the UAE social-security scheme. End-of-service gratuity is an employer accrual, not an employee deduction, and is not subtracted. VAT is not an income tax. GCC-national pension contributions are not modelled.",
+    "fr": "Les personnes expatriées ne cotisent pas au régime de sécurité sociale des Émirats. La gratification de fin de service est une charge de l'employeur, pas une retenue salariale, et elle n'est pas soustraite. La TVA n'est pas un impôt sur le revenu. Les cotisations de retraite des ressortissants du CCG ne sont pas modélisées."
+  },
+  "profiles": {
+    "single": {
+      "noIncomeTax": {
+        "label": { "en": "No personal income tax", "fr": "Pas d'impôt sur le revenu des particuliers" }
+      },
+      "social": [
+        {
+          "id": "ae-iloe",
+          "label": { "en": "ILOE unemployment insurance", "fr": "Assurance chômage ILOE" },
+          "quality": "official",
+          "annualTiers": [
+            { "monthlyGrossAtMost": 16000, "annualAmount": 60 },
+            { "monthlyGrossAtMost": null, "annualAmount": 120 }
+          ],
+          "notes": {
+            "en": "AED 60 or AED 120 a year. The tier uses gross ÷ 12 as a proxy for basic salary.",
+            "fr": "60 ou 120 AED par an. Le palier utilise le brut ÷ 12 comme approximation du salaire de base."
+          },
+          "source": {
+            "title": "UAE unemployment insurance scheme — category premiums of at most AED 5 and AED 10 per month",
+            "url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
+            "retrieved": "2026-11-29",
+            "publisher": "Government of the United Arab Emirates"
+          }
+        }
+      ]
+    }
+  }
+}
