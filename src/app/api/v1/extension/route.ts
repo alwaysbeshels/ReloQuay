@@ -7,7 +7,7 @@ export function GET() {
     version: JOB_TRACKER_EXTENSION_VERSION,
     readOnly: true,
     description:
-      "Passage exposes a relocation context for a separate job-application tracker. It does not store applications.",
+      "ReloQuay exposes a relocation context for a separate job-application tracker. It does not store applications.",
     endpoints: [
       { method: "GET", path: "/api/v1/extension" },
       { method: "GET", path: "/api/v1/relocation-context", query: ["planId"] },

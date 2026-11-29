@@ -30,11 +30,11 @@
       "publisher": "Société de transport de Montréal"
     },
     {
-      "id": "passage-sample",
-      "title": "Passage sample basket. Round placeholders, not a price survey. Replace them in this file.",
+      "id": "reloquay-sample",
+      "title": "ReloQuay sample basket. Round placeholders, not a price survey. Replace them in this file.",
       "url": "data/col/ca-qc-montreal.json",
       "retrieved": "2026-11-29",
-      "publisher": "Passage"
+      "publisher": "ReloQuay"
     }
   ],
   "items": [
@@ -91,7 +91,7 @@
       "label": { "en": "Groceries", "fr": "Épicerie" },
       "monthly": 450,
       "quality": "sample",
-      "sourceId": "passage-sample",
+      "sourceId": "reloquay-sample",
       "basket": "baseline",
       "note": {
         "en": "Sample placeholder for one adult. Not measured.",
@@ -103,7 +103,7 @@
       "label": { "en": "Utilities", "fr": "Électricité et chauffage" },
       "monthly": 150,
       "quality": "sample",
-      "sourceId": "passage-sample",
+      "sourceId": "reloquay-sample",
       "basket": "baseline",
       "note": {
         "en": "Sample placeholder. Hydro-Québec bills vary with the building.",
@@ -115,7 +115,7 @@
       "label": { "en": "Home internet", "fr": "Internet à la maison" },
       "monthly": 70,
       "quality": "sample",
-      "sourceId": "passage-sample",
+      "sourceId": "reloquay-sample",
       "basket": "baseline",
       "note": {
         "en": "Sample placeholder.",

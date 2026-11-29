@@ -1,8 +1,8 @@
-# Passage
+# ReloQuay
 
 [Français](README.md)
 
-Passage compares two cities before a move. You pick origin and destination at the level that matters: **country → first-level division** (province, state, emirate, canton, region, prefecture — whatever that country uses) **→ city**. The dashboard shows cost of living, take-home pay after tax at every level that has rules, a move countdown, and a checklist that changes with the destination country.
+ReloQuay compares two cities before a move. You pick origin and destination at the level that matters: **country → first-level division** (province, state, emirate, canton, region, prefecture — whatever that country uses) **→ city**. The dashboard shows cost of living, take-home pay after tax at every level that has rules, a move countdown, and a checklist that changes with the destination country.
 
 The seed includes two moves: Montreal, Quebec, Canada → Dubai, Dubai emirate, United Arab Emirates; and Montreal → San Jose (Silicon Valley), California, United States. The interface defaults to French. English is at `/en`.
 
@@ -24,7 +24,7 @@ The app listens on [http://127.0.0.1:4317](http://127.0.0.1:4317).
 | `npm run lint` | ESLint |
 | `npm run build` | Production build |
 
-No account and no API key. Exchange rates come from a public feed; if it does not answer, `data/fx/fallback.json` (rates of 29 November 2026) is used. The current move is stored in `data/runtime/passage.db`, which is not committed.
+No account and no API key. Exchange rates come from a public feed; if it does not answer, `data/fx/fallback.json` (rates of 29 November 2026) is used. The current move is stored in `data/runtime/reloquay.db`, which is not committed.
 
 ## Stack
 
@@ -112,7 +112,7 @@ A country with no personal income tax, such as the UAE, says so in the file (`di
 
 ## Boundary for a job-application tracker
 
-Passage does not store applications, interviews, or resumes. Another project reads the move:
+ReloQuay does not store applications, interviews, or resumes. Another project reads the move:
 
 - `GET /api/v1/extension` describes the contract (version 1, read-only).
 - `GET /api/v1/relocation-context?planId=` returns the cities, the date, the gross amounts, and take-home.
@@ -121,9 +121,9 @@ The types live in `src/lib/extensions/job-tracker.ts`. A tracker should depend o
 
 ```mermaid
 flowchart LR
-  Passage[Passage]
+  ReloQuay[ReloQuay]
   Tracker[Job tracker, separate repository]
-  Passage -->|GET /api/v1/relocation-context| Tracker
+  ReloQuay -->|GET /api/v1/relocation-context| Tracker
 ```
 
 ## Data model

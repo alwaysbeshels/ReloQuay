@@ -9,11 +9,11 @@
   },
   "sources": [
     {
-      "id": "passage-sample",
-      "title": "Passage sample basket for Paris.",
+      "id": "reloquay-sample",
+      "title": "ReloQuay sample basket for Paris.",
       "url": "data/col/fr-idf-paris.json",
       "retrieved": "2026-11-29",
-      "publisher": "Passage"
+      "publisher": "ReloQuay"
     }
   ],
   "items": [
@@ -22,7 +22,7 @@
       "label": { "en": "1-bedroom, typical (sample)", "fr": "1 chambre, typique (exemple)" },
       "monthly": 1400,
       "quality": "sample",
-      "sourceId": "passage-sample",
+      "sourceId": "reloquay-sample",
       "basket": "rent",
       "note": { "en": "Round sample, not an INSEE or observatory figure.", "fr": "Exemple rond, pas un chiffre de l'Insee ni d'un observatoire." }
     },
@@ -31,7 +31,7 @@
       "label": { "en": "1-bedroom, asking (sample)", "fr": "1 chambre, demandé (exemple)" },
       "monthly": 1800,
       "quality": "sample",
-      "sourceId": "passage-sample",
+      "sourceId": "reloquay-sample",
       "basket": "rent",
       "note": { "en": "Round sample.", "fr": "Exemple rond." }
     },
@@ -40,7 +40,7 @@
       "label": { "en": "Groceries", "fr": "Courses" },
       "monthly": 350,
       "quality": "sample",
-      "sourceId": "passage-sample",
+      "sourceId": "reloquay-sample",
       "basket": "baseline",
       "note": { "en": "Sample placeholder.", "fr": "Exemple." }
     },
@@ -49,7 +49,7 @@
       "label": { "en": "Monthly transit pass", "fr": "Forfait de transport mensuel" },
       "monthly": 90,
       "quality": "sample",
-      "sourceId": "passage-sample",
+      "sourceId": "reloquay-sample",
       "basket": "baseline",
       "note": { "en": "Sample placeholder, not the current Navigo fare.", "fr": "Exemple, pas le tarif Navigo en vigueur." }
     }

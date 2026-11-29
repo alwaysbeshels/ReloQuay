@@ -5,7 +5,7 @@ import { crossRate, loadFallbackBook } from "@/lib/fx/fx";
 import { findCity, loadCountries } from "@/lib/locations/load";
 import { selectChecklist } from "@/lib/checklist/select";
 
-process.env.PASSAGE_FX = "fallback";
+process.env.RELOQUAY_FX = "fallback";
 
 describe("location hierarchy", () => {
   it("resolves the two moves the product has to support", () => {
@@ -53,9 +53,9 @@ describe("cost snapshots stay honest", () => {
       quality: "official",
     });
     expect(snapshot?.items.find((item) => item.id === "groceries")?.quality).toBe("sample");
-    const published = snapshot?.sources.filter((source) => source.id !== "passage-sample") ?? [];
+    const published = snapshot?.sources.filter((source) => source.id !== "reloquay-sample") ?? [];
     expect(published.every((source) => source.url.startsWith("http") && source.retrieved)).toBe(true);
-    expect(snapshot?.sources.find((source) => source.id === "passage-sample")?.url.startsWith("data/")).toBe(true);
+    expect(snapshot?.sources.find((source) => source.id === "reloquay-sample")?.url.startsWith("data/")).toBe(true);
   });
 
   it("does not invent a Dubai grocery split", () => {

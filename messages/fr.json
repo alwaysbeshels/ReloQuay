@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "Passage — deux villes, un départ",
+    "title": "ReloQuay — deux villes, un départ",
     "description": "Comparez le coût de la vie, le salaire net et les démarches entre deux villes, au bon découpage administratif."
   },
-  "brand": "Passage",
+  "brand": "ReloQuay",
   "tagline": "Deux villes. Le coût, le net, et ce qu'il reste à faire.",
   "locale": { "fr": "FR", "en": "EN" },
   "examples": {
@@ -121,7 +121,7 @@
     "simplified": "Simplifié"
   },
   "footer": {
-    "disclaimer": "Passage est un outil de planification. Ce n'est pas un avis fiscal, juridique ou d'immigration. Les lignes marquées « exemple » ou « simplifié » ne sont pas des mesures officielles.",
+    "disclaimer": "ReloQuay est un outil de planification. Ce n'est pas un avis fiscal, juridique ou d'immigration. Les lignes marquées « exemple » ou « simplifié » ne sont pas des mesures officielles.",
     "local": "Le trajet reste sur cet ordinateur.",
     "extension": "Un suivi de candidatures séparé peut lire ce trajet. Le contrat est dans le README."
   },

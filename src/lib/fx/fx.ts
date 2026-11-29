@@ -54,7 +54,7 @@ async function writeCache(book: RateBook): Promise<void> {
 }
 
 async function fetchLive(): Promise<RateBook | null> {
-  if (process.env.PASSAGE_FX === "fallback") return null;
+  if (process.env.RELOQUAY_FX === "fallback") return null;
   try {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 4000);
@@ -93,7 +93,7 @@ export async function getFxQuote(from: string, to: string): Promise<FxQuote> {
     };
   }
 
-  if (process.env.PASSAGE_FX === "fallback") {
+  if (process.env.RELOQUAY_FX === "fallback") {
     const fallback = loadFallbackBook();
     return {
       from,

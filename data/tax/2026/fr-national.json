@@ -77,10 +77,10 @@
             "fr": "Taux d'exemple pour la planification, pas un calcul URSSAF. Remplacez ce bloc par un tableau de cotisations quand vous en avez un."
           },
           "source": {
-            "title": "Passage planning assumption — flat 22% employee contribution. Not an official single rate.",
+            "title": "ReloQuay planning assumption — flat 22% employee contribution. Not an official single rate.",
             "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteurs-prive.html",
             "retrieved": "2026-11-29",
-            "publisher": "Passage (simplified); URSSAF publishes the real sector rates"
+            "publisher": "ReloQuay (simplified); URSSAF publishes the real sector rates"
           }
         }
       ]

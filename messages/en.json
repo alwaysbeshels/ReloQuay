@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "Passage — two cities, one move",
+    "title": "ReloQuay — two cities, one move",
     "description": "Compare cost of living, take-home pay, and the paperwork between two cities, at the right administrative level."
   },
-  "brand": "Passage",
+  "brand": "ReloQuay",
   "tagline": "Two cities. The cost, the take-home, and what is left to do.",
   "locale": { "fr": "FR", "en": "EN" },
   "examples": {
@@ -121,7 +121,7 @@
     "simplified": "Simplified"
   },
   "footer": {
-    "disclaimer": "Passage is a planning tool. It is not tax, legal, or immigration advice. Lines marked sample or simplified are not official measurements.",
+    "disclaimer": "ReloQuay is a planning tool. It is not tax, legal, or immigration advice. Lines marked sample or simplified are not official measurements.",
     "local": "The move stays on this computer.",
     "extension": "A separate job tracker can read this move. The contract is in the README."
   },

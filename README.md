@@ -1,8 +1,8 @@
-# Passage
+# ReloQuay
 
 [English](README.en.md)
 
-Passage compare deux villes avant un déménagement. On choisit l'origine et la destination au découpage qui compte vraiment : **pays → division de premier niveau** (province, État, émirat, canton, région, préfecture, ce que le pays utilise) **→ ville**. Le tableau montre le coût de la vie, le salaire net après l'impôt de chaque échelon, un compte à rebours, et une liste de démarches qui change avec le pays d'arrivée.
+ReloQuay compare deux villes avant un déménagement. On choisit l'origine et la destination au découpage qui compte vraiment : **pays → division de premier niveau** (province, État, émirat, canton, région, préfecture, ce que le pays utilise) **→ ville**. Le tableau montre le coût de la vie, le salaire net après l'impôt de chaque échelon, un compte à rebours, et une liste de démarches qui change avec le pays d'arrivée.
 
 Deux trajets sont dans le jeu de départ : Montréal, Québec, Canada → Dubaï, émirat de Dubaï, Émirats arabes unis ; et Montréal → San José (Silicon Valley), Californie, États-Unis. L'interface est en français par défaut, et en anglais sur `/en`.
 
@@ -24,7 +24,7 @@ L'application écoute sur [http://127.0.0.1:4317](http://127.0.0.1:4317).
 | `npm run lint` | ESLint |
 | `npm run build` | Build de production |
 
-Aucun compte, aucune clé d'API. Les taux de change viennent d'un flux public ; s'il ne répond pas, le fichier `data/fx/fallback.json` (cours du 29 novembre 2026) prend le relais. Le trajet en cours est écrit dans `data/runtime/passage.db`, qui n'est pas versionné.
+Aucun compte, aucune clé d'API. Les taux de change viennent d'un flux public ; s'il ne répond pas, le fichier `data/fx/fallback.json` (cours du 29 novembre 2026) prend le relais. Le trajet en cours est écrit dans `data/runtime/reloquay.db`, qui n'est pas versionné.
 
 ## Pile
 
@@ -112,7 +112,7 @@ Un pays sans impôt sur le revenu, comme les Émirats, le dit dans le fichier (`
 
 ## Frontière pour un suivi de candidatures
 
-Passage ne stocke ni candidatures, ni entretiens, ni CV. Un autre projet lit le trajet :
+ReloQuay ne stocke ni candidatures, ni entretiens, ni CV. Un autre projet lit le trajet :
 
 - `GET /api/v1/extension` décrit le contrat (version 1, lecture seule).
 - `GET /api/v1/relocation-context?planId=` renvoie les villes, la date, les bruts et les nets.
@@ -121,9 +121,9 @@ Les types vivent dans `src/lib/extensions/job-tracker.ts`. Le suivi dépend de c
 
 ```mermaid
 flowchart LR
-  Passage[Passage]
+  ReloQuay[ReloQuay]
   Tracker[Suivi de candidatures, autre dépôt]
-  Passage -->|GET /api/v1/relocation-context| Tracker
+  ReloQuay -->|GET /api/v1/relocation-context| Tracker
 ```
 
 ## Modèle de données

@@ -20,8 +20,8 @@ import type {
 } from "@/lib/types";
 
 const DISCLAIMER: Localized = {
-  fr: "Passage est un outil de planification pour une personne seule avec un seul revenu d'emploi et les crédits de base. Ce n'est pas une déclaration de revenus, ni un avis fiscal, juridique ou d'immigration.",
-  en: "Passage is a planning model for a single person with one employment income and basic credits only. It is not a tax return and not tax, legal, or immigration advice.",
+  fr: "ReloQuay est un outil de planification pour une personne seule avec un seul revenu d'emploi et les crédits de base. Ce n'est pas une déclaration de revenus, ni un avis fiscal, juridique ou d'immigration.",
+  en: "ReloQuay is a planning model for a single person with one employment income and basic credits only. It is not a tax return and not tax, legal, or immigration advice.",
 };
 
 const RENT_TIERS: RentTier[] = ["rent_1br_typical", "rent_1br_asking", "rent_3br_typical"];

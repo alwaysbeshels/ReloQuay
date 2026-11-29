@@ -23,7 +23,7 @@ function side(place: FlatCity | null) {
   };
 }
 
-/** Read-only context a job tracker can fetch. Passage does not call the tracker. */
+/** Read-only context a job tracker can fetch. ReloQuay does not call the tracker. */
 export async function buildRelocationContext(planId: string): Promise<JobTrackerRelocationContext | null> {
   const plan = getPlan(planId);
   if (!plan) return null;

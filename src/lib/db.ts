@@ -8,7 +8,7 @@ export function getDb(): DatabaseSync {
   if (database) return database;
   const dir = path.join(process.cwd(), "data", "runtime");
   fs.mkdirSync(dir, { recursive: true });
-  const db = new DatabaseSync(path.join(dir, "passage.db"));
+  const db = new DatabaseSync(path.join(dir, "reloquay.db"));
   db.exec(`
     CREATE TABLE IF NOT EXISTS plans (
       id TEXT PRIMARY KEY,

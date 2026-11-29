@@ -13,12 +13,12 @@ export async function generateMetadata({
   const { locale } = await params;
   if (locale === "en") {
     return {
-      title: "Passage — two cities, one move",
+      title: "ReloQuay — two cities, one move",
       description: "Compare cost of living, take-home pay, and the paperwork between two cities.",
     };
   }
   return {
-    title: "Passage — deux villes, un départ",
+    title: "ReloQuay — deux villes, un départ",
     description: "Comparez le coût de la vie, le salaire net et les démarches entre deux villes.",
   };
 }

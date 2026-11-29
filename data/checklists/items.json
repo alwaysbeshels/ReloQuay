@@ -96,8 +96,8 @@
       "when": { "international": true },
       "title": { "en": "Ask an advisor about the tax residence you are leaving", "fr": "Demander à un conseiller la résidence fiscale que vous quittez" },
       "detail": {
-        "en": "Leaving Canada can trigger departure tax. Leaving the United States can keep filing duties if you remain a citizen or a permanent resident. Passage does not compute either.",
-        "fr": "Quitter le Canada peut déclencher l'impôt de départ. Quitter les États-Unis peut maintenir des obligations de déclaration si vous restez citoyen ou résident permanent. Passage ne calcule ni l'un ni l'autre."
+        "en": "Leaving Canada can trigger departure tax. Leaving the United States can keep filing duties if you remain a citizen or a permanent resident. ReloQuay does not compute either.",
+        "fr": "Quitter le Canada peut déclencher l'impôt de départ. Quitter les États-Unis peut maintenir des obligations de déclaration si vous restez citoyen ou résident permanent. ReloQuay ne calcule ni l'un ni l'autre."
       }
     },
     {
@@ -126,8 +126,8 @@
       "when": { "always": true },
       "title": { "en": "Keep the offer, the start date, and the salary next to this plan", "fr": "Garder l'offre, la date de début et le salaire à côté de ce plan" },
       "detail": {
-        "en": "Keep the letter with this move. Passage does not track applications; a separate project can read the move.",
-        "fr": "Gardez la lettre avec ce trajet. Passage ne suit pas les candidatures ; un projet séparé peut lire le trajet."
+        "en": "Keep the letter with this move. ReloQuay does not track applications; a separate project can read the move.",
+        "fr": "Gardez la lettre avec ce trajet. ReloQuay ne suit pas les candidatures ; un projet séparé peut lire le trajet."
       }
     },
     {

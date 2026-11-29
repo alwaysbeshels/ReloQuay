@@ -1,9 +1,9 @@
 /**
  * Boundary for a separate job-application tracker.
  *
- * Passage does not store applications, interviews, or resumes.
+ * ReloQuay does not store applications, interviews, or resumes.
  * A tracker integrates by reading relocation context over HTTP and
- * by depending on these types only — not on Passage internals.
+ * by depending on these types only — not on ReloQuay internals.
  *
  *   GET /api/v1/extension
  *   GET /api/v1/relocation-context?planId=<id>
@@ -44,6 +44,6 @@ export type JobTrackerRelocationContext = {
 };
 
 export type JobTrackerBridge = {
-  /** The tracker calls this after it has read a context. Passage does not invoke it. */
+  /** The tracker calls this after it has read a context. ReloQuay does not invoke it. */
   onRelocationContext?(context: JobTrackerRelocationContext): Promise<void> | void;
 };
