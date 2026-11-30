@@ -1,0 +1,42 @@
+{
+  "code": "BW",
+  "iso3": "BWA",
+  "name": {
+    "en": "Botswana",
+    "fr": "Botswana"
+  },
+  "currency": "BWP",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "BW-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "bw-nat-gaborone",
+          "name": {
+            "en": "Gaborone",
+            "fr": "Gaborone"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -24.65451,
+          "lon": 25.90859
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "code": "ST",
+  "iso3": "STP",
+  "name": {
+    "en": "São Tomé & Príncipe",
+    "fr": "Sao Tomé-et-Principe"
+  },
+  "currency": "STN",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "ST-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "st-nat-sao-tome",
+          "name": {
+            "en": "São Tomé",
+            "fr": "São Tomé"
+          },
+          "aliases": [
+            "Sao Tome"
+          ],
+          "metro": null,
+          "lat": 0.33756,
+          "lon": 6.7299
+        }
+      ]
+    }
+  ]
+}

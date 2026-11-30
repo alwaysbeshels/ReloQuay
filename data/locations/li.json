@@ -1,0 +1,42 @@
+{
+  "code": "LI",
+  "iso3": "LIE",
+  "name": {
+    "en": "Liechtenstein",
+    "fr": "Liechtenstein"
+  },
+  "currency": "CHF",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "LI-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "li-nat-vaduz",
+          "name": {
+            "en": "Vaduz",
+            "fr": "Vaduz"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 47.14151,
+          "lon": 9.52154
+        }
+      ]
+    }
+  ]
+}

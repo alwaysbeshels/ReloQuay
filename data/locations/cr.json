@@ -1,0 +1,44 @@
+{
+  "code": "CR",
+  "iso3": "CRI",
+  "name": {
+    "en": "Costa Rica",
+    "fr": "Costa Rica"
+  },
+  "currency": "CRC",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "CR-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "cr-nat-san-jose",
+          "name": {
+            "en": "San José",
+            "fr": "San José"
+          },
+          "aliases": [
+            "San Jose"
+          ],
+          "metro": null,
+          "lat": 9.93388,
+          "lon": -84.08489
+        }
+      ]
+    }
+  ]
+}

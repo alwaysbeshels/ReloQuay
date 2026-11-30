@@ -1,0 +1,3271 @@
+{
+  "asOf": "2026-11-29",
+  "source": {
+    "id": "wb-price-level",
+    "title": "World Bank PPP conversion factor (PA.NUS.PPP) and official exchange rate (PA.NUS.FCRF), most recent value, scaled from the Montreal basket",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
+    "retrieved": "2026-11-29",
+    "publisher": "World Bank"
+  },
+  "summary": {
+    "en": "Planning basket. Amounts start from the Montreal basket, are scaled by the World Bank price level relative to Canada, then converted. This is not a survey of this city.",
+    "fr": "Panier de planification. Les montants partent du panier de Montréal, sont ajustés par le niveau de prix de la Banque mondiale par rapport au Canada, puis convertis. Ce n'est pas une enquête sur cette ville."
+  },
+  "rentNote": {
+    "en": "Scaled from Montreal’s published one-bedroom condo rent. Other sizes use a fixed factor (studio 0.78, two bedrooms 1.35, three bedrooms 1.65, house from 1.05 to 1.95). Not a local survey.",
+    "fr": "Calculé à partir du loyer publié d’un condo d’une chambre à Montréal. Les autres tailles utilisent un facteur fixe (studio 0,78, deux chambres 1,35, trois chambres 1,65, maison de 1,05 à 1,95). Pas une enquête locale."
+  },
+  "baselineNote": {
+    "en": "Scaled from the Montreal planning figure by the World Bank price level. The internet anchor is home internet only. Not a local survey.",
+    "fr": "Calculé à partir du chiffre de planification de Montréal et du niveau de prix de la Banque mondiale. Le point de départ d’internet est l’internet résidentiel seulement. Pas une enquête locale."
+  },
+  "countries": {
+    "AD": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 461,
+        "rent_condo_1": 591,
+        "rent_condo_2": 798,
+        "rent_condo_3": 975,
+        "rent_house_studio": 620,
+        "rent_house_1": 738,
+        "rent_house_2": 945,
+        "rent_house_3": 1152,
+        "utilities_electric_heat": 78,
+        "telecom_internet_mobile": 37,
+        "transport_pass": 57,
+        "groceries": 235
+      }
+    },
+    "AE": {
+      "currency": "AED",
+      "items": {
+        "rent_condo_studio": 1725,
+        "rent_condo_1": 2211,
+        "rent_condo_2": 2985,
+        "rent_condo_3": 3648,
+        "rent_house_studio": 2322,
+        "rent_house_1": 2764,
+        "rent_house_2": 3538,
+        "rent_house_3": 4312,
+        "utilities_electric_heat": 293,
+        "telecom_internet_mobile": 137,
+        "transport_pass": 215,
+        "groceries": 880
+      }
+    },
+    "AF": {
+      "currency": "AFN",
+      "items": {
+        "rent_condo_studio": 8451,
+        "rent_condo_1": 10835,
+        "rent_condo_2": 14627,
+        "rent_condo_3": 17878,
+        "rent_house_studio": 11377,
+        "rent_house_1": 13544,
+        "rent_house_2": 17336,
+        "rent_house_3": 21129,
+        "utilities_electric_heat": 1437,
+        "telecom_internet_mobile": 671,
+        "transport_pass": 1054,
+        "groceries": 4311
+      }
+    },
+    "AG": {
+      "currency": "XCD",
+      "items": {
+        "rent_condo_studio": 1386,
+        "rent_condo_1": 1777,
+        "rent_condo_2": 2399,
+        "rent_condo_3": 2932,
+        "rent_house_studio": 1866,
+        "rent_house_1": 2222,
+        "rent_house_2": 2844,
+        "rent_house_3": 3466,
+        "utilities_electric_heat": 236,
+        "telecom_internet_mobile": 110,
+        "transport_pass": 173,
+        "groceries": 707
+      }
+    },
+    "AL": {
+      "currency": "ALL",
+      "items": {
+        "rent_condo_studio": 28013,
+        "rent_condo_1": 35915,
+        "rent_condo_2": 48485,
+        "rent_condo_3": 59259,
+        "rent_house_studio": 37710,
+        "rent_house_1": 44893,
+        "rent_house_2": 57464,
+        "rent_house_3": 70034,
+        "utilities_electric_heat": 4763,
+        "telecom_internet_mobile": 2223,
+        "transport_pass": 3493,
+        "groceries": 14290
+      }
+    },
+    "AM": {
+      "currency": "AMD",
+      "items": {
+        "rent_condo_studio": 102160,
+        "rent_condo_1": 130974,
+        "rent_condo_2": 176815,
+        "rent_condo_3": 216107,
+        "rent_house_studio": 137522,
+        "rent_house_1": 163717,
+        "rent_house_2": 209558,
+        "rent_house_3": 255399,
+        "utilities_electric_heat": 17371,
+        "telecom_internet_mobile": 8106,
+        "transport_pass": 12738,
+        "groceries": 52112
+      }
+    },
+    "AO": {
+      "currency": "AOA",
+      "items": {
+        "rent_condo_studio": 242893,
+        "rent_condo_1": 311401,
+        "rent_condo_2": 420392,
+        "rent_condo_3": 513812,
+        "rent_house_studio": 326971,
+        "rent_house_1": 389252,
+        "rent_house_2": 498242,
+        "rent_house_3": 607233,
+        "utilities_electric_heat": 41300,
+        "telecom_internet_mobile": 19273,
+        "transport_pass": 30287,
+        "groceries": 123900
+      }
+    },
+    "AR": {
+      "currency": "ARS",
+      "items": {
+        "rent_condo_studio": 543169,
+        "rent_condo_1": 696370,
+        "rent_condo_2": 940100,
+        "rent_condo_3": 1149011,
+        "rent_house_studio": 731189,
+        "rent_house_1": 870463,
+        "rent_house_2": 1114192,
+        "rent_house_3": 1357922,
+        "utilities_electric_heat": 92357,
+        "telecom_internet_mobile": 43100,
+        "transport_pass": 67728,
+        "groceries": 277070
+      }
+    },
+    "AT": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 555,
+        "rent_condo_1": 711,
+        "rent_condo_2": 960,
+        "rent_condo_3": 1174,
+        "rent_house_studio": 747,
+        "rent_house_1": 889,
+        "rent_house_2": 1138,
+        "rent_house_3": 1387,
+        "utilities_electric_heat": 94,
+        "telecom_internet_mobile": 44,
+        "transport_pass": 69,
+        "groceries": 283
+      }
+    },
+    "AU": {
+      "currency": "AUD",
+      "items": {
+        "rent_condo_studio": 1004,
+        "rent_condo_1": 1288,
+        "rent_condo_2": 1738,
+        "rent_condo_3": 2125,
+        "rent_house_studio": 1352,
+        "rent_house_1": 1610,
+        "rent_house_2": 2060,
+        "rent_house_3": 2511,
+        "utilities_electric_heat": 171,
+        "telecom_internet_mobile": 80,
+        "transport_pass": 125,
+        "groceries": 512
+      }
+    },
+    "AZ": {
+      "currency": "AZN",
+      "items": {
+        "rent_condo_studio": 358,
+        "rent_condo_1": 459,
+        "rent_condo_2": 619,
+        "rent_condo_3": 757,
+        "rent_house_studio": 482,
+        "rent_house_1": 573,
+        "rent_house_2": 734,
+        "rent_house_3": 895,
+        "utilities_electric_heat": 61,
+        "telecom_internet_mobile": 28,
+        "transport_pass": 45,
+        "groceries": 183
+      }
+    },
+    "BA": {
+      "currency": "BAM",
+      "items": {
+        "rent_condo_studio": 532,
+        "rent_condo_1": 682,
+        "rent_condo_2": 921,
+        "rent_condo_3": 1126,
+        "rent_house_studio": 716,
+        "rent_house_1": 853,
+        "rent_house_2": 1092,
+        "rent_house_3": 1330,
+        "utilities_electric_heat": 90,
+        "telecom_internet_mobile": 42,
+        "transport_pass": 66,
+        "groceries": 271
+      }
+    },
+    "BB": {
+      "currency": "BBD",
+      "items": {
+        "rent_condo_studio": 1624,
+        "rent_condo_1": 2082,
+        "rent_condo_2": 2811,
+        "rent_condo_3": 3435,
+        "rent_house_studio": 2186,
+        "rent_house_1": 2602,
+        "rent_house_2": 3331,
+        "rent_house_3": 4060,
+        "utilities_electric_heat": 276,
+        "telecom_internet_mobile": 129,
+        "transport_pass": 202,
+        "groceries": 828
+      }
+    },
+    "BD": {
+      "currency": "BDT",
+      "items": {
+        "rent_condo_studio": 23466,
+        "rent_condo_1": 30084,
+        "rent_condo_2": 40613,
+        "rent_condo_3": 49639,
+        "rent_house_studio": 31588,
+        "rent_house_1": 37605,
+        "rent_house_2": 48134,
+        "rent_house_3": 58664,
+        "utilities_electric_heat": 3990,
+        "telecom_internet_mobile": 1862,
+        "transport_pass": 2926,
+        "groceries": 11970
+      }
+    },
+    "BE": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 551,
+        "rent_condo_1": 706,
+        "rent_condo_2": 953,
+        "rent_condo_3": 1165,
+        "rent_house_studio": 741,
+        "rent_house_1": 883,
+        "rent_house_2": 1130,
+        "rent_house_3": 1377,
+        "utilities_electric_heat": 94,
+        "telecom_internet_mobile": 44,
+        "transport_pass": 69,
+        "groceries": 281
+      }
+    },
+    "BF": {
+      "currency": "XOF",
+      "items": {
+        "rent_condo_studio": 165915,
+        "rent_condo_1": 212712,
+        "rent_condo_2": 287161,
+        "rent_condo_3": 350974,
+        "rent_house_studio": 223347,
+        "rent_house_1": 265890,
+        "rent_house_2": 340339,
+        "rent_house_3": 414788,
+        "utilities_electric_heat": 28211,
+        "telecom_internet_mobile": 13165,
+        "transport_pass": 20688,
+        "groceries": 84633
+      }
+    },
+    "BG": {
+      "currency": "BGN",
+      "items": {
+        "rent_condo_studio": 310,
+        "rent_condo_1": 397,
+        "rent_condo_2": 536,
+        "rent_condo_3": 655,
+        "rent_house_studio": 417,
+        "rent_house_1": 496,
+        "rent_house_2": 635,
+        "rent_house_3": 774,
+        "utilities_electric_heat": 53,
+        "telecom_internet_mobile": 25,
+        "transport_pass": 39,
+        "groceries": 158
+      }
+    },
+    "BH": {
+      "currency": "BHD",
+      "items": {
+        "rent_condo_studio": 120,
+        "rent_condo_1": 154,
+        "rent_condo_2": 208,
+        "rent_condo_3": 254,
+        "rent_house_studio": 162,
+        "rent_house_1": 192,
+        "rent_house_2": 246,
+        "rent_house_3": 300,
+        "utilities_electric_heat": 20,
+        "telecom_internet_mobile": 10,
+        "transport_pass": 15,
+        "groceries": 61
+      }
+    },
+    "BI": {
+      "currency": "BIF",
+      "items": {
+        "rent_condo_studio": 757129,
+        "rent_condo_1": 970678,
+        "rent_condo_2": 1310415,
+        "rent_condo_3": 1601619,
+        "rent_house_studio": 1019212,
+        "rent_house_1": 1213348,
+        "rent_house_2": 1553085,
+        "rent_house_3": 1892822,
+        "utilities_electric_heat": 128737,
+        "telecom_internet_mobile": 60077,
+        "transport_pass": 94407,
+        "groceries": 386211
+      }
+    },
+    "BJ": {
+      "currency": "XOF",
+      "items": {
+        "rent_condo_studio": 152885,
+        "rent_condo_1": 196007,
+        "rent_condo_2": 264609,
+        "rent_condo_3": 323411,
+        "rent_house_studio": 205807,
+        "rent_house_1": 245008,
+        "rent_house_2": 313611,
+        "rent_house_3": 382213,
+        "utilities_electric_heat": 25996,
+        "telecom_internet_mobile": 12131,
+        "transport_pass": 19063,
+        "groceries": 77987
+      }
+    },
+    "BN": {
+      "currency": "BND",
+      "items": {
+        "rent_condo_studio": 334,
+        "rent_condo_1": 428,
+        "rent_condo_2": 577,
+        "rent_condo_3": 706,
+        "rent_house_studio": 449,
+        "rent_house_1": 535,
+        "rent_house_2": 684,
+        "rent_house_3": 834,
+        "utilities_electric_heat": 57,
+        "telecom_internet_mobile": 26,
+        "transport_pass": 42,
+        "groceries": 170
+      }
+    },
+    "BO": {
+      "currency": "BOB",
+      "items": {
+        "rent_condo_studio": 3525,
+        "rent_condo_1": 4519,
+        "rent_condo_2": 6100,
+        "rent_condo_3": 7456,
+        "rent_house_studio": 4745,
+        "rent_house_1": 5648,
+        "rent_house_2": 7230,
+        "rent_house_3": 8811,
+        "utilities_electric_heat": 599,
+        "telecom_internet_mobile": 280,
+        "transport_pass": 439,
+        "groceries": 1798
+      }
+    },
+    "BR": {
+      "currency": "BRL",
+      "items": {
+        "rent_condo_studio": 1883,
+        "rent_condo_1": 2414,
+        "rent_condo_2": 3259,
+        "rent_condo_3": 3983,
+        "rent_house_studio": 2535,
+        "rent_house_1": 3017,
+        "rent_house_2": 3862,
+        "rent_house_3": 4707,
+        "utilities_electric_heat": 320,
+        "telecom_internet_mobile": 149,
+        "transport_pass": 235,
+        "groceries": 960
+      }
+    },
+    "BS": {
+      "currency": "BSD",
+      "items": {
+        "rent_condo_studio": 709,
+        "rent_condo_1": 909,
+        "rent_condo_2": 1227,
+        "rent_condo_3": 1499,
+        "rent_house_studio": 954,
+        "rent_house_1": 1136,
+        "rent_house_2": 1454,
+        "rent_house_3": 1772,
+        "utilities_electric_heat": 121,
+        "telecom_internet_mobile": 56,
+        "transport_pass": 88,
+        "groceries": 362
+      }
+    },
+    "BT": {
+      "currency": "BTN",
+      "items": {
+        "rent_condo_studio": 15801,
+        "rent_condo_1": 20257,
+        "rent_condo_2": 27347,
+        "rent_condo_3": 33424,
+        "rent_house_studio": 21270,
+        "rent_house_1": 25322,
+        "rent_house_2": 32412,
+        "rent_house_3": 39502,
+        "utilities_electric_heat": 2687,
+        "telecom_internet_mobile": 1254,
+        "transport_pass": 1970,
+        "groceries": 8060
+      }
+    },
+    "BW": {
+      "currency": "BWP",
+      "items": {
+        "rent_condo_studio": 4123,
+        "rent_condo_1": 5286,
+        "rent_condo_2": 7136,
+        "rent_condo_3": 8722,
+        "rent_house_studio": 5551,
+        "rent_house_1": 6608,
+        "rent_house_2": 8458,
+        "rent_house_3": 10308,
+        "utilities_electric_heat": 701,
+        "telecom_internet_mobile": 327,
+        "transport_pass": 514,
+        "groceries": 2103
+      }
+    },
+    "BY": {
+      "currency": "BYN",
+      "items": {
+        "rent_condo_studio": 661,
+        "rent_condo_1": 848,
+        "rent_condo_2": 1145,
+        "rent_condo_3": 1399,
+        "rent_house_studio": 890,
+        "rent_house_1": 1060,
+        "rent_house_2": 1357,
+        "rent_house_3": 1654,
+        "utilities_electric_heat": 112,
+        "telecom_internet_mobile": 52,
+        "transport_pass": 82,
+        "groceries": 337
+      }
+    },
+    "BZ": {
+      "currency": "BZD",
+      "items": {
+        "rent_condo_studio": 786,
+        "rent_condo_1": 1007,
+        "rent_condo_2": 1360,
+        "rent_condo_3": 1662,
+        "rent_house_studio": 1058,
+        "rent_house_1": 1259,
+        "rent_house_2": 1611,
+        "rent_house_3": 1964,
+        "utilities_electric_heat": 134,
+        "telecom_internet_mobile": 62,
+        "transport_pass": 98,
+        "groceries": 401
+      }
+    },
+    "CA": {
+      "currency": "CAD",
+      "items": {
+        "rent_condo_studio": 882,
+        "rent_condo_1": 1131,
+        "rent_condo_2": 1527,
+        "rent_condo_3": 1866,
+        "rent_house_studio": 1188,
+        "rent_house_1": 1414,
+        "rent_house_2": 1810,
+        "rent_house_3": 2205,
+        "utilities_electric_heat": 150,
+        "telecom_internet_mobile": 70,
+        "transport_pass": 110,
+        "groceries": 450
+      }
+    },
+    "CD": {
+      "currency": "CDF",
+      "items": {
+        "rent_condo_studio": 703760,
+        "rent_condo_1": 902256,
+        "rent_condo_2": 1218046,
+        "rent_condo_3": 1488722,
+        "rent_house_studio": 947369,
+        "rent_house_1": 1127820,
+        "rent_house_2": 1443610,
+        "rent_house_3": 1759399,
+        "utilities_electric_heat": 119663,
+        "telecom_internet_mobile": 55843,
+        "transport_pass": 87753,
+        "groceries": 358988
+      }
+    },
+    "CF": {
+      "currency": "XAF",
+      "items": {
+        "rent_condo_studio": 187974,
+        "rent_condo_1": 240992,
+        "rent_condo_2": 325339,
+        "rent_condo_3": 397637,
+        "rent_house_studio": 253042,
+        "rent_house_1": 301240,
+        "rent_house_2": 385587,
+        "rent_house_3": 469935,
+        "utilities_electric_heat": 31962,
+        "telecom_internet_mobile": 14916,
+        "transport_pass": 23439,
+        "groceries": 95885
+      }
+    },
+    "CG": {
+      "currency": "XAF",
+      "items": {
+        "rent_condo_studio": 154071,
+        "rent_condo_1": 197527,
+        "rent_condo_2": 266662,
+        "rent_condo_3": 325920,
+        "rent_house_studio": 207404,
+        "rent_house_1": 246909,
+        "rent_house_2": 316044,
+        "rent_house_3": 385178,
+        "utilities_electric_heat": 26197,
+        "telecom_internet_mobile": 12225,
+        "transport_pass": 19211,
+        "groceries": 78592
+      }
+    },
+    "CH": {
+      "currency": "CHF",
+      "items": {
+        "rent_condo_studio": 694,
+        "rent_condo_1": 889,
+        "rent_condo_2": 1201,
+        "rent_condo_3": 1467,
+        "rent_house_studio": 934,
+        "rent_house_1": 1112,
+        "rent_house_2": 1423,
+        "rent_house_3": 1734,
+        "utilities_electric_heat": 118,
+        "telecom_internet_mobile": 55,
+        "transport_pass": 86,
+        "groceries": 354
+      }
+    },
+    "CI": {
+      "currency": "XOF",
+      "items": {
+        "rent_condo_studio": 165007,
+        "rent_condo_1": 211548,
+        "rent_condo_2": 285590,
+        "rent_condo_3": 349054,
+        "rent_house_studio": 222125,
+        "rent_house_1": 264435,
+        "rent_house_2": 338477,
+        "rent_house_3": 412519,
+        "utilities_electric_heat": 28057,
+        "telecom_internet_mobile": 13093,
+        "transport_pass": 20575,
+        "groceries": 84170
+      }
+    },
+    "CL": {
+      "currency": "CLP",
+      "items": {
+        "rent_condo_studio": 363876,
+        "rent_condo_1": 466508,
+        "rent_condo_2": 629786,
+        "rent_condo_3": 769739,
+        "rent_house_studio": 489834,
+        "rent_house_1": 583135,
+        "rent_house_2": 746413,
+        "rent_house_3": 909691,
+        "utilities_electric_heat": 61871,
+        "telecom_internet_mobile": 28873,
+        "transport_pass": 45372,
+        "groceries": 185613
+      }
+    },
+    "CM": {
+      "currency": "XAF",
+      "items": {
+        "rent_condo_studio": 151338,
+        "rent_condo_1": 194023,
+        "rent_condo_2": 261931,
+        "rent_condo_3": 320138,
+        "rent_house_studio": 203724,
+        "rent_house_1": 242529,
+        "rent_house_2": 310437,
+        "rent_house_3": 378345,
+        "utilities_electric_heat": 25733,
+        "telecom_internet_mobile": 12009,
+        "transport_pass": 18871,
+        "groceries": 77198
+      }
+    },
+    "CN": {
+      "currency": "CNY",
+      "items": {
+        "rent_condo_studio": 2331,
+        "rent_condo_1": 2989,
+        "rent_condo_2": 4035,
+        "rent_condo_3": 4932,
+        "rent_house_studio": 3138,
+        "rent_house_1": 3736,
+        "rent_house_2": 4782,
+        "rent_house_3": 5828,
+        "utilities_electric_heat": 396,
+        "telecom_internet_mobile": 185,
+        "transport_pass": 291,
+        "groceries": 1189
+      }
+    },
+    "CO": {
+      "currency": "COP",
+      "items": {
+        "rent_condo_studio": 980098,
+        "rent_condo_1": 1256536,
+        "rent_condo_2": 1696323,
+        "rent_condo_3": 2073284,
+        "rent_house_studio": 1319362,
+        "rent_house_1": 1570669,
+        "rent_house_2": 2010457,
+        "rent_house_3": 2450244,
+        "utilities_electric_heat": 166649,
+        "telecom_internet_mobile": 77770,
+        "transport_pass": 122209,
+        "groceries": 499948
+      }
+    },
+    "CR": {
+      "currency": "CRC",
+      "items": {
+        "rent_condo_studio": 194266,
+        "rent_condo_1": 249060,
+        "rent_condo_2": 336230,
+        "rent_condo_3": 410948,
+        "rent_house_studio": 261513,
+        "rent_house_1": 311324,
+        "rent_house_2": 398495,
+        "rent_house_3": 485666,
+        "utilities_electric_heat": 33032,
+        "telecom_internet_mobile": 15415,
+        "transport_pass": 24223,
+        "groceries": 99095
+      }
+    },
+    "CU": {
+      "currency": "CUP",
+      "items": {
+        "rent_condo_studio": 6978,
+        "rent_condo_1": 8947,
+        "rent_condo_2": 12078,
+        "rent_condo_3": 14762,
+        "rent_house_studio": 9394,
+        "rent_house_1": 11183,
+        "rent_house_2": 14315,
+        "rent_house_3": 17446,
+        "utilities_electric_heat": 1187,
+        "telecom_internet_mobile": 554,
+        "transport_pass": 870,
+        "groceries": 3560
+      }
+    },
+    "CV": {
+      "currency": "CVE",
+      "items": {
+        "rent_condo_studio": 35571,
+        "rent_condo_1": 45604,
+        "rent_condo_2": 61565,
+        "rent_condo_3": 75247,
+        "rent_house_studio": 47884,
+        "rent_house_1": 57005,
+        "rent_house_2": 72966,
+        "rent_house_3": 88928,
+        "utilities_electric_heat": 6048,
+        "telecom_internet_mobile": 2823,
+        "transport_pass": 4435,
+        "groceries": 18145
+      }
+    },
+    "CY": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 438,
+        "rent_condo_1": 562,
+        "rent_condo_2": 758,
+        "rent_condo_3": 927,
+        "rent_house_studio": 590,
+        "rent_house_1": 702,
+        "rent_house_2": 899,
+        "rent_house_3": 1095,
+        "utilities_electric_heat": 74,
+        "telecom_internet_mobile": 35,
+        "transport_pass": 55,
+        "groceries": 223
+      }
+    },
+    "CZ": {
+      "currency": "CZK",
+      "items": {
+        "rent_condo_studio": 9831,
+        "rent_condo_1": 12603,
+        "rent_condo_2": 17014,
+        "rent_condo_3": 20795,
+        "rent_house_studio": 13233,
+        "rent_house_1": 15754,
+        "rent_house_2": 20165,
+        "rent_house_3": 24576,
+        "utilities_electric_heat": 1672,
+        "telecom_internet_mobile": 780,
+        "transport_pass": 1226,
+        "groceries": 5015
+      }
+    },
+    "DE": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 543,
+        "rent_condo_1": 696,
+        "rent_condo_2": 940,
+        "rent_condo_3": 1149,
+        "rent_house_studio": 731,
+        "rent_house_1": 870,
+        "rent_house_2": 1114,
+        "rent_house_3": 1358,
+        "utilities_electric_heat": 92,
+        "telecom_internet_mobile": 43,
+        "transport_pass": 68,
+        "groceries": 277
+      }
+    },
+    "DJ": {
+      "currency": "DJF",
+      "items": {
+        "rent_condo_studio": 61105,
+        "rent_condo_1": 78340,
+        "rent_condo_2": 105758,
+        "rent_condo_3": 129260,
+        "rent_house_studio": 82257,
+        "rent_house_1": 97924,
+        "rent_house_2": 125343,
+        "rent_house_3": 152762,
+        "utilities_electric_heat": 10390,
+        "telecom_internet_mobile": 4849,
+        "transport_pass": 7619,
+        "groceries": 31170
+      }
+    },
+    "DK": {
+      "currency": "DKK",
+      "items": {
+        "rent_condo_studio": 4685,
+        "rent_condo_1": 6006,
+        "rent_condo_2": 8108,
+        "rent_condo_3": 9910,
+        "rent_house_studio": 6306,
+        "rent_house_1": 7508,
+        "rent_house_2": 9610,
+        "rent_house_3": 11712,
+        "utilities_electric_heat": 797,
+        "telecom_internet_mobile": 372,
+        "transport_pass": 584,
+        "groceries": 2390
+      }
+    },
+    "DM": {
+      "currency": "XCD",
+      "items": {
+        "rent_condo_studio": 968,
+        "rent_condo_1": 1241,
+        "rent_condo_2": 1676,
+        "rent_condo_3": 2048,
+        "rent_house_studio": 1304,
+        "rent_house_1": 1552,
+        "rent_house_2": 1986,
+        "rent_house_3": 2421,
+        "utilities_electric_heat": 165,
+        "telecom_internet_mobile": 77,
+        "transport_pass": 121,
+        "groceries": 494
+      }
+    },
+    "DO": {
+      "currency": "DOP",
+      "items": {
+        "rent_condo_studio": 17219,
+        "rent_condo_1": 22076,
+        "rent_condo_2": 29802,
+        "rent_condo_3": 36425,
+        "rent_house_studio": 23180,
+        "rent_house_1": 27595,
+        "rent_house_2": 35321,
+        "rent_house_3": 43048,
+        "utilities_electric_heat": 2928,
+        "telecom_internet_mobile": 1366,
+        "transport_pass": 2147,
+        "groceries": 8783
+      }
+    },
+    "DZ": {
+      "currency": "DZD",
+      "items": {
+        "rent_condo_studio": 33135,
+        "rent_condo_1": 42481,
+        "rent_condo_2": 57350,
+        "rent_condo_3": 70094,
+        "rent_house_studio": 44605,
+        "rent_house_1": 53102,
+        "rent_house_2": 67970,
+        "rent_house_3": 82839,
+        "utilities_electric_heat": 5634,
+        "telecom_internet_mobile": 2629,
+        "transport_pass": 4132,
+        "groceries": 16902
+      }
+    },
+    "EC": {
+      "currency": "USD",
+      "items": {
+        "rent_condo_studio": 315,
+        "rent_condo_1": 404,
+        "rent_condo_2": 545,
+        "rent_condo_3": 667,
+        "rent_house_studio": 424,
+        "rent_house_1": 505,
+        "rent_house_2": 647,
+        "rent_house_3": 788,
+        "utilities_electric_heat": 54,
+        "telecom_internet_mobile": 25,
+        "transport_pass": 39,
+        "groceries": 161
+      }
+    },
+    "EE": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 447,
+        "rent_condo_1": 573,
+        "rent_condo_2": 774,
+        "rent_condo_3": 946,
+        "rent_house_studio": 602,
+        "rent_house_1": 717,
+        "rent_house_2": 917,
+        "rent_house_3": 1118,
+        "utilities_electric_heat": 76,
+        "telecom_internet_mobile": 35,
+        "transport_pass": 56,
+        "groceries": 228
+      }
+    },
+    "EG": {
+      "currency": "EGP",
+      "items": {
+        "rent_condo_studio": 6259,
+        "rent_condo_1": 8024,
+        "rent_condo_2": 10832,
+        "rent_condo_3": 13239,
+        "rent_house_studio": 8425,
+        "rent_house_1": 10030,
+        "rent_house_2": 12838,
+        "rent_house_3": 15647,
+        "utilities_electric_heat": 1064,
+        "telecom_internet_mobile": 497,
+        "transport_pass": 780,
+        "groceries": 3193
+      }
+    },
+    "ER": {
+      "currency": "ERN",
+      "items": {
+        "rent_condo_studio": 3642,
+        "rent_condo_1": 4669,
+        "rent_condo_2": 6304,
+        "rent_condo_3": 7705,
+        "rent_house_studio": 4903,
+        "rent_house_1": 5837,
+        "rent_house_2": 7471,
+        "rent_house_3": 9105,
+        "utilities_electric_heat": 619,
+        "telecom_internet_mobile": 289,
+        "transport_pass": 454,
+        "groceries": 1858
+      }
+    },
+    "ES": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 437,
+        "rent_condo_1": 560,
+        "rent_condo_2": 756,
+        "rent_condo_3": 924,
+        "rent_house_studio": 588,
+        "rent_house_1": 700,
+        "rent_house_2": 896,
+        "rent_house_3": 1092,
+        "utilities_electric_heat": 74,
+        "telecom_internet_mobile": 35,
+        "transport_pass": 54,
+        "groceries": 223
+      }
+    },
+    "ET": {
+      "currency": "ETB",
+      "items": {
+        "rent_condo_studio": 44619,
+        "rent_condo_1": 57203,
+        "rent_condo_2": 77224,
+        "rent_condo_3": 94385,
+        "rent_house_studio": 60063,
+        "rent_house_1": 71504,
+        "rent_house_2": 91525,
+        "rent_house_3": 111546,
+        "utilities_electric_heat": 7587,
+        "telecom_internet_mobile": 3540,
+        "transport_pass": 5564,
+        "groceries": 22760
+      }
+    },
+    "FI": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 577,
+        "rent_condo_1": 740,
+        "rent_condo_2": 999,
+        "rent_condo_3": 1221,
+        "rent_house_studio": 777,
+        "rent_house_1": 925,
+        "rent_house_2": 1184,
+        "rent_house_3": 1442,
+        "utilities_electric_heat": 98,
+        "telecom_internet_mobile": 46,
+        "transport_pass": 72,
+        "groceries": 294
+      }
+    },
+    "FJ": {
+      "currency": "FJD",
+      "items": {
+        "rent_condo_studio": 691,
+        "rent_condo_1": 886,
+        "rent_condo_2": 1196,
+        "rent_condo_3": 1462,
+        "rent_house_studio": 930,
+        "rent_house_1": 1107,
+        "rent_house_2": 1417,
+        "rent_house_3": 1727,
+        "utilities_electric_heat": 117,
+        "telecom_internet_mobile": 55,
+        "transport_pass": 86,
+        "groceries": 352
+      }
+    },
+    "FM": {
+      "currency": "USD",
+      "items": {
+        "rent_condo_studio": 711,
+        "rent_condo_1": 911,
+        "rent_condo_2": 1230,
+        "rent_condo_3": 1503,
+        "rent_house_studio": 957,
+        "rent_house_1": 1139,
+        "rent_house_2": 1458,
+        "rent_house_3": 1776,
+        "utilities_electric_heat": 121,
+        "telecom_internet_mobile": 56,
+        "transport_pass": 89,
+        "groceries": 362
+      }
+    },
+    "FR": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 518,
+        "rent_condo_1": 665,
+        "rent_condo_2": 897,
+        "rent_condo_3": 1097,
+        "rent_house_studio": 698,
+        "rent_house_1": 831,
+        "rent_house_2": 1063,
+        "rent_house_3": 1296,
+        "utilities_electric_heat": 88,
+        "telecom_internet_mobile": 41,
+        "transport_pass": 65,
+        "groceries": 264
+      }
+    },
+    "GA": {
+      "currency": "XAF",
+      "items": {
+        "rent_condo_studio": 165159,
+        "rent_condo_1": 211742,
+        "rent_condo_2": 285852,
+        "rent_condo_3": 349375,
+        "rent_house_studio": 222330,
+        "rent_house_1": 264678,
+        "rent_house_2": 338788,
+        "rent_house_3": 412898,
+        "utilities_electric_heat": 28083,
+        "telecom_internet_mobile": 13105,
+        "transport_pass": 20594,
+        "groceries": 84248
+      }
+    },
+    "GB": {
+      "currency": "GBP",
+      "items": {
+        "rent_condo_studio": 504,
+        "rent_condo_1": 647,
+        "rent_condo_2": 873,
+        "rent_condo_3": 1067,
+        "rent_house_studio": 679,
+        "rent_house_1": 808,
+        "rent_house_2": 1035,
+        "rent_house_3": 1261,
+        "utilities_electric_heat": 86,
+        "telecom_internet_mobile": 40,
+        "transport_pass": 63,
+        "groceries": 257
+      }
+    },
+    "GD": {
+      "currency": "XCD",
+      "items": {
+        "rent_condo_studio": 1135,
+        "rent_condo_1": 1455,
+        "rent_condo_2": 1965,
+        "rent_condo_3": 2401,
+        "rent_house_studio": 1528,
+        "rent_house_1": 1819,
+        "rent_house_2": 2329,
+        "rent_house_3": 2838,
+        "utilities_electric_heat": 193,
+        "telecom_internet_mobile": 90,
+        "transport_pass": 142,
+        "groceries": 579
+      }
+    },
+    "GE": {
+      "currency": "GEL",
+      "items": {
+        "rent_condo_studio": 633,
+        "rent_condo_1": 811,
+        "rent_condo_2": 1095,
+        "rent_condo_3": 1338,
+        "rent_house_studio": 852,
+        "rent_house_1": 1014,
+        "rent_house_2": 1298,
+        "rent_house_3": 1582,
+        "utilities_electric_heat": 108,
+        "telecom_internet_mobile": 50,
+        "transport_pass": 79,
+        "groceries": 323
+      }
+    },
+    "GH": {
+      "currency": "GHS",
+      "items": {
+        "rent_condo_studio": 3314,
+        "rent_condo_1": 4249,
+        "rent_condo_2": 5736,
+        "rent_condo_3": 7010,
+        "rent_house_studio": 4461,
+        "rent_house_1": 5311,
+        "rent_house_2": 6798,
+        "rent_house_3": 8285,
+        "utilities_electric_heat": 563,
+        "telecom_internet_mobile": 263,
+        "transport_pass": 413,
+        "groceries": 1690
+      }
+    },
+    "GM": {
+      "currency": "GMD",
+      "items": {
+        "rent_condo_studio": 13853,
+        "rent_condo_1": 17760,
+        "rent_condo_2": 23976,
+        "rent_condo_3": 29304,
+        "rent_house_studio": 18648,
+        "rent_house_1": 22200,
+        "rent_house_2": 28416,
+        "rent_house_3": 34632,
+        "utilities_electric_heat": 2355,
+        "telecom_internet_mobile": 1099,
+        "transport_pass": 1727,
+        "groceries": 7066
+      }
+    },
+    "GN": {
+      "currency": "GNF",
+      "items": {
+        "rent_condo_studio": 2266617,
+        "rent_condo_1": 2905919,
+        "rent_condo_2": 3922991,
+        "rent_condo_3": 4794766,
+        "rent_house_studio": 3051215,
+        "rent_house_1": 3632399,
+        "rent_house_2": 4649470,
+        "rent_house_3": 5666542,
+        "utilities_electric_heat": 385400,
+        "telecom_internet_mobile": 179854,
+        "transport_pass": 282627,
+        "groceries": 1156201
+      }
+    },
+    "GQ": {
+      "currency": "XAF",
+      "items": {
+        "rent_condo_studio": 182097,
+        "rent_condo_1": 233458,
+        "rent_condo_2": 315168,
+        "rent_condo_3": 385205,
+        "rent_house_studio": 245131,
+        "rent_house_1": 291822,
+        "rent_house_2": 373533,
+        "rent_house_3": 455243,
+        "utilities_electric_heat": 30963,
+        "telecom_internet_mobile": 14449,
+        "transport_pass": 22706,
+        "groceries": 92888
+      }
+    },
+    "GR": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 403,
+        "rent_condo_1": 517,
+        "rent_condo_2": 698,
+        "rent_condo_3": 853,
+        "rent_house_studio": 543,
+        "rent_house_1": 646,
+        "rent_house_2": 827,
+        "rent_house_3": 1008,
+        "utilities_electric_heat": 69,
+        "telecom_internet_mobile": 32,
+        "transport_pass": 50,
+        "groceries": 206
+      }
+    },
+    "GT": {
+      "currency": "GTQ",
+      "items": {
+        "rent_condo_studio": 2463,
+        "rent_condo_1": 3157,
+        "rent_condo_2": 4262,
+        "rent_condo_3": 5210,
+        "rent_house_studio": 3315,
+        "rent_house_1": 3947,
+        "rent_house_2": 5052,
+        "rent_house_3": 6157,
+        "utilities_electric_heat": 419,
+        "telecom_internet_mobile": 195,
+        "transport_pass": 307,
+        "groceries": 1256
+      }
+    },
+    "GW": {
+      "currency": "XOF",
+      "items": {
+        "rent_condo_studio": 151547,
+        "rent_condo_1": 194291,
+        "rent_condo_2": 262292,
+        "rent_condo_3": 320580,
+        "rent_house_studio": 204005,
+        "rent_house_1": 242863,
+        "rent_house_2": 310865,
+        "rent_house_3": 378867,
+        "utilities_electric_heat": 25768,
+        "telecom_internet_mobile": 12025,
+        "transport_pass": 18897,
+        "groceries": 77304
+      }
+    },
+    "GY": {
+      "currency": "GYD",
+      "items": {
+        "rent_condo_studio": 51250,
+        "rent_condo_1": 65705,
+        "rent_condo_2": 88702,
+        "rent_condo_3": 108413,
+        "rent_house_studio": 68990,
+        "rent_house_1": 82131,
+        "rent_house_2": 105128,
+        "rent_house_3": 128125,
+        "utilities_electric_heat": 8714,
+        "telecom_internet_mobile": 4067,
+        "transport_pass": 6390,
+        "groceries": 26143
+      }
+    },
+    "HN": {
+      "currency": "HNL",
+      "items": {
+        "rent_condo_studio": 9137,
+        "rent_condo_1": 11714,
+        "rent_condo_2": 15814,
+        "rent_condo_3": 19328,
+        "rent_house_studio": 12300,
+        "rent_house_1": 14643,
+        "rent_house_2": 18742,
+        "rent_house_3": 22842,
+        "utilities_electric_heat": 1554,
+        "telecom_internet_mobile": 725,
+        "transport_pass": 1139,
+        "groceries": 4661
+      }
+    },
+    "HR": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 360,
+        "rent_condo_1": 462,
+        "rent_condo_2": 623,
+        "rent_condo_3": 762,
+        "rent_house_studio": 485,
+        "rent_house_1": 577,
+        "rent_house_2": 739,
+        "rent_house_3": 900,
+        "utilities_electric_heat": 61,
+        "telecom_internet_mobile": 29,
+        "transport_pass": 45,
+        "groceries": 184
+      }
+    },
+    "HT": {
+      "currency": "HTG",
+      "items": {
+        "rent_condo_studio": 84461,
+        "rent_condo_1": 108284,
+        "rent_condo_2": 146183,
+        "rent_condo_3": 178668,
+        "rent_house_studio": 113698,
+        "rent_house_1": 135355,
+        "rent_house_2": 173254,
+        "rent_house_3": 211153,
+        "utilities_electric_heat": 14361,
+        "telecom_internet_mobile": 6702,
+        "transport_pass": 10532,
+        "groceries": 43084
+      }
+    },
+    "HU": {
+      "currency": "HUF",
+      "items": {
+        "rent_condo_studio": 130344,
+        "rent_condo_1": 167108,
+        "rent_condo_2": 225596,
+        "rent_condo_3": 275728,
+        "rent_house_studio": 175463,
+        "rent_house_1": 208885,
+        "rent_house_2": 267373,
+        "rent_house_3": 325860,
+        "utilities_electric_heat": 22163,
+        "telecom_internet_mobile": 10343,
+        "transport_pass": 16253,
+        "groceries": 66489
+      }
+    },
+    "ID": {
+      "currency": "IDR",
+      "items": {
+        "rent_condo_studio": 3896319,
+        "rent_condo_1": 4995281,
+        "rent_condo_2": 6743629,
+        "rent_condo_3": 8242214,
+        "rent_house_studio": 5245045,
+        "rent_house_1": 6244101,
+        "rent_house_2": 7992450,
+        "rent_house_3": 9740798,
+        "utilities_electric_heat": 662504,
+        "telecom_internet_mobile": 309169,
+        "transport_pass": 485836,
+        "groceries": 1987512
+      }
+    },
+    "IE": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 574,
+        "rent_condo_1": 736,
+        "rent_condo_2": 994,
+        "rent_condo_3": 1215,
+        "rent_house_studio": 773,
+        "rent_house_1": 921,
+        "rent_house_2": 1178,
+        "rent_house_3": 1436,
+        "utilities_electric_heat": 98,
+        "telecom_internet_mobile": 46,
+        "transport_pass": 72,
+        "groceries": 293
+      }
+    },
+    "IL": {
+      "currency": "ILS",
+      "items": {
+        "rent_condo_studio": 2497,
+        "rent_condo_1": 3201,
+        "rent_condo_2": 4322,
+        "rent_condo_3": 5282,
+        "rent_house_studio": 3361,
+        "rent_house_1": 4001,
+        "rent_house_2": 5122,
+        "rent_house_3": 6242,
+        "utilities_electric_heat": 425,
+        "telecom_internet_mobile": 198,
+        "transport_pass": 311,
+        "groceries": 1274
+      }
+    },
+    "IN": {
+      "currency": "INR",
+      "items": {
+        "rent_condo_studio": 15883,
+        "rent_condo_1": 20362,
+        "rent_condo_2": 27489,
+        "rent_condo_3": 33598,
+        "rent_house_studio": 21380,
+        "rent_house_1": 25453,
+        "rent_house_2": 32580,
+        "rent_house_3": 39707,
+        "utilities_electric_heat": 2701,
+        "telecom_internet_mobile": 1260,
+        "transport_pass": 1980,
+        "groceries": 8102
+      }
+    },
+    "IQ": {
+      "currency": "IQD",
+      "items": {
+        "rent_condo_studio": 424877,
+        "rent_condo_1": 544714,
+        "rent_condo_2": 735364,
+        "rent_condo_3": 898778,
+        "rent_house_studio": 571950,
+        "rent_house_1": 680892,
+        "rent_house_2": 871542,
+        "rent_house_3": 1062192,
+        "utilities_electric_heat": 72243,
+        "telecom_internet_mobile": 33714,
+        "transport_pass": 52978,
+        "groceries": 216730
+      }
+    },
+    "IR": {
+      "currency": "IRR",
+      "items": {
+        "rent_condo_studio": 5118634523,
+        "rent_condo_1": 6562351952,
+        "rent_condo_2": 8859175135,
+        "rent_condo_3": 10827880721,
+        "rent_house_studio": 6890469550,
+        "rent_house_1": 8202939940,
+        "rent_house_2": 10499763123,
+        "rent_house_3": 12796586306,
+        "utilities_electric_heat": 870338455,
+        "telecom_internet_mobile": 406157946,
+        "transport_pass": 638248200,
+        "groceries": 2611015366
+      }
+    },
+    "IS": {
+      "currency": "ISK",
+      "items": {
+        "rent_condo_studio": 109574,
+        "rent_condo_1": 140480,
+        "rent_condo_2": 189648,
+        "rent_condo_3": 231791,
+        "rent_house_studio": 147504,
+        "rent_house_1": 175600,
+        "rent_house_2": 224767,
+        "rent_house_3": 273935,
+        "utilities_electric_heat": 18631,
+        "telecom_internet_mobile": 8695,
+        "transport_pass": 13663,
+        "groceries": 55894
+      }
+    },
+    "IT": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 467,
+        "rent_condo_1": 599,
+        "rent_condo_2": 808,
+        "rent_condo_3": 988,
+        "rent_house_studio": 628,
+        "rent_house_1": 748,
+        "rent_house_2": 958,
+        "rent_house_3": 1167,
+        "utilities_electric_heat": 79,
+        "telecom_internet_mobile": 37,
+        "transport_pass": 58,
+        "groceries": 238
+      }
+    },
+    "JM": {
+      "currency": "JMD",
+      "items": {
+        "rent_condo_studio": 70225,
+        "rent_condo_1": 90032,
+        "rent_condo_2": 121543,
+        "rent_condo_3": 148553,
+        "rent_house_studio": 94533,
+        "rent_house_1": 112540,
+        "rent_house_2": 144051,
+        "rent_house_3": 175562,
+        "utilities_electric_heat": 11941,
+        "telecom_internet_mobile": 5572,
+        "transport_pass": 8756,
+        "groceries": 35822
+      }
+    },
+    "JO": {
+      "currency": "JOD",
+      "items": {
+        "rent_condo_studio": 222,
+        "rent_condo_1": 285,
+        "rent_condo_2": 385,
+        "rent_condo_3": 471,
+        "rent_house_studio": 299,
+        "rent_house_1": 357,
+        "rent_house_2": 456,
+        "rent_house_3": 556,
+        "utilities_electric_heat": 38,
+        "telecom_internet_mobile": 18,
+        "transport_pass": 28,
+        "groceries": 113
+      }
+    },
+    "JP": {
+      "currency": "JPY",
+      "items": {
+        "rent_condo_studio": 76714,
+        "rent_condo_1": 98351,
+        "rent_condo_2": 132774,
+        "rent_condo_3": 162280,
+        "rent_house_studio": 103269,
+        "rent_house_1": 122939,
+        "rent_house_2": 157362,
+        "rent_house_3": 191785,
+        "utilities_electric_heat": 13044,
+        "telecom_internet_mobile": 6087,
+        "transport_pass": 9566,
+        "groceries": 39132
+      }
+    },
+    "KE": {
+      "currency": "KES",
+      "items": {
+        "rent_condo_studio": 32492,
+        "rent_condo_1": 41656,
+        "rent_condo_2": 56236,
+        "rent_condo_3": 68732,
+        "rent_house_studio": 43739,
+        "rent_house_1": 52070,
+        "rent_house_2": 66650,
+        "rent_house_3": 81229,
+        "utilities_electric_heat": 5525,
+        "telecom_internet_mobile": 2578,
+        "transport_pass": 4051,
+        "groceries": 16574
+      }
+    },
+    "KG": {
+      "currency": "KGS",
+      "items": {
+        "rent_condo_studio": 21663,
+        "rent_condo_1": 27773,
+        "rent_condo_2": 37493,
+        "rent_condo_3": 45825,
+        "rent_house_studio": 29161,
+        "rent_house_1": 34716,
+        "rent_house_2": 44436,
+        "rent_house_3": 54156,
+        "utilities_electric_heat": 3683,
+        "telecom_internet_mobile": 1719,
+        "transport_pass": 2701,
+        "groceries": 11050
+      }
+    },
+    "KH": {
+      "currency": "KHR",
+      "items": {
+        "rent_condo_studio": 1016844,
+        "rent_condo_1": 1303646,
+        "rent_condo_2": 1759922,
+        "rent_condo_3": 2151016,
+        "rent_house_studio": 1368828,
+        "rent_house_1": 1629558,
+        "rent_house_2": 2085834,
+        "rent_house_3": 2542110,
+        "utilities_electric_heat": 172897,
+        "telecom_internet_mobile": 80685,
+        "transport_pass": 126791,
+        "groceries": 518692
+      }
+    },
+    "KI": {
+      "currency": "AUD",
+      "items": {
+        "rent_condo_studio": 724,
+        "rent_condo_1": 928,
+        "rent_condo_2": 1253,
+        "rent_condo_3": 1532,
+        "rent_house_studio": 975,
+        "rent_house_1": 1161,
+        "rent_house_2": 1486,
+        "rent_house_3": 1811,
+        "utilities_electric_heat": 123,
+        "telecom_internet_mobile": 57,
+        "transport_pass": 90,
+        "groceries": 369
+      }
+    },
+    "KM": {
+      "currency": "KMF",
+      "items": {
+        "rent_condo_studio": 161925,
+        "rent_condo_1": 207596,
+        "rent_condo_2": 280255,
+        "rent_condo_3": 342534,
+        "rent_house_studio": 217976,
+        "rent_house_1": 259496,
+        "rent_house_2": 332154,
+        "rent_house_3": 404813,
+        "utilities_electric_heat": 27533,
+        "telecom_internet_mobile": 12849,
+        "transport_pass": 20191,
+        "groceries": 82598
+      }
+    },
+    "KN": {
+      "currency": "XCD",
+      "items": {
+        "rent_condo_studio": 1373,
+        "rent_condo_1": 1760,
+        "rent_condo_2": 2376,
+        "rent_condo_3": 2904,
+        "rent_house_studio": 1848,
+        "rent_house_1": 2200,
+        "rent_house_2": 2816,
+        "rent_house_3": 3432,
+        "utilities_electric_heat": 233,
+        "telecom_internet_mobile": 109,
+        "transport_pass": 171,
+        "groceries": 700
+      }
+    },
+    "KR": {
+      "currency": "KRW",
+      "items": {
+        "rent_condo_studio": 567657,
+        "rent_condo_1": 727765,
+        "rent_condo_2": 982483,
+        "rent_condo_3": 1200812,
+        "rent_house_studio": 764153,
+        "rent_house_1": 909706,
+        "rent_house_2": 1164424,
+        "rent_house_3": 1419142,
+        "utilities_electric_heat": 96521,
+        "telecom_internet_mobile": 45043,
+        "transport_pass": 70782,
+        "groceries": 289562
+      }
+    },
+    "KW": {
+      "currency": "KWD",
+      "items": {
+        "rent_condo_studio": 132,
+        "rent_condo_1": 170,
+        "rent_condo_2": 229,
+        "rent_condo_3": 280,
+        "rent_house_studio": 178,
+        "rent_house_1": 212,
+        "rent_house_2": 272,
+        "rent_house_3": 331,
+        "utilities_electric_heat": 23,
+        "telecom_internet_mobile": 11,
+        "transport_pass": 17,
+        "groceries": 68
+      }
+    },
+    "KZ": {
+      "currency": "KZT",
+      "items": {
+        "rent_condo_studio": 112629,
+        "rent_condo_1": 144397,
+        "rent_condo_2": 194935,
+        "rent_condo_3": 238254,
+        "rent_house_studio": 151616,
+        "rent_house_1": 180496,
+        "rent_house_2": 231034,
+        "rent_house_3": 281573,
+        "utilities_electric_heat": 19151,
+        "telecom_internet_mobile": 8937,
+        "transport_pass": 14044,
+        "groceries": 57452
+      }
+    },
+    "LA": {
+      "currency": "LAK",
+      "items": {
+        "rent_condo_studio": 3751185,
+        "rent_condo_1": 4809212,
+        "rent_condo_2": 6492436,
+        "rent_condo_3": 7935199,
+        "rent_house_studio": 5049672,
+        "rent_house_1": 6011514,
+        "rent_house_2": 7694738,
+        "rent_house_3": 9377962,
+        "utilities_electric_heat": 637826,
+        "telecom_internet_mobile": 297652,
+        "transport_pass": 467739,
+        "groceries": 1913479
+      }
+    },
+    "LB": {
+      "currency": "LBP",
+      "items": {
+        "rent_condo_studio": 25196374,
+        "rent_condo_1": 32303043,
+        "rent_condo_2": 43609109,
+        "rent_condo_3": 53300022,
+        "rent_house_studio": 33918196,
+        "rent_house_1": 40378804,
+        "rent_house_2": 51684869,
+        "rent_house_3": 62990935,
+        "utilities_electric_heat": 4284223,
+        "telecom_internet_mobile": 1999304,
+        "transport_pass": 3141764,
+        "groceries": 12852670
+      }
+    },
+    "LC": {
+      "currency": "XCD",
+      "items": {
+        "rent_condo_studio": 1029,
+        "rent_condo_1": 1320,
+        "rent_condo_2": 1781,
+        "rent_condo_3": 2177,
+        "rent_house_studio": 1386,
+        "rent_house_1": 1649,
+        "rent_house_2": 2111,
+        "rent_house_3": 2573,
+        "utilities_electric_heat": 175,
+        "telecom_internet_mobile": 82,
+        "transport_pass": 128,
+        "groceries": 525
+      }
+    },
+    "LK": {
+      "currency": "LKR",
+      "items": {
+        "rent_condo_studio": 72369,
+        "rent_condo_1": 92781,
+        "rent_condo_2": 125255,
+        "rent_condo_3": 153089,
+        "rent_house_studio": 97420,
+        "rent_house_1": 115977,
+        "rent_house_2": 148450,
+        "rent_house_3": 180923,
+        "utilities_electric_heat": 12305,
+        "telecom_internet_mobile": 5742,
+        "transport_pass": 9024,
+        "groceries": 36916
+      }
+    },
+    "LR": {
+      "currency": "LRD",
+      "items": {
+        "rent_condo_studio": 294,
+        "rent_condo_1": 377,
+        "rent_condo_2": 509,
+        "rent_condo_3": 622,
+        "rent_house_studio": 396,
+        "rent_house_1": 471,
+        "rent_house_2": 603,
+        "rent_house_3": 735,
+        "utilities_electric_heat": 50,
+        "telecom_internet_mobile": 23,
+        "transport_pass": 37,
+        "groceries": 150
+      }
+    },
+    "LS": {
+      "currency": "LSL",
+      "items": {
+        "rent_condo_studio": 4394,
+        "rent_condo_1": 5633,
+        "rent_condo_2": 7605,
+        "rent_condo_3": 9295,
+        "rent_house_studio": 5915,
+        "rent_house_1": 7042,
+        "rent_house_2": 9013,
+        "rent_house_3": 10985,
+        "utilities_electric_heat": 747,
+        "telecom_internet_mobile": 349,
+        "transport_pass": 548,
+        "groceries": 2241
+      }
+    },
+    "LT": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 393,
+        "rent_condo_1": 503,
+        "rent_condo_2": 679,
+        "rent_condo_3": 830,
+        "rent_house_studio": 528,
+        "rent_house_1": 629,
+        "rent_house_2": 805,
+        "rent_house_3": 981,
+        "utilities_electric_heat": 67,
+        "telecom_internet_mobile": 31,
+        "transport_pass": 49,
+        "groceries": 200
+      }
+    },
+    "LU": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 637,
+        "rent_condo_1": 816,
+        "rent_condo_2": 1102,
+        "rent_condo_3": 1347,
+        "rent_house_studio": 857,
+        "rent_house_1": 1021,
+        "rent_house_2": 1306,
+        "rent_house_3": 1592,
+        "utilities_electric_heat": 108,
+        "telecom_internet_mobile": 51,
+        "transport_pass": 79,
+        "groceries": 325
+      }
+    },
+    "LV": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 386,
+        "rent_condo_1": 495,
+        "rent_condo_2": 668,
+        "rent_condo_3": 817,
+        "rent_house_studio": 520,
+        "rent_house_1": 619,
+        "rent_house_2": 792,
+        "rent_house_3": 965,
+        "utilities_electric_heat": 66,
+        "telecom_internet_mobile": 31,
+        "transport_pass": 48,
+        "groceries": 197
+      }
+    },
+    "LY": {
+      "currency": "LYD",
+      "items": {
+        "rent_condo_studio": 1878,
+        "rent_condo_1": 2407,
+        "rent_condo_2": 3250,
+        "rent_condo_3": 3972,
+        "rent_house_studio": 2528,
+        "rent_house_1": 3009,
+        "rent_house_2": 3852,
+        "rent_house_3": 4694,
+        "utilities_electric_heat": 319,
+        "telecom_internet_mobile": 149,
+        "transport_pass": 234,
+        "groceries": 958
+      }
+    },
+    "MA": {
+      "currency": "MAD",
+      "items": {
+        "rent_condo_studio": 3131,
+        "rent_condo_1": 4014,
+        "rent_condo_2": 5419,
+        "rent_condo_3": 6623,
+        "rent_house_studio": 4215,
+        "rent_house_1": 5017,
+        "rent_house_2": 6422,
+        "rent_house_3": 7827,
+        "utilities_electric_heat": 532,
+        "telecom_internet_mobile": 248,
+        "transport_pass": 390,
+        "groceries": 1597
+      }
+    },
+    "MD": {
+      "currency": "MDL",
+      "items": {
+        "rent_condo_studio": 5861,
+        "rent_condo_1": 7514,
+        "rent_condo_2": 10144,
+        "rent_condo_3": 12399,
+        "rent_house_studio": 7890,
+        "rent_house_1": 9393,
+        "rent_house_2": 12023,
+        "rent_house_3": 14653,
+        "utilities_electric_heat": 997,
+        "telecom_internet_mobile": 465,
+        "transport_pass": 731,
+        "groceries": 2990
+      }
+    },
+    "ME": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 282,
+        "rent_condo_1": 362,
+        "rent_condo_2": 489,
+        "rent_condo_3": 598,
+        "rent_house_studio": 380,
+        "rent_house_1": 453,
+        "rent_house_2": 579,
+        "rent_house_3": 706,
+        "utilities_electric_heat": 48,
+        "telecom_internet_mobile": 22,
+        "transport_pass": 35,
+        "groceries": 144
+      }
+    },
+    "MG": {
+      "currency": "MGA",
+      "items": {
+        "rent_condo_studio": 1047475,
+        "rent_condo_1": 1342917,
+        "rent_condo_2": 1812937,
+        "rent_condo_3": 2215812,
+        "rent_house_studio": 1410062,
+        "rent_house_1": 1678646,
+        "rent_house_2": 2148667,
+        "rent_house_3": 2618687,
+        "utilities_electric_heat": 178106,
+        "telecom_internet_mobile": 83116,
+        "transport_pass": 130611,
+        "groceries": 534317
+      }
+    },
+    "MH": {
+      "currency": "USD",
+      "items": {
+        "rent_condo_studio": 702,
+        "rent_condo_1": 900,
+        "rent_condo_2": 1215,
+        "rent_condo_3": 1485,
+        "rent_house_studio": 945,
+        "rent_house_1": 1125,
+        "rent_house_2": 1440,
+        "rent_house_3": 1755,
+        "utilities_electric_heat": 119,
+        "telecom_internet_mobile": 56,
+        "transport_pass": 88,
+        "groceries": 358
+      }
+    },
+    "MK": {
+      "currency": "MKD",
+      "items": {
+        "rent_condo_studio": 15602,
+        "rent_condo_1": 20003,
+        "rent_condo_2": 27004,
+        "rent_condo_3": 33004,
+        "rent_house_studio": 21003,
+        "rent_house_1": 25003,
+        "rent_house_2": 32004,
+        "rent_house_3": 39005,
+        "utilities_electric_heat": 2653,
+        "telecom_internet_mobile": 1238,
+        "transport_pass": 1945,
+        "groceries": 7959
+      }
+    },
+    "ML": {
+      "currency": "XOF",
+      "items": {
+        "rent_condo_studio": 151288,
+        "rent_condo_1": 193959,
+        "rent_condo_2": 261845,
+        "rent_condo_3": 320033,
+        "rent_house_studio": 203657,
+        "rent_house_1": 242449,
+        "rent_house_2": 310335,
+        "rent_house_3": 378220,
+        "utilities_electric_heat": 25724,
+        "telecom_internet_mobile": 12005,
+        "transport_pass": 18864,
+        "groceries": 77172
+      }
+    },
+    "MM": {
+      "currency": "MMK",
+      "items": {
+        "rent_condo_studio": 586010,
+        "rent_condo_1": 751295,
+        "rent_condo_2": 1014249,
+        "rent_condo_3": 1239637,
+        "rent_house_studio": 788860,
+        "rent_house_1": 939119,
+        "rent_house_2": 1202073,
+        "rent_house_3": 1465026,
+        "utilities_electric_heat": 99641,
+        "telecom_internet_mobile": 46499,
+        "transport_pass": 73070,
+        "groceries": 298924
+      }
+    },
+    "MN": {
+      "currency": "MNT",
+      "items": {
+        "rent_condo_studio": 914357,
+        "rent_condo_1": 1172253,
+        "rent_condo_2": 1582542,
+        "rent_condo_3": 1934218,
+        "rent_house_studio": 1230866,
+        "rent_house_1": 1465316,
+        "rent_house_2": 1875605,
+        "rent_house_3": 2285894,
+        "utilities_electric_heat": 155471,
+        "telecom_internet_mobile": 72553,
+        "transport_pass": 114012,
+        "groceries": 466414
+      }
+    },
+    "MR": {
+      "currency": "MRU",
+      "items": {
+        "rent_condo_studio": 9429,
+        "rent_condo_1": 12088,
+        "rent_condo_2": 16319,
+        "rent_condo_3": 19946,
+        "rent_house_studio": 12693,
+        "rent_house_1": 15110,
+        "rent_house_2": 19341,
+        "rent_house_3": 23572,
+        "utilities_electric_heat": 1603,
+        "telecom_internet_mobile": 748,
+        "transport_pass": 1176,
+        "groceries": 4810
+      }
+    },
+    "MT": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 449,
+        "rent_condo_1": 576,
+        "rent_condo_2": 777,
+        "rent_condo_3": 950,
+        "rent_house_studio": 605,
+        "rent_house_1": 720,
+        "rent_house_2": 921,
+        "rent_house_3": 1123,
+        "utilities_electric_heat": 76,
+        "telecom_internet_mobile": 36,
+        "transport_pass": 56,
+        "groceries": 229
+      }
+    },
+    "MU": {
+      "currency": "MUR",
+      "items": {
+        "rent_condo_studio": 13399,
+        "rent_condo_1": 17178,
+        "rent_condo_2": 23191,
+        "rent_condo_3": 28344,
+        "rent_house_studio": 18037,
+        "rent_house_1": 21473,
+        "rent_house_2": 27485,
+        "rent_house_3": 33498,
+        "utilities_electric_heat": 2278,
+        "telecom_internet_mobile": 1063,
+        "transport_pass": 1671,
+        "groceries": 6835
+      }
+    },
+    "MV": {
+      "currency": "MVR",
+      "items": {
+        "rent_condo_studio": 5854,
+        "rent_condo_1": 7505,
+        "rent_condo_2": 10132,
+        "rent_condo_3": 12384,
+        "rent_house_studio": 7881,
+        "rent_house_1": 9382,
+        "rent_house_2": 12008,
+        "rent_house_3": 14635,
+        "utilities_electric_heat": 995,
+        "telecom_internet_mobile": 465,
+        "transport_pass": 730,
+        "groceries": 2986
+      }
+    },
+    "MW": {
+      "currency": "MWK",
+      "items": {
+        "rent_condo_studio": 685259,
+        "rent_condo_1": 878537,
+        "rent_condo_2": 1186024,
+        "rent_condo_3": 1449585,
+        "rent_house_studio": 922463,
+        "rent_house_1": 1098171,
+        "rent_house_2": 1405659,
+        "rent_house_3": 1713146,
+        "utilities_electric_heat": 116517,
+        "telecom_internet_mobile": 54375,
+        "transport_pass": 85446,
+        "groceries": 349550
+      }
+    },
+    "MX": {
+      "currency": "MXN",
+      "items": {
+        "rent_condo_studio": 7822,
+        "rent_condo_1": 10028,
+        "rent_condo_2": 13538,
+        "rent_condo_3": 16546,
+        "rent_house_studio": 10529,
+        "rent_house_1": 12535,
+        "rent_house_2": 16045,
+        "rent_house_3": 19554,
+        "utilities_electric_heat": 1330,
+        "telecom_internet_mobile": 621,
+        "transport_pass": 975,
+        "groceries": 3990
+      }
+    },
+    "MY": {
+      "currency": "MYR",
+      "items": {
+        "rent_condo_studio": 966,
+        "rent_condo_1": 1239,
+        "rent_condo_2": 1672,
+        "rent_condo_3": 2044,
+        "rent_house_studio": 1301,
+        "rent_house_1": 1548,
+        "rent_house_2": 1982,
+        "rent_house_3": 2416,
+        "utilities_electric_heat": 164,
+        "telecom_internet_mobile": 77,
+        "transport_pass": 120,
+        "groceries": 493
+      }
+    },
+    "MZ": {
+      "currency": "MZN",
+      "items": {
+        "rent_condo_studio": 17531,
+        "rent_condo_1": 22476,
+        "rent_condo_2": 30342,
+        "rent_condo_3": 37085,
+        "rent_house_studio": 23599,
+        "rent_house_1": 28094,
+        "rent_house_2": 35961,
+        "rent_house_3": 43827,
+        "utilities_electric_heat": 2981,
+        "telecom_internet_mobile": 1391,
+        "transport_pass": 2186,
+        "groceries": 8943
+      }
+    },
+    "NA": {
+      "currency": "NAD",
+      "items": {
+        "rent_condo_studio": 5227,
+        "rent_condo_1": 6701,
+        "rent_condo_2": 9046,
+        "rent_condo_3": 11056,
+        "rent_house_studio": 7036,
+        "rent_house_1": 8376,
+        "rent_house_2": 10721,
+        "rent_house_3": 13067,
+        "utilities_electric_heat": 889,
+        "telecom_internet_mobile": 415,
+        "transport_pass": 652,
+        "groceries": 2666
+      }
+    },
+    "NE": {
+      "currency": "XOF",
+      "items": {
+        "rent_condo_studio": 158149,
+        "rent_condo_1": 202755,
+        "rent_condo_2": 273719,
+        "rent_condo_3": 334546,
+        "rent_house_studio": 212893,
+        "rent_house_1": 253444,
+        "rent_house_2": 324408,
+        "rent_house_3": 395372,
+        "utilities_electric_heat": 26891,
+        "telecom_internet_mobile": 12549,
+        "transport_pass": 19720,
+        "groceries": 80672
+      }
+    },
+    "NG": {
+      "currency": "NGN",
+      "items": {
+        "rent_condo_studio": 129447,
+        "rent_condo_1": 165958,
+        "rent_condo_2": 224043,
+        "rent_condo_3": 273830,
+        "rent_house_studio": 174256,
+        "rent_house_1": 207447,
+        "rent_house_2": 265532,
+        "rent_house_3": 323617,
+        "utilities_electric_heat": 22010,
+        "telecom_internet_mobile": 10271,
+        "transport_pass": 16141,
+        "groceries": 66031
+      }
+    },
+    "NI": {
+      "currency": "NIO",
+      "items": {
+        "rent_condo_studio": 9282,
+        "rent_condo_1": 11900,
+        "rent_condo_2": 16065,
+        "rent_condo_3": 19635,
+        "rent_house_studio": 12495,
+        "rent_house_1": 14875,
+        "rent_house_2": 19040,
+        "rent_house_3": 23205,
+        "utilities_electric_heat": 1578,
+        "telecom_internet_mobile": 737,
+        "transport_pass": 1157,
+        "groceries": 4735
+      }
+    },
+    "NL": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 571,
+        "rent_condo_1": 732,
+        "rent_condo_2": 989,
+        "rent_condo_3": 1209,
+        "rent_house_studio": 769,
+        "rent_house_1": 916,
+        "rent_house_2": 1172,
+        "rent_house_3": 1428,
+        "utilities_electric_heat": 97,
+        "telecom_internet_mobile": 45,
+        "transport_pass": 71,
+        "groceries": 291
+      }
+    },
+    "NO": {
+      "currency": "NOK",
+      "items": {
+        "rent_condo_studio": 6607,
+        "rent_condo_1": 8470,
+        "rent_condo_2": 11435,
+        "rent_condo_3": 13976,
+        "rent_house_studio": 8894,
+        "rent_house_1": 10588,
+        "rent_house_2": 13553,
+        "rent_house_3": 16517,
+        "utilities_electric_heat": 1123,
+        "telecom_internet_mobile": 524,
+        "transport_pass": 824,
+        "groceries": 3370
+      }
+    },
+    "NP": {
+      "currency": "NPR",
+      "items": {
+        "rent_condo_studio": 26879,
+        "rent_condo_1": 34460,
+        "rent_condo_2": 46521,
+        "rent_condo_3": 56859,
+        "rent_house_studio": 36183,
+        "rent_house_1": 43075,
+        "rent_house_2": 55136,
+        "rent_house_3": 67197,
+        "utilities_electric_heat": 4570,
+        "telecom_internet_mobile": 2133,
+        "transport_pass": 3352,
+        "groceries": 13711
+      }
+    },
+    "NR": {
+      "currency": "AUD",
+      "items": {
+        "rent_condo_studio": 1144,
+        "rent_condo_1": 1466,
+        "rent_condo_2": 1979,
+        "rent_condo_3": 2419,
+        "rent_house_studio": 1539,
+        "rent_house_1": 1833,
+        "rent_house_2": 2346,
+        "rent_house_3": 2859,
+        "utilities_electric_heat": 194,
+        "telecom_internet_mobile": 91,
+        "transport_pass": 143,
+        "groceries": 583
+      }
+    },
+    "NZ": {
+      "currency": "NZD",
+      "items": {
+        "rent_condo_studio": 1161,
+        "rent_condo_1": 1489,
+        "rent_condo_2": 2010,
+        "rent_condo_3": 2456,
+        "rent_house_studio": 1563,
+        "rent_house_1": 1861,
+        "rent_house_2": 2382,
+        "rent_house_3": 2903,
+        "utilities_electric_heat": 197,
+        "telecom_internet_mobile": 92,
+        "transport_pass": 145,
+        "groceries": 592
+      }
+    },
+    "OM": {
+      "currency": "OMR",
+      "items": {
+        "rent_condo_studio": 134,
+        "rent_condo_1": 172,
+        "rent_condo_2": 233,
+        "rent_condo_3": 284,
+        "rent_house_studio": 181,
+        "rent_house_1": 216,
+        "rent_house_2": 276,
+        "rent_house_3": 336,
+        "utilities_electric_heat": 23,
+        "telecom_internet_mobile": 11,
+        "transport_pass": 17,
+        "groceries": 69
+      }
+    },
+    "PA": {
+      "currency": "PAB",
+      "items": {
+        "rent_condo_studio": 334,
+        "rent_condo_1": 428,
+        "rent_condo_2": 578,
+        "rent_condo_3": 707,
+        "rent_house_studio": 450,
+        "rent_house_1": 535,
+        "rent_house_2": 685,
+        "rent_house_3": 835,
+        "utilities_electric_heat": 57,
+        "telecom_internet_mobile": 27,
+        "transport_pass": 42,
+        "groceries": 170
+      }
+    },
+    "PE": {
+      "currency": "PEN",
+      "items": {
+        "rent_condo_studio": 1325,
+        "rent_condo_1": 1698,
+        "rent_condo_2": 2293,
+        "rent_condo_3": 2802,
+        "rent_house_studio": 1783,
+        "rent_house_1": 2123,
+        "rent_house_2": 2717,
+        "rent_house_3": 3312,
+        "utilities_electric_heat": 225,
+        "telecom_internet_mobile": 105,
+        "transport_pass": 165,
+        "groceries": 676
+      }
+    },
+    "PG": {
+      "currency": "PGK",
+      "items": {
+        "rent_condo_studio": 1933,
+        "rent_condo_1": 2478,
+        "rent_condo_2": 3345,
+        "rent_condo_3": 4089,
+        "rent_house_studio": 2602,
+        "rent_house_1": 3098,
+        "rent_house_2": 3965,
+        "rent_house_3": 4832,
+        "utilities_electric_heat": 329,
+        "telecom_internet_mobile": 153,
+        "transport_pass": 241,
+        "groceries": 986
+      }
+    },
+    "PH": {
+      "currency": "PHP",
+      "items": {
+        "rent_condo_studio": 15659,
+        "rent_condo_1": 20076,
+        "rent_condo_2": 27102,
+        "rent_condo_3": 33125,
+        "rent_house_studio": 21080,
+        "rent_house_1": 25095,
+        "rent_house_2": 32121,
+        "rent_house_3": 39148,
+        "utilities_electric_heat": 2663,
+        "telecom_internet_mobile": 1243,
+        "transport_pass": 1953,
+        "groceries": 7988
+      }
+    },
+    "PK": {
+      "currency": "PKR",
+      "items": {
+        "rent_condo_studio": 49432,
+        "rent_condo_1": 63374,
+        "rent_condo_2": 85555,
+        "rent_condo_3": 104567,
+        "rent_house_studio": 66543,
+        "rent_house_1": 79217,
+        "rent_house_2": 101398,
+        "rent_house_3": 123579,
+        "utilities_electric_heat": 8405,
+        "telecom_internet_mobile": 3922,
+        "transport_pass": 6164,
+        "groceries": 25215
+      }
+    },
+    "PL": {
+      "currency": "PLN",
+      "items": {
+        "rent_condo_studio": 1586,
+        "rent_condo_1": 2033,
+        "rent_condo_2": 2745,
+        "rent_condo_3": 3355,
+        "rent_house_studio": 2135,
+        "rent_house_1": 2541,
+        "rent_house_2": 3253,
+        "rent_house_3": 3964,
+        "utilities_electric_heat": 270,
+        "telecom_internet_mobile": 126,
+        "transport_pass": 198,
+        "groceries": 809
+      }
+    },
+    "PT": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 409,
+        "rent_condo_1": 524,
+        "rent_condo_2": 707,
+        "rent_condo_3": 865,
+        "rent_house_studio": 550,
+        "rent_house_1": 655,
+        "rent_house_2": 838,
+        "rent_house_3": 1022,
+        "utilities_electric_heat": 69,
+        "telecom_internet_mobile": 32,
+        "transport_pass": 51,
+        "groceries": 208
+      }
+    },
+    "PW": {
+      "currency": "USD",
+      "items": {
+        "rent_condo_studio": 628,
+        "rent_condo_1": 805,
+        "rent_condo_2": 1087,
+        "rent_condo_3": 1329,
+        "rent_house_studio": 845,
+        "rent_house_1": 1006,
+        "rent_house_2": 1288,
+        "rent_house_3": 1570,
+        "utilities_electric_heat": 107,
+        "telecom_internet_mobile": 50,
+        "transport_pass": 78,
+        "groceries": 320
+      }
+    },
+    "PY": {
+      "currency": "PYG",
+      "items": {
+        "rent_condo_studio": 1658781,
+        "rent_condo_1": 2126642,
+        "rent_condo_2": 2870966,
+        "rent_condo_3": 3508959,
+        "rent_house_studio": 2232974,
+        "rent_house_1": 2658302,
+        "rent_house_2": 3402627,
+        "rent_house_3": 4146952,
+        "utilities_electric_heat": 282048,
+        "telecom_internet_mobile": 131622,
+        "transport_pass": 206835,
+        "groceries": 846144
+      }
+    },
+    "QA": {
+      "currency": "QAR",
+      "items": {
+        "rent_condo_studio": 1518,
+        "rent_condo_1": 1946,
+        "rent_condo_2": 2628,
+        "rent_condo_3": 3212,
+        "rent_house_studio": 2044,
+        "rent_house_1": 2433,
+        "rent_house_2": 3114,
+        "rent_house_3": 3795,
+        "utilities_electric_heat": 258,
+        "telecom_internet_mobile": 120,
+        "transport_pass": 189,
+        "groceries": 774
+      }
+    },
+    "RO": {
+      "currency": "RON",
+      "items": {
+        "rent_condo_studio": 1603,
+        "rent_condo_1": 2056,
+        "rent_condo_2": 2775,
+        "rent_condo_3": 3392,
+        "rent_house_studio": 2158,
+        "rent_house_1": 2570,
+        "rent_house_2": 3289,
+        "rent_house_3": 4008,
+        "utilities_electric_heat": 273,
+        "telecom_internet_mobile": 127,
+        "transport_pass": 200,
+        "groceries": 818
+      }
+    },
+    "RS": {
+      "currency": "RSD",
+      "items": {
+        "rent_condo_studio": 35875,
+        "rent_condo_1": 45993,
+        "rent_condo_2": 62091,
+        "rent_condo_3": 75888,
+        "rent_house_studio": 48293,
+        "rent_house_1": 57491,
+        "rent_house_2": 73589,
+        "rent_house_3": 89686,
+        "utilities_electric_heat": 6100,
+        "telecom_internet_mobile": 2847,
+        "transport_pass": 4473,
+        "groceries": 18300
+      }
+    },
+    "RU": {
+      "currency": "RUB",
+      "items": {
+        "rent_condo_studio": 21584,
+        "rent_condo_1": 27672,
+        "rent_condo_2": 37357,
+        "rent_condo_3": 45658,
+        "rent_house_studio": 29055,
+        "rent_house_1": 34590,
+        "rent_house_2": 44275,
+        "rent_house_3": 53960,
+        "utilities_electric_heat": 3670,
+        "telecom_internet_mobile": 1713,
+        "transport_pass": 2691,
+        "groceries": 11010
+      }
+    },
+    "RW": {
+      "currency": "RWF",
+      "items": {
+        "rent_condo_studio": 295654,
+        "rent_condo_1": 379044,
+        "rent_condo_2": 511709,
+        "rent_condo_3": 625422,
+        "rent_house_studio": 397996,
+        "rent_house_1": 473805,
+        "rent_house_2": 606470,
+        "rent_house_3": 739135,
+        "utilities_electric_heat": 50271,
+        "telecom_internet_mobile": 23460,
+        "transport_pass": 36865,
+        "groceries": 150813
+      }
+    },
+    "SA": {
+      "currency": "SAR",
+      "items": {
+        "rent_condo_studio": 1301,
+        "rent_condo_1": 1668,
+        "rent_condo_2": 2252,
+        "rent_condo_3": 2752,
+        "rent_house_studio": 1751,
+        "rent_house_1": 2085,
+        "rent_house_2": 2669,
+        "rent_house_3": 3253,
+        "utilities_electric_heat": 221,
+        "telecom_internet_mobile": 103,
+        "transport_pass": 162,
+        "groceries": 664
+      }
+    },
+    "SB": {
+      "currency": "SBD",
+      "items": {
+        "rent_condo_studio": 4523,
+        "rent_condo_1": 5799,
+        "rent_condo_2": 7829,
+        "rent_condo_3": 9569,
+        "rent_house_studio": 6089,
+        "rent_house_1": 7249,
+        "rent_house_2": 9279,
+        "rent_house_3": 11309,
+        "utilities_electric_heat": 769,
+        "telecom_internet_mobile": 359,
+        "transport_pass": 564,
+        "groceries": 2307
+      }
+    },
+    "SC": {
+      "currency": "SCR",
+      "items": {
+        "rent_condo_studio": 5887,
+        "rent_condo_1": 7547,
+        "rent_condo_2": 10188,
+        "rent_condo_3": 12453,
+        "rent_house_studio": 7924,
+        "rent_house_1": 9434,
+        "rent_house_2": 12075,
+        "rent_house_3": 14717,
+        "utilities_electric_heat": 1001,
+        "telecom_internet_mobile": 467,
+        "transport_pass": 734,
+        "groceries": 3003
+      }
+    },
+    "SD": {
+      "currency": "SDG",
+      "items": {
+        "rent_condo_studio": 956495,
+        "rent_condo_1": 1226276,
+        "rent_condo_2": 1655473,
+        "rent_condo_3": 2023356,
+        "rent_house_studio": 1287590,
+        "rent_house_1": 1532845,
+        "rent_house_2": 1962042,
+        "rent_house_3": 2391239,
+        "utilities_electric_heat": 162636,
+        "telecom_internet_mobile": 75897,
+        "transport_pass": 119266,
+        "groceries": 487908
+      }
+    },
+    "SE": {
+      "currency": "SEK",
+      "items": {
+        "rent_condo_studio": 6623,
+        "rent_condo_1": 8491,
+        "rent_condo_2": 11463,
+        "rent_condo_3": 14010,
+        "rent_house_studio": 8916,
+        "rent_house_1": 10614,
+        "rent_house_2": 13586,
+        "rent_house_3": 16558,
+        "utilities_electric_heat": 1126,
+        "telecom_internet_mobile": 526,
+        "transport_pass": 826,
+        "groceries": 3378
+      }
+    },
+    "SG": {
+      "currency": "SGD",
+      "items": {
+        "rent_condo_studio": 579,
+        "rent_condo_1": 742,
+        "rent_condo_2": 1001,
+        "rent_condo_3": 1224,
+        "rent_house_studio": 779,
+        "rent_house_1": 927,
+        "rent_house_2": 1187,
+        "rent_house_3": 1446,
+        "utilities_electric_heat": 98,
+        "telecom_internet_mobile": 46,
+        "transport_pass": 72,
+        "groceries": 295
+      }
+    },
+    "SI": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 427,
+        "rent_condo_1": 548,
+        "rent_condo_2": 739,
+        "rent_condo_3": 904,
+        "rent_house_studio": 575,
+        "rent_house_1": 684,
+        "rent_house_2": 876,
+        "rent_house_3": 1068,
+        "utilities_electric_heat": 73,
+        "telecom_internet_mobile": 34,
+        "transport_pass": 53,
+        "groceries": 218
+      }
+    },
+    "SK": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 392,
+        "rent_condo_1": 502,
+        "rent_condo_2": 678,
+        "rent_condo_3": 829,
+        "rent_house_studio": 528,
+        "rent_house_1": 628,
+        "rent_house_2": 804,
+        "rent_house_3": 980,
+        "utilities_electric_heat": 67,
+        "telecom_internet_mobile": 31,
+        "transport_pass": 49,
+        "groceries": 200
+      }
+    },
+    "SL": {
+      "currency": "SLE",
+      "items": {
+        "rent_condo_studio": 4132,
+        "rent_condo_1": 5297,
+        "rent_condo_2": 7151,
+        "rent_condo_3": 8740,
+        "rent_house_studio": 5562,
+        "rent_house_1": 6621,
+        "rent_house_2": 8475,
+        "rent_house_3": 10329,
+        "utilities_electric_heat": 703,
+        "telecom_internet_mobile": 328,
+        "transport_pass": 515,
+        "groceries": 2108
+      }
+    },
+    "SM": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 536,
+        "rent_condo_1": 687,
+        "rent_condo_2": 928,
+        "rent_condo_3": 1134,
+        "rent_house_studio": 722,
+        "rent_house_1": 859,
+        "rent_house_2": 1100,
+        "rent_house_3": 1340,
+        "utilities_electric_heat": 91,
+        "telecom_internet_mobile": 43,
+        "transport_pass": 67,
+        "groceries": 274
+      }
+    },
+    "SN": {
+      "currency": "XOF",
+      "items": {
+        "rent_condo_studio": 158894,
+        "rent_condo_1": 203711,
+        "rent_condo_2": 275010,
+        "rent_condo_3": 336123,
+        "rent_house_studio": 213896,
+        "rent_house_1": 254639,
+        "rent_house_2": 325937,
+        "rent_house_3": 397236,
+        "utilities_electric_heat": 27017,
+        "telecom_internet_mobile": 12608,
+        "transport_pass": 19813,
+        "groceries": 81052
+      }
+    },
+    "SO": {
+      "currency": "SOS",
+      "items": {
+        "rent_condo_studio": 215377,
+        "rent_condo_1": 276125,
+        "rent_condo_2": 372768,
+        "rent_condo_3": 455606,
+        "rent_house_studio": 289931,
+        "rent_house_1": 345156,
+        "rent_house_2": 441799,
+        "rent_house_3": 538443,
+        "utilities_electric_heat": 36621,
+        "telecom_internet_mobile": 17090,
+        "transport_pass": 26856,
+        "groceries": 109864
+      }
+    },
+    "SR": {
+      "currency": "SRD",
+      "items": {
+        "rent_condo_studio": 8633,
+        "rent_condo_1": 11068,
+        "rent_condo_2": 14942,
+        "rent_condo_3": 18262,
+        "rent_house_studio": 11621,
+        "rent_house_1": 13835,
+        "rent_house_2": 17709,
+        "rent_house_3": 21583,
+        "utilities_electric_heat": 1468,
+        "telecom_internet_mobile": 685,
+        "transport_pass": 1076,
+        "groceries": 4404
+      }
+    },
+    "SS": {
+      "currency": "SSP",
+      "items": {
+        "rent_condo_studio": 250820,
+        "rent_condo_1": 321564,
+        "rent_condo_2": 434112,
+        "rent_condo_3": 530581,
+        "rent_house_studio": 337643,
+        "rent_house_1": 401956,
+        "rent_house_2": 514503,
+        "rent_house_3": 627051,
+        "utilities_electric_heat": 42648,
+        "telecom_internet_mobile": 19902,
+        "transport_pass": 31275,
+        "groceries": 127943
+      }
+    },
+    "ST": {
+      "currency": "STN",
+      "items": {
+        "rent_condo_studio": 10589,
+        "rent_condo_1": 13575,
+        "rent_condo_2": 18326,
+        "rent_condo_3": 22399,
+        "rent_house_studio": 14254,
+        "rent_house_1": 16969,
+        "rent_house_2": 21720,
+        "rent_house_3": 26471,
+        "utilities_electric_heat": 1800,
+        "telecom_internet_mobile": 840,
+        "transport_pass": 1320,
+        "groceries": 5401
+      }
+    },
+    "SV": {
+      "currency": "USD",
+      "items": {
+        "rent_condo_studio": 303,
+        "rent_condo_1": 389,
+        "rent_condo_2": 525,
+        "rent_condo_3": 641,
+        "rent_house_studio": 408,
+        "rent_house_1": 486,
+        "rent_house_2": 622,
+        "rent_house_3": 758,
+        "utilities_electric_heat": 52,
+        "telecom_internet_mobile": 24,
+        "transport_pass": 38,
+        "groceries": 155
+      }
+    },
+    "SY": {
+      "currency": "SYP",
+      "items": {
+        "rent_condo_studio": 3108083,
+        "rent_condo_1": 3984722,
+        "rent_condo_2": 5379374,
+        "rent_condo_3": 6574791,
+        "rent_house_studio": 4183958,
+        "rent_house_1": 4980902,
+        "rent_house_2": 6375555,
+        "rent_house_3": 7770207,
+        "utilities_electric_heat": 528478,
+        "telecom_internet_mobile": 246623,
+        "transport_pass": 387550,
+        "groceries": 1585433
+      }
+    },
+    "SZ": {
+      "currency": "SZL",
+      "items": {
+        "rent_condo_studio": 4213,
+        "rent_condo_1": 5401,
+        "rent_condo_2": 7291,
+        "rent_condo_3": 8911,
+        "rent_house_studio": 5671,
+        "rent_house_1": 6751,
+        "rent_house_2": 8641,
+        "rent_house_3": 10532,
+        "utilities_electric_heat": 716,
+        "telecom_internet_mobile": 334,
+        "transport_pass": 525,
+        "groceries": 2149
+      }
+    },
+    "TD": {
+      "currency": "XAF",
+      "items": {
+        "rent_condo_studio": 156408,
+        "rent_condo_1": 200523,
+        "rent_condo_2": 270707,
+        "rent_condo_3": 330864,
+        "rent_house_studio": 210550,
+        "rent_house_1": 250654,
+        "rent_house_2": 320838,
+        "rent_house_3": 391021,
+        "utilities_electric_heat": 26595,
+        "telecom_internet_mobile": 12411,
+        "transport_pass": 19503,
+        "groceries": 79784
+      }
+    },
+    "TG": {
+      "currency": "XOF",
+      "items": {
+        "rent_condo_studio": 150656,
+        "rent_condo_1": 193149,
+        "rent_condo_2": 260751,
+        "rent_condo_3": 318696,
+        "rent_house_studio": 202806,
+        "rent_house_1": 241436,
+        "rent_house_2": 309038,
+        "rent_house_3": 376640,
+        "utilities_electric_heat": 25617,
+        "telecom_internet_mobile": 11954,
+        "transport_pass": 18785,
+        "groceries": 76850
+      }
+    },
+    "TH": {
+      "currency": "THB",
+      "items": {
+        "rent_condo_studio": 7736,
+        "rent_condo_1": 9918,
+        "rent_condo_2": 13389,
+        "rent_condo_3": 16364,
+        "rent_house_studio": 10413,
+        "rent_house_1": 12397,
+        "rent_house_2": 15868,
+        "rent_house_3": 19339,
+        "utilities_electric_heat": 1315,
+        "telecom_internet_mobile": 614,
+        "transport_pass": 965,
+        "groceries": 3946
+      }
+    },
+    "TJ": {
+      "currency": "TJS",
+      "items": {
+        "rent_condo_studio": 1899,
+        "rent_condo_1": 2435,
+        "rent_condo_2": 3287,
+        "rent_condo_3": 4018,
+        "rent_house_studio": 2557,
+        "rent_house_1": 3044,
+        "rent_house_2": 3896,
+        "rent_house_3": 4748,
+        "utilities_electric_heat": 323,
+        "telecom_internet_mobile": 151,
+        "transport_pass": 237,
+        "groceries": 969
+      }
+    },
+    "TL": {
+      "currency": "USD",
+      "items": {
+        "rent_condo_studio": 207,
+        "rent_condo_1": 265,
+        "rent_condo_2": 358,
+        "rent_condo_3": 437,
+        "rent_house_studio": 278,
+        "rent_house_1": 331,
+        "rent_house_2": 424,
+        "rent_house_3": 517,
+        "utilities_electric_heat": 35,
+        "telecom_internet_mobile": 16,
+        "transport_pass": 26,
+        "groceries": 105
+      }
+    },
+    "TM": {
+      "currency": "TMT",
+      "items": {
+        "rent_condo_studio": 1,
+        "rent_condo_1": 1,
+        "rent_condo_2": 1,
+        "rent_condo_3": 2,
+        "rent_house_studio": 1,
+        "rent_house_1": 1,
+        "rent_house_2": 2,
+        "rent_house_3": 2,
+        "utilities_electric_heat": 1,
+        "telecom_internet_mobile": 1,
+        "transport_pass": 1,
+        "groceries": 1
+      }
+    },
+    "TN": {
+      "currency": "TND",
+      "items": {
+        "rent_condo_studio": 692,
+        "rent_condo_1": 887,
+        "rent_condo_2": 1198,
+        "rent_condo_3": 1464,
+        "rent_house_studio": 932,
+        "rent_house_1": 1109,
+        "rent_house_2": 1420,
+        "rent_house_3": 1730,
+        "utilities_electric_heat": 118,
+        "telecom_internet_mobile": 55,
+        "transport_pass": 86,
+        "groceries": 353
+      }
+    },
+    "TO": {
+      "currency": "TOP",
+      "items": {
+        "rent_condo_studio": 1360,
+        "rent_condo_1": 1744,
+        "rent_condo_2": 2355,
+        "rent_condo_3": 2878,
+        "rent_house_studio": 1831,
+        "rent_house_1": 2180,
+        "rent_house_2": 2791,
+        "rent_house_3": 3401,
+        "utilities_electric_heat": 231,
+        "telecom_internet_mobile": 108,
+        "transport_pass": 170,
+        "groceries": 694
+      }
+    },
+    "TR": {
+      "currency": "TRY",
+      "items": {
+        "rent_condo_studio": 15442,
+        "rent_condo_1": 19797,
+        "rent_condo_2": 26726,
+        "rent_condo_3": 32665,
+        "rent_house_studio": 20787,
+        "rent_house_1": 24746,
+        "rent_house_2": 31675,
+        "rent_house_3": 38604,
+        "utilities_electric_heat": 2626,
+        "telecom_internet_mobile": 1225,
+        "transport_pass": 1925,
+        "groceries": 7877
+      }
+    },
+    "TT": {
+      "currency": "TTD",
+      "items": {
+        "rent_condo_studio": 2551,
+        "rent_condo_1": 3270,
+        "rent_condo_2": 4415,
+        "rent_condo_3": 5396,
+        "rent_house_studio": 3434,
+        "rent_house_1": 4088,
+        "rent_house_2": 5232,
+        "rent_house_3": 6377,
+        "utilities_electric_heat": 434,
+        "telecom_internet_mobile": 202,
+        "transport_pass": 318,
+        "groceries": 1301
+      }
+    },
+    "TV": {
+      "currency": "AUD",
+      "items": {
+        "rent_condo_studio": 996,
+        "rent_condo_1": 1277,
+        "rent_condo_2": 1724,
+        "rent_condo_3": 2107,
+        "rent_house_studio": 1341,
+        "rent_house_1": 1596,
+        "rent_house_2": 2043,
+        "rent_house_3": 2490,
+        "utilities_electric_heat": 169,
+        "telecom_internet_mobile": 79,
+        "transport_pass": 124,
+        "groceries": 508
+      }
+    },
+    "TZ": {
+      "currency": "TZS",
+      "items": {
+        "rent_condo_studio": 572721,
+        "rent_condo_1": 734258,
+        "rent_condo_2": 991248,
+        "rent_condo_3": 1211525,
+        "rent_house_studio": 770971,
+        "rent_house_1": 917822,
+        "rent_house_2": 1174812,
+        "rent_house_3": 1431803,
+        "utilities_electric_heat": 97382,
+        "telecom_internet_mobile": 45445,
+        "transport_pass": 71413,
+        "groceries": 292145
+      }
+    },
+    "UA": {
+      "currency": "UAH",
+      "items": {
+        "rent_condo_studio": 10374,
+        "rent_condo_1": 13300,
+        "rent_condo_2": 17954,
+        "rent_condo_3": 21944,
+        "rent_house_studio": 13965,
+        "rent_house_1": 16624,
+        "rent_house_2": 21279,
+        "rent_house_3": 25934,
+        "utilities_electric_heat": 1764,
+        "telecom_internet_mobile": 823,
+        "transport_pass": 1294,
+        "groceries": 5292
+      }
+    },
+    "UG": {
+      "currency": "UGX",
+      "items": {
+        "rent_condo_studio": 1127910,
+        "rent_condo_1": 1446038,
+        "rent_condo_2": 1952151,
+        "rent_condo_3": 2385963,
+        "rent_house_studio": 1518340,
+        "rent_house_1": 1807547,
+        "rent_house_2": 2313661,
+        "rent_house_3": 2819774,
+        "utilities_electric_heat": 191782,
+        "telecom_internet_mobile": 89498,
+        "transport_pass": 140640,
+        "groceries": 575347
+      }
+    },
+    "US": {
+      "currency": "USD",
+      "items": {
+        "rent_condo_studio": 741,
+        "rent_condo_1": 950,
+        "rent_condo_2": 1283,
+        "rent_condo_3": 1568,
+        "rent_house_studio": 998,
+        "rent_house_1": 1188,
+        "rent_house_2": 1520,
+        "rent_house_3": 1853,
+        "utilities_electric_heat": 126,
+        "telecom_internet_mobile": 59,
+        "transport_pass": 92,
+        "groceries": 378
+      }
+    },
+    "UY": {
+      "currency": "UYU",
+      "items": {
+        "rent_condo_studio": 19856,
+        "rent_condo_1": 25456,
+        "rent_condo_2": 34365,
+        "rent_condo_3": 42002,
+        "rent_house_studio": 26729,
+        "rent_house_1": 31820,
+        "rent_house_2": 40729,
+        "rent_house_3": 49639,
+        "utilities_electric_heat": 3376,
+        "telecom_internet_mobile": 1576,
+        "transport_pass": 2476,
+        "groceries": 10128
+      }
+    },
+    "UZ": {
+      "currency": "UZS",
+      "items": {
+        "rent_condo_studio": 2598498,
+        "rent_condo_1": 3331408,
+        "rent_condo_2": 4497400,
+        "rent_condo_3": 5496822,
+        "rent_house_studio": 3497978,
+        "rent_house_1": 4164259,
+        "rent_house_2": 5330252,
+        "rent_house_3": 6496245,
+        "utilities_electric_heat": 441831,
+        "telecom_internet_mobile": 206188,
+        "transport_pass": 324010,
+        "groceries": 1325494
+      }
+    },
+    "VC": {
+      "currency": "XCD",
+      "items": {
+        "rent_condo_studio": 1103,
+        "rent_condo_1": 1414,
+        "rent_condo_2": 1909,
+        "rent_condo_3": 2333,
+        "rent_house_studio": 1484,
+        "rent_house_1": 1767,
+        "rent_house_2": 2262,
+        "rent_house_3": 2757,
+        "utilities_electric_heat": 187,
+        "telecom_internet_mobile": 87,
+        "transport_pass": 137,
+        "groceries": 562
+      }
+    },
+    "VE": {
+      "currency": "VES",
+      "items": {
+        "rent_condo_studio": 1,
+        "rent_condo_1": 1,
+        "rent_condo_2": 1,
+        "rent_condo_3": 1,
+        "rent_house_studio": 1,
+        "rent_house_1": 1,
+        "rent_house_2": 1,
+        "rent_house_3": 1,
+        "utilities_electric_heat": 1,
+        "telecom_internet_mobile": 1,
+        "transport_pass": 1,
+        "groceries": 1
+      }
+    },
+    "VN": {
+      "currency": "VND",
+      "items": {
+        "rent_condo_studio": 5542988,
+        "rent_condo_1": 7106395,
+        "rent_condo_2": 9593633,
+        "rent_condo_3": 11725551,
+        "rent_house_studio": 7461714,
+        "rent_house_1": 8882993,
+        "rent_house_2": 11370231,
+        "rent_house_3": 13857469,
+        "utilities_electric_heat": 942493,
+        "telecom_internet_mobile": 439830,
+        "transport_pass": 691161,
+        "groceries": 2827478
+      }
+    },
+    "VU": {
+      "currency": "VUV",
+      "items": {
+        "rent_condo_studio": 80408,
+        "rent_condo_1": 103087,
+        "rent_condo_2": 139167,
+        "rent_condo_3": 170094,
+        "rent_house_studio": 108241,
+        "rent_house_1": 128859,
+        "rent_house_2": 164939,
+        "rent_house_3": 201020,
+        "utilities_electric_heat": 13672,
+        "telecom_internet_mobile": 6380,
+        "transport_pass": 10026,
+        "groceries": 41016
+      }
+    },
+    "WS": {
+      "currency": "WST",
+      "items": {
+        "rent_condo_studio": 1322,
+        "rent_condo_1": 1695,
+        "rent_condo_2": 2288,
+        "rent_condo_3": 2797,
+        "rent_house_studio": 1780,
+        "rent_house_1": 2119,
+        "rent_house_2": 2712,
+        "rent_house_3": 3305,
+        "utilities_electric_heat": 225,
+        "telecom_internet_mobile": 105,
+        "transport_pass": 165,
+        "groceries": 674
+      }
+    },
+    "XK": {
+      "currency": "EUR",
+      "items": {
+        "rent_condo_studio": 277,
+        "rent_condo_1": 355,
+        "rent_condo_2": 479,
+        "rent_condo_3": 586,
+        "rent_house_studio": 373,
+        "rent_house_1": 444,
+        "rent_house_2": 568,
+        "rent_house_3": 692,
+        "utilities_electric_heat": 47,
+        "telecom_internet_mobile": 22,
+        "transport_pass": 35,
+        "groceries": 141
+      }
+    },
+    "YE": {
+      "currency": "YER",
+      "items": {
+        "rent_condo_studio": 12113,
+        "rent_condo_1": 15529,
+        "rent_condo_2": 20965,
+        "rent_condo_3": 25624,
+        "rent_house_studio": 16306,
+        "rent_house_1": 19412,
+        "rent_house_2": 24847,
+        "rent_house_3": 30282,
+        "utilities_electric_heat": 2060,
+        "telecom_internet_mobile": 961,
+        "transport_pass": 1510,
+        "groceries": 6179
+      }
+    },
+    "ZA": {
+      "currency": "ZAR",
+      "items": {
+        "rent_condo_studio": 5329,
+        "rent_condo_1": 6832,
+        "rent_condo_2": 9224,
+        "rent_condo_3": 11274,
+        "rent_house_studio": 7174,
+        "rent_house_1": 8541,
+        "rent_house_2": 10932,
+        "rent_house_3": 13323,
+        "utilities_electric_heat": 906,
+        "telecom_internet_mobile": 423,
+        "transport_pass": 665,
+        "groceries": 2718
+      }
+    },
+    "ZM": {
+      "currency": "ZMW",
+      "items": {
+        "rent_condo_studio": 4638,
+        "rent_condo_1": 5946,
+        "rent_condo_2": 8028,
+        "rent_condo_3": 9812,
+        "rent_house_studio": 6244,
+        "rent_house_1": 7433,
+        "rent_house_2": 9514,
+        "rent_house_3": 11596,
+        "utilities_electric_heat": 789,
+        "telecom_internet_mobile": 368,
+        "transport_pass": 578,
+        "groceries": 2366
+      }
+    },
+    "ZW": {
+      "currency": "ZWG",
+      "items": {
+        "rent_condo_studio": 11000,
+        "rent_condo_1": 14103,
+        "rent_condo_2": 19039,
+        "rent_condo_3": 23270,
+        "rent_house_studio": 14808,
+        "rent_house_1": 17629,
+        "rent_house_2": 22565,
+        "rent_house_3": 27501,
+        "utilities_electric_heat": 1870,
+        "telecom_internet_mobile": 873,
+        "transport_pass": 1372,
+        "groceries": 5611
+      }
+    }
+  }
+}

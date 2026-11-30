@@ -1,0 +1,42 @@
+{
+  "code": "DZ",
+  "iso3": "DZA",
+  "name": {
+    "en": "Algeria",
+    "fr": "Algérie"
+  },
+  "currency": "DZD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "DZ-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "dz-nat-algiers",
+          "name": {
+            "en": "Algiers",
+            "fr": "Algiers"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 36.73225,
+          "lon": 3.08746
+        }
+      ]
+    }
+  ]
+}

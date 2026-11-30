@@ -12,8 +12,8 @@
   },
   "divisionCoverage": "complete",
   "coverageNote": {
-    "en": "All states and the District of Columbia are listed. Cities are seeded where a move example or a tax file needs them.",
-    "fr": "Tous les États et le district de Columbia sont listés. Des villes sont semées là où un exemple de déménagement ou un fichier d'impôt en a besoin."
+    "en": "All states and the District of Columbia are listed. Cities are seeded where a move example or a tax file needs them. The largest city is listed for each division that had none.",
+    "fr": "Tous les États et le district de Columbia sont listés. Des villes sont semées là où un exemple de déménagement ou un fichier d'impôt en a besoin. La plus grande ville est indiquée pour chaque division qui n'en avait pas."
   },
   "divisions": [
     {
@@ -24,7 +24,21 @@
         "fr": "Alabama"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-al-huntsville",
+          "name": {
+            "en": "Huntsville",
+            "fr": "Huntsville"
+          },
+          "aliases": [
+            "Huntsville"
+          ],
+          "metro": null,
+          "lat": 34.7304,
+          "lon": -86.58594
+        }
+      ]
     },
     {
       "code": "AK",
@@ -34,7 +48,21 @@
         "fr": "Alaska"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ak-anchorage",
+          "name": {
+            "en": "Anchorage",
+            "fr": "Anchorage"
+          },
+          "aliases": [
+            "Anchorage"
+          ],
+          "metro": null,
+          "lat": 61.21806,
+          "lon": -149.90028
+        }
+      ]
     },
     {
       "code": "AZ",
@@ -44,7 +72,21 @@
         "fr": "Arizona"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-az-phoenix",
+          "name": {
+            "en": "Phoenix",
+            "fr": "Phoenix"
+          },
+          "aliases": [
+            "Phoenix"
+          ],
+          "metro": null,
+          "lat": 33.44838,
+          "lon": -112.07404
+        }
+      ]
     },
     {
       "code": "AR",
@@ -54,7 +96,21 @@
         "fr": "Arkansas"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ar-littlerock",
+          "name": {
+            "en": "Little Rock",
+            "fr": "Little Rock"
+          },
+          "aliases": [
+            "Little Rock"
+          ],
+          "metro": null,
+          "lat": 34.74648,
+          "lon": -92.28959
+        }
+      ]
     },
     {
       "code": "CA",
@@ -138,7 +194,21 @@
         "fr": "Colorado"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-co-denver",
+          "name": {
+            "en": "Denver",
+            "fr": "Denver"
+          },
+          "aliases": [
+            "Denver"
+          ],
+          "metro": null,
+          "lat": 39.73915,
+          "lon": -104.9847
+        }
+      ]
     },
     {
       "code": "CT",
@@ -148,7 +218,21 @@
         "fr": "Connecticut"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ct-bridgeport",
+          "name": {
+            "en": "Bridgeport",
+            "fr": "Bridgeport"
+          },
+          "aliases": [
+            "Bridgeport"
+          ],
+          "metro": null,
+          "lat": 41.17923,
+          "lon": -73.18945
+        }
+      ]
     },
     {
       "code": "DE",
@@ -158,7 +242,21 @@
         "fr": "Delaware"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-de-wilmington",
+          "name": {
+            "en": "Wilmington",
+            "fr": "Wilmington"
+          },
+          "aliases": [
+            "Wilmington"
+          ],
+          "metro": null,
+          "lat": 39.74595,
+          "lon": -75.54659
+        }
+      ]
     },
     {
       "code": "DC",
@@ -168,7 +266,21 @@
         "fr": "District de Columbia"
       },
       "type": "district",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-dc-washington",
+          "name": {
+            "en": "Washington",
+            "fr": "Washington"
+          },
+          "aliases": [
+            "Washington"
+          ],
+          "metro": null,
+          "lat": 38.89511,
+          "lon": -77.03637
+        }
+      ]
     },
     {
       "code": "FL",
@@ -202,7 +314,21 @@
         "fr": "Géorgie"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ga-atlanta",
+          "name": {
+            "en": "Atlanta",
+            "fr": "Atlanta"
+          },
+          "aliases": [
+            "Atlanta"
+          ],
+          "metro": null,
+          "lat": 33.749,
+          "lon": -84.38798
+        }
+      ]
     },
     {
       "code": "HI",
@@ -212,7 +338,21 @@
         "fr": "Hawaï"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-hi-honolulu",
+          "name": {
+            "en": "Honolulu",
+            "fr": "Honolulu"
+          },
+          "aliases": [
+            "Honolulu"
+          ],
+          "metro": null,
+          "lat": 21.30694,
+          "lon": -157.85833
+        }
+      ]
     },
     {
       "code": "ID",
@@ -222,7 +362,21 @@
         "fr": "Idaho"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-id-boise",
+          "name": {
+            "en": "Boise",
+            "fr": "Boise"
+          },
+          "aliases": [
+            "Boise"
+          ],
+          "metro": null,
+          "lat": 43.6135,
+          "lon": -116.20345
+        }
+      ]
     },
     {
       "code": "IL",
@@ -256,7 +410,21 @@
         "fr": "Indiana"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-in-indianapolis",
+          "name": {
+            "en": "Indianapolis",
+            "fr": "Indianapolis"
+          },
+          "aliases": [
+            "Indianapolis"
+          ],
+          "metro": null,
+          "lat": 39.76838,
+          "lon": -86.15804
+        }
+      ]
     },
     {
       "code": "IA",
@@ -266,7 +434,21 @@
         "fr": "Iowa"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ia-desmoines",
+          "name": {
+            "en": "Des Moines",
+            "fr": "Des Moines"
+          },
+          "aliases": [
+            "Des Moines"
+          ],
+          "metro": null,
+          "lat": 41.60054,
+          "lon": -93.60911
+        }
+      ]
     },
     {
       "code": "KS",
@@ -276,7 +458,21 @@
         "fr": "Kansas"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ks-wichita",
+          "name": {
+            "en": "Wichita",
+            "fr": "Wichita"
+          },
+          "aliases": [
+            "Wichita"
+          ],
+          "metro": null,
+          "lat": 37.69224,
+          "lon": -97.33754
+        }
+      ]
     },
     {
       "code": "KY",
@@ -286,7 +482,21 @@
         "fr": "Kentucky"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ky-louisville",
+          "name": {
+            "en": "Louisville",
+            "fr": "Louisville"
+          },
+          "aliases": [
+            "Louisville"
+          ],
+          "metro": null,
+          "lat": 38.25424,
+          "lon": -85.75941
+        }
+      ]
     },
     {
       "code": "LA",
@@ -296,7 +506,21 @@
         "fr": "Louisiane"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-la-neworleans",
+          "name": {
+            "en": "New Orleans",
+            "fr": "New Orleans"
+          },
+          "aliases": [
+            "New Orleans"
+          ],
+          "metro": null,
+          "lat": 29.95465,
+          "lon": -90.07507
+        }
+      ]
     },
     {
       "code": "ME",
@@ -306,7 +530,21 @@
         "fr": "Maine"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-me-portland",
+          "name": {
+            "en": "Portland",
+            "fr": "Portland"
+          },
+          "aliases": [
+            "Portland"
+          ],
+          "metro": null,
+          "lat": 43.65737,
+          "lon": -70.2589
+        }
+      ]
     },
     {
       "code": "MD",
@@ -316,7 +554,21 @@
         "fr": "Maryland"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-md-baltimore",
+          "name": {
+            "en": "Baltimore",
+            "fr": "Baltimore"
+          },
+          "aliases": [
+            "Baltimore"
+          ],
+          "metro": null,
+          "lat": 39.29038,
+          "lon": -76.61219
+        }
+      ]
     },
     {
       "code": "MA",
@@ -350,7 +602,21 @@
         "fr": "Michigan"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-mi-detroit",
+          "name": {
+            "en": "Detroit",
+            "fr": "Detroit"
+          },
+          "aliases": [
+            "Detroit"
+          ],
+          "metro": null,
+          "lat": 42.33143,
+          "lon": -83.04575
+        }
+      ]
     },
     {
       "code": "MN",
@@ -360,7 +626,21 @@
         "fr": "Minnesota"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-mn-minneapolis",
+          "name": {
+            "en": "Minneapolis",
+            "fr": "Minneapolis"
+          },
+          "aliases": [
+            "Minneapolis"
+          ],
+          "metro": null,
+          "lat": 44.97997,
+          "lon": -93.26384
+        }
+      ]
     },
     {
       "code": "MS",
@@ -370,7 +650,21 @@
         "fr": "Mississippi"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ms-jackson",
+          "name": {
+            "en": "Jackson",
+            "fr": "Jackson"
+          },
+          "aliases": [
+            "Jackson"
+          ],
+          "metro": null,
+          "lat": 32.29876,
+          "lon": -90.18481
+        }
+      ]
     },
     {
       "code": "MO",
@@ -380,7 +674,21 @@
         "fr": "Missouri"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-mo-kansascity",
+          "name": {
+            "en": "Kansas City",
+            "fr": "Kansas City"
+          },
+          "aliases": [
+            "Kansas City"
+          ],
+          "metro": null,
+          "lat": 39.09973,
+          "lon": -94.57857
+        }
+      ]
     },
     {
       "code": "MT",
@@ -390,7 +698,21 @@
         "fr": "Montana"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-mt-billings",
+          "name": {
+            "en": "Billings",
+            "fr": "Billings"
+          },
+          "aliases": [
+            "Billings"
+          ],
+          "metro": null,
+          "lat": 45.78329,
+          "lon": -108.50069
+        }
+      ]
     },
     {
       "code": "NE",
@@ -400,7 +722,21 @@
         "fr": "Nebraska"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ne-omaha",
+          "name": {
+            "en": "Omaha",
+            "fr": "Omaha"
+          },
+          "aliases": [
+            "Omaha"
+          ],
+          "metro": null,
+          "lat": 41.25626,
+          "lon": -95.94043
+        }
+      ]
     },
     {
       "code": "NV",
@@ -410,7 +746,21 @@
         "fr": "Nevada"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-nv-lasvegas",
+          "name": {
+            "en": "Las Vegas",
+            "fr": "Las Vegas"
+          },
+          "aliases": [
+            "Las Vegas"
+          ],
+          "metro": null,
+          "lat": 36.17497,
+          "lon": -115.13722
+        }
+      ]
     },
     {
       "code": "NH",
@@ -420,7 +770,21 @@
         "fr": "New Hampshire"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-nh-manchester",
+          "name": {
+            "en": "Manchester",
+            "fr": "Manchester"
+          },
+          "aliases": [
+            "Manchester"
+          ],
+          "metro": null,
+          "lat": 42.99564,
+          "lon": -71.45479
+        }
+      ]
     },
     {
       "code": "NJ",
@@ -430,7 +794,21 @@
         "fr": "New Jersey"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-nj-newark",
+          "name": {
+            "en": "Newark",
+            "fr": "Newark"
+          },
+          "aliases": [
+            "Newark"
+          ],
+          "metro": null,
+          "lat": 40.73566,
+          "lon": -74.17237
+        }
+      ]
     },
     {
       "code": "NM",
@@ -440,7 +818,21 @@
         "fr": "Nouveau-Mexique"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-nm-albuquerque",
+          "name": {
+            "en": "Albuquerque",
+            "fr": "Albuquerque"
+          },
+          "aliases": [
+            "Albuquerque"
+          ],
+          "metro": null,
+          "lat": 35.08449,
+          "lon": -106.65114
+        }
+      ]
     },
     {
       "code": "NY",
@@ -478,7 +870,21 @@
         "fr": "Caroline du Nord"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-nc-charlotte",
+          "name": {
+            "en": "Charlotte",
+            "fr": "Charlotte"
+          },
+          "aliases": [
+            "Charlotte"
+          ],
+          "metro": null,
+          "lat": 35.22709,
+          "lon": -80.84313
+        }
+      ]
     },
     {
       "code": "ND",
@@ -488,7 +894,21 @@
         "fr": "Dakota du Nord"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-nd-fargo",
+          "name": {
+            "en": "Fargo",
+            "fr": "Fargo"
+          },
+          "aliases": [
+            "Fargo"
+          ],
+          "metro": null,
+          "lat": 46.87719,
+          "lon": -96.7898
+        }
+      ]
     },
     {
       "code": "OH",
@@ -498,7 +918,21 @@
         "fr": "Ohio"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-oh-columbus",
+          "name": {
+            "en": "Columbus",
+            "fr": "Columbus"
+          },
+          "aliases": [
+            "Columbus"
+          ],
+          "metro": null,
+          "lat": 39.96118,
+          "lon": -82.99879
+        }
+      ]
     },
     {
       "code": "OK",
@@ -508,7 +942,21 @@
         "fr": "Oklahoma"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ok-oklahomacity",
+          "name": {
+            "en": "Oklahoma City",
+            "fr": "Oklahoma City"
+          },
+          "aliases": [
+            "Oklahoma City"
+          ],
+          "metro": null,
+          "lat": 35.46756,
+          "lon": -97.51643
+        }
+      ]
     },
     {
       "code": "OR",
@@ -518,7 +966,21 @@
         "fr": "Oregon"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-or-portland",
+          "name": {
+            "en": "Portland",
+            "fr": "Portland"
+          },
+          "aliases": [
+            "Portland"
+          ],
+          "metro": null,
+          "lat": 45.52345,
+          "lon": -122.67621
+        }
+      ]
     },
     {
       "code": "PA",
@@ -528,7 +990,21 @@
         "fr": "Pennsylvanie"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-pa-philadelphia",
+          "name": {
+            "en": "Philadelphia",
+            "fr": "Philadelphia"
+          },
+          "aliases": [
+            "Philadelphia"
+          ],
+          "metro": null,
+          "lat": 39.95238,
+          "lon": -75.16362
+        }
+      ]
     },
     {
       "code": "RI",
@@ -538,7 +1014,21 @@
         "fr": "Rhode Island"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ri-providence",
+          "name": {
+            "en": "Providence",
+            "fr": "Providence"
+          },
+          "aliases": [
+            "Providence"
+          ],
+          "metro": null,
+          "lat": 41.82399,
+          "lon": -71.41283
+        }
+      ]
     },
     {
       "code": "SC",
@@ -548,7 +1038,21 @@
         "fr": "Caroline du Sud"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-sc-columbia",
+          "name": {
+            "en": "Columbia",
+            "fr": "Columbia"
+          },
+          "aliases": [
+            "Columbia"
+          ],
+          "metro": null,
+          "lat": 34.00071,
+          "lon": -81.03481
+        }
+      ]
     },
     {
       "code": "SD",
@@ -558,7 +1062,21 @@
         "fr": "Dakota du Sud"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-sd-siouxfalls",
+          "name": {
+            "en": "Sioux Falls",
+            "fr": "Sioux Falls"
+          },
+          "aliases": [
+            "Sioux Falls"
+          ],
+          "metro": null,
+          "lat": 43.54369,
+          "lon": -96.72796
+        }
+      ]
     },
     {
       "code": "TN",
@@ -568,7 +1086,21 @@
         "fr": "Tennessee"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-tn-nashville",
+          "name": {
+            "en": "Nashville",
+            "fr": "Nashville"
+          },
+          "aliases": [
+            "Nashville"
+          ],
+          "metro": null,
+          "lat": 36.16589,
+          "lon": -86.78444
+        }
+      ]
     },
     {
       "code": "TX",
@@ -628,7 +1160,21 @@
         "fr": "Utah"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-ut-saltlakecity",
+          "name": {
+            "en": "Salt Lake City",
+            "fr": "Salt Lake City"
+          },
+          "aliases": [
+            "Salt Lake City"
+          ],
+          "metro": null,
+          "lat": 40.76078,
+          "lon": -111.89105
+        }
+      ]
     },
     {
       "code": "VT",
@@ -638,7 +1184,21 @@
         "fr": "Vermont"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-vt-burlington",
+          "name": {
+            "en": "Burlington",
+            "fr": "Burlington"
+          },
+          "aliases": [
+            "Burlington"
+          ],
+          "metro": null,
+          "lat": 44.47588,
+          "lon": -73.21207
+        }
+      ]
     },
     {
       "code": "VA",
@@ -648,7 +1208,21 @@
         "fr": "Virginie"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-va-virginiabeach",
+          "name": {
+            "en": "Virginia Beach",
+            "fr": "Virginia Beach"
+          },
+          "aliases": [
+            "Virginia Beach"
+          ],
+          "metro": null,
+          "lat": 36.85293,
+          "lon": -75.97799
+        }
+      ]
     },
     {
       "code": "WA",
@@ -682,7 +1256,21 @@
         "fr": "Virginie-Occidentale"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-wv-huntington",
+          "name": {
+            "en": "Huntington",
+            "fr": "Huntington"
+          },
+          "aliases": [
+            "Huntington"
+          ],
+          "metro": null,
+          "lat": 38.41925,
+          "lon": -82.44515
+        }
+      ]
     },
     {
       "code": "WI",
@@ -692,7 +1280,21 @@
         "fr": "Wisconsin"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-wi-milwaukee",
+          "name": {
+            "en": "Milwaukee",
+            "fr": "Milwaukee"
+          },
+          "aliases": [
+            "Milwaukee"
+          ],
+          "metro": null,
+          "lat": 43.0389,
+          "lon": -87.90647
+        }
+      ]
     },
     {
       "code": "WY",
@@ -702,7 +1304,21 @@
         "fr": "Wyoming"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "us-wy-cheyenne",
+          "name": {
+            "en": "Cheyenne",
+            "fr": "Cheyenne"
+          },
+          "aliases": [
+            "Cheyenne"
+          ],
+          "metro": null,
+          "lat": 41.13998,
+          "lon": -104.82025
+        }
+      ]
     }
   ]
 }

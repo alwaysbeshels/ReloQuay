@@ -1,0 +1,42 @@
+{
+  "code": "NZ",
+  "iso3": "NZL",
+  "name": {
+    "en": "New Zealand",
+    "fr": "Nouvelle-Zélande"
+  },
+  "currency": "NZD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "NZ-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "nz-nat-wellington",
+          "name": {
+            "en": "Wellington",
+            "fr": "Wellington"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -41.28664,
+          "lon": 174.77557
+        }
+      ]
+    }
+  ]
+}

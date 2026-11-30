@@ -1,0 +1,42 @@
+{
+  "code": "PG",
+  "iso3": "PNG",
+  "name": {
+    "en": "Papua New Guinea",
+    "fr": "Papouasie-Nouvelle-Guinée"
+  },
+  "currency": "PGK",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "PG-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "pg-nat-port-moresby",
+          "name": {
+            "en": "Port Moresby",
+            "fr": "Port Moresby"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -9.47723,
+          "lon": 147.15089
+        }
+      ]
+    }
+  ]
+}

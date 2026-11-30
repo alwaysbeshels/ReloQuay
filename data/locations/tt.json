@@ -1,0 +1,42 @@
+{
+  "code": "TT",
+  "iso3": "TTO",
+  "name": {
+    "en": "Trinidad & Tobago",
+    "fr": "Trinité-et-Tobago"
+  },
+  "currency": "TTD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "TT-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "tt-nat-port-of-spain",
+          "name": {
+            "en": "Port of Spain",
+            "fr": "Port of Spain"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 10.66668,
+          "lon": -61.51889
+        }
+      ]
+    }
+  ]
+}

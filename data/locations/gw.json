@@ -1,0 +1,42 @@
+{
+  "code": "GW",
+  "iso3": "GNB",
+  "name": {
+    "en": "Guinea-Bissau",
+    "fr": "Guinée-Bissau"
+  },
+  "currency": "XOF",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "GW-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "gw-nat-bissau",
+          "name": {
+            "en": "Bissau",
+            "fr": "Bissau"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 11.86357,
+          "lon": -15.59767
+        }
+      ]
+    }
+  ]
+}

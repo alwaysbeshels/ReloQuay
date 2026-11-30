@@ -1,0 +1,42 @@
+{
+  "code": "KM",
+  "iso3": "COM",
+  "name": {
+    "en": "Comoros",
+    "fr": "Comores"
+  },
+  "currency": "KMF",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "KM-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "km-nat-moroni",
+          "name": {
+            "en": "Moroni",
+            "fr": "Moroni"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -11.70216,
+          "lon": 43.25506
+        }
+      ]
+    }
+  ]
+}

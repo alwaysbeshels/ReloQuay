@@ -20,6 +20,8 @@ export function GET() {
       destination: "place | null",
       moveDate: "YYYY-MM-DD | null",
       grossAnnualOrigin: "number | null",
+      salaryCurrency: "ISO code | null",
+      salaryAnnual: "number | null",
       grossAnnualDestination: "number | null",
       destinationGrossIsConverted: "boolean",
       takeHomeAnnualOrigin: "number | null",

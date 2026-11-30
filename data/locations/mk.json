@@ -1,0 +1,42 @@
+{
+  "code": "MK",
+  "iso3": "MKD",
+  "name": {
+    "en": "North Macedonia",
+    "fr": "Macédoine du Nord"
+  },
+  "currency": "MKD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "MK-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "mk-nat-skopje",
+          "name": {
+            "en": "Skopje",
+            "fr": "Skopje"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 41.99646,
+          "lon": 21.43141
+        }
+      ]
+    }
+  ]
+}

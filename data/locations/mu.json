@@ -1,0 +1,42 @@
+{
+  "code": "MU",
+  "iso3": "MUS",
+  "name": {
+    "en": "Mauritius",
+    "fr": "Maurice"
+  },
+  "currency": "MUR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "MU-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "mu-nat-port-louis",
+          "name": {
+            "en": "Port Louis",
+            "fr": "Port Louis"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -20.16194,
+          "lon": 57.49889
+        }
+      ]
+    }
+  ]
+}

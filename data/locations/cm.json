@@ -1,0 +1,44 @@
+{
+  "code": "CM",
+  "iso3": "CMR",
+  "name": {
+    "en": "Cameroon",
+    "fr": "Cameroun"
+  },
+  "currency": "XAF",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "CM-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "cm-nat-yaounde",
+          "name": {
+            "en": "Yaoundé",
+            "fr": "Yaoundé"
+          },
+          "aliases": [
+            "Yaounde"
+          ],
+          "metro": null,
+          "lat": 3.86667,
+          "lon": 11.51667
+        }
+      ]
+    }
+  ]
+}

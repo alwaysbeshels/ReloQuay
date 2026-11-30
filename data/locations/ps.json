@@ -1,0 +1,42 @@
+{
+  "code": "PS",
+  "iso3": "PSE",
+  "name": {
+    "en": "Palestinian Territories",
+    "fr": "Territoires palestiniens"
+  },
+  "currency": "ILS",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "PS-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "ps-nat-east-jerusalem",
+          "name": {
+            "en": "East Jerusalem",
+            "fr": "East Jerusalem"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 31.78336,
+          "lon": 35.23388
+        }
+      ]
+    }
+  ]
+}

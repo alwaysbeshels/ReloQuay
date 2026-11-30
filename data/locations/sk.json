@@ -1,0 +1,42 @@
+{
+  "code": "SK",
+  "iso3": "SVK",
+  "name": {
+    "en": "Slovakia",
+    "fr": "Slovaquie"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "SK-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "sk-nat-bratislava",
+          "name": {
+            "en": "Bratislava",
+            "fr": "Bratislava"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 48.14816,
+          "lon": 17.10674
+        }
+      ]
+    }
+  ]
+}

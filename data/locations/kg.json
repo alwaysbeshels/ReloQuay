@@ -1,0 +1,42 @@
+{
+  "code": "KG",
+  "iso3": "KGZ",
+  "name": {
+    "en": "Kyrgyzstan",
+    "fr": "Kirghizstan"
+  },
+  "currency": "KGS",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "KG-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "kg-nat-bishkek",
+          "name": {
+            "en": "Bishkek",
+            "fr": "Bishkek"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 42.87,
+          "lon": 74.59
+        }
+      ]
+    }
+  ]
+}

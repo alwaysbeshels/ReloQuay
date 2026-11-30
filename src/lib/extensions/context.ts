@@ -33,6 +33,7 @@ export async function buildRelocationContext(planId: string): Promise<JobTracker
   let takeHomeOrigin: number | null = null;
   let takeHomeDestination: number | null = null;
   let destinationGross: number | null = plan.destinationGrossAnnual;
+  let originGross: number | null = plan.grossAnnual;
   let converted = !plan.useDestinationGross;
 
   if (origin && destination && plan.grossAnnual != null) {
@@ -40,12 +41,14 @@ export async function buildRelocationContext(planId: string): Promise<JobTracker
       originCityId: origin.city.id,
       destinationCityId: destination.city.id,
       grossAnnual: plan.grossAnnual,
+      grossCurrency: plan.grossCurrency,
       destinationGrossAnnual: plan.destinationGrossAnnual,
       useDestinationGross: plan.useDestinationGross,
     });
-    takeHomeOrigin = estimate.tax?.origin.takeHome ?? null;
-    takeHomeDestination = estimate.tax?.destination.takeHome ?? null;
+    takeHomeOrigin = estimate.tax?.origin.netKnown ? estimate.tax.origin.takeHome : null;
+    takeHomeDestination = estimate.tax?.destination.netKnown ? estimate.tax.destination.takeHome : null;
     destinationGross = estimate.tax?.destinationGross ?? destinationGross;
+    originGross = estimate.tax?.originGross ?? originGross;
     converted = estimate.tax?.destinationGrossIsConverted ?? converted;
   }
 
@@ -56,7 +59,9 @@ export async function buildRelocationContext(planId: string): Promise<JobTracker
     origin: side(origin),
     destination: side(destination),
     moveDate: plan.moveDate,
-    grossAnnualOrigin: plan.grossAnnual,
+    grossAnnualOrigin: originGross,
+    salaryCurrency: plan.grossCurrency,
+    salaryAnnual: plan.grossAnnual,
     grossAnnualDestination: destinationGross,
     destinationGrossIsConverted: converted,
     takeHomeAnnualOrigin: takeHomeOrigin,

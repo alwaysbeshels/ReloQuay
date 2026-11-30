@@ -1,0 +1,42 @@
+{
+  "code": "ZW",
+  "iso3": "ZWE",
+  "name": {
+    "en": "Zimbabwe",
+    "fr": "Zimbabwe"
+  },
+  "currency": "ZWG",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "ZW-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "zw-nat-harare",
+          "name": {
+            "en": "Harare",
+            "fr": "Harare"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -17.82772,
+          "lon": 31.05337
+        }
+      ]
+    }
+  ]
+}

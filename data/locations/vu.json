@@ -1,0 +1,44 @@
+{
+  "code": "VU",
+  "iso3": "VUT",
+  "name": {
+    "en": "Vanuatu",
+    "fr": "Vanuatu"
+  },
+  "currency": "VUV",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "VU-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "vu-nat-port-vila",
+          "name": {
+            "en": "Port-Vila",
+            "fr": "Port-Vila"
+          },
+          "aliases": [
+            "Port Vila"
+          ],
+          "metro": null,
+          "lat": -17.73648,
+          "lon": 168.31366
+        }
+      ]
+    }
+  ]
+}

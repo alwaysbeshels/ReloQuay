@@ -1,0 +1,42 @@
+{
+  "code": "BD",
+  "iso3": "BGD",
+  "name": {
+    "en": "Bangladesh",
+    "fr": "Bangladesh"
+  },
+  "currency": "BDT",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "BD-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "bd-nat-dhaka",
+          "name": {
+            "en": "Dhaka",
+            "fr": "Dhaka"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 23.7104,
+          "lon": 90.40744
+        }
+      ]
+    }
+  ]
+}

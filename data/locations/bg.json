@@ -1,0 +1,42 @@
+{
+  "code": "BG",
+  "iso3": "BGR",
+  "name": {
+    "en": "Bulgaria",
+    "fr": "Bulgarie"
+  },
+  "currency": "BGN",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "BG-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "bg-nat-sofia",
+          "name": {
+            "en": "Sofia",
+            "fr": "Sofia"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 42.69751,
+          "lon": 23.32415
+        }
+      ]
+    }
+  ]
+}

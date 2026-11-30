@@ -12,8 +12,8 @@
   },
   "divisionCoverage": "partial",
   "coverageNote": {
-    "en": "Noord-Holland, Zuid-Holland, and Utrecht only.",
-    "fr": "Hollande-Septentrionale, Hollande-Méridionale et Utrecht seulement."
+    "en": "Noord-Holland, Zuid-Holland, and Utrecht only. The largest city is listed for each division that had none.",
+    "fr": "Hollande-Septentrionale, Hollande-Méridionale et Utrecht seulement. La plus grande ville est indiquée pour chaque division qui n'en avait pas."
   },
   "divisions": [
     {
@@ -72,7 +72,21 @@
         "fr": "Utrecht"
       },
       "type": "province",
-      "cities": []
+      "cities": [
+        {
+          "id": "nl-ut-utrecht",
+          "name": {
+            "en": "Utrecht",
+            "fr": "Utrecht"
+          },
+          "aliases": [
+            "Utrecht"
+          ],
+          "metro": null,
+          "lat": 52.09083,
+          "lon": 5.12222
+        }
+      ]
     }
   ]
 }

@@ -18,16 +18,31 @@
   ],
   "items": [
     {
-      "id": "rent_1br_typical",
-      "label": { "en": "1-bedroom, typical", "fr": "1 chambre, typique" },
+      "id": "rent_condo_1",
+      "label": { "en": "Condo, 1 bedroom", "fr": "Condo, 1 chambre" },
       "monthly": 0,
       "quality": "sample",
       "sourceId": "your-source-id",
       "basket": "rent",
-      "note": {
-        "en": "Use official, official_rounded, published_secondary, or sample.",
-        "fr": "Utilisez official, official_rounded, published_secondary ou sample."
-      }
+      "note": null
+    },
+    {
+      "id": "utilities_electric_heat",
+      "label": { "en": "Electricity and heating", "fr": "Électricité et chauffage" },
+      "monthly": 0,
+      "quality": "sample",
+      "sourceId": "your-source-id",
+      "basket": "baseline",
+      "note": null
+    },
+    {
+      "id": "telecom_internet_mobile",
+      "label": { "en": "Internet and mobile phone", "fr": "Internet et téléphonie cellulaire" },
+      "monthly": 0,
+      "quality": "sample",
+      "sourceId": "your-source-id",
+      "basket": "baseline",
+      "note": null
     }
   ]
 }

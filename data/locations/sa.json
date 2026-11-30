@@ -1,0 +1,42 @@
+{
+  "code": "SA",
+  "iso3": "SAU",
+  "name": {
+    "en": "Saudi Arabia",
+    "fr": "Arabie saoudite"
+  },
+  "currency": "SAR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "SA-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "sa-nat-riyadh",
+          "name": {
+            "en": "Riyadh",
+            "fr": "Riyadh"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 24.68773,
+          "lon": 46.72185
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,7 @@ export type PlanInput = {
   destinationCityId?: string | null;
   moveDate?: string | null;
   grossAnnual?: number | null;
+  grossCurrency?: string | null;
   destinationGrossAnnual?: number | null;
   useDestinationGross?: boolean;
   rentTier?: RentTier | string | null;
@@ -41,18 +42,19 @@ export function createPlan(input: PlanInput = {}) {
   const now = new Date().toISOString();
   db.prepare(
     `INSERT INTO plans (
-      id, origin_city_id, destination_city_id, move_date, gross_annual,
+      id, origin_city_id, destination_city_id, move_date, gross_annual, gross_currency,
       destination_gross_annual, use_destination_gross, rent_tier, created_at, updated_at
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
   ).run(
     id,
     input.originCityId ?? null,
     input.destinationCityId ?? null,
     input.moveDate ?? null,
     input.grossAnnual ?? null,
+    input.grossCurrency?.trim().toUpperCase() || null,
     input.destinationGrossAnnual ?? null,
     input.useDestinationGross ? 1 : 0,
-    input.rentTier ?? "rent_1br_typical",
+    input.rentTier ?? "rent_condo_1",
     now,
     now,
   );
@@ -69,6 +71,7 @@ export function updatePlan(id: string, input: PlanInput) {
       destination_city_id = ?,
       move_date = ?,
       gross_annual = ?,
+      gross_currency = ?,
       destination_gross_annual = ?,
       use_destination_gross = ?,
       rent_tier = ?,
@@ -79,9 +82,10 @@ export function updatePlan(id: string, input: PlanInput) {
     input.destinationCityId ?? null,
     input.moveDate ?? null,
     input.grossAnnual ?? null,
+    input.grossCurrency?.trim().toUpperCase() || null,
     input.destinationGrossAnnual ?? null,
     input.useDestinationGross ? 1 : 0,
-    input.rentTier ?? "rent_1br_typical",
+    input.rentTier ?? "rent_condo_1",
     new Date().toISOString(),
     id,
   );

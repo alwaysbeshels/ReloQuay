@@ -34,7 +34,12 @@ export type JobTrackerRelocationContext = {
     label: { en: string; fr: string };
   } | null;
   moveDate: string | null;
+  /** Gross in the origin currency, after converting the typed salary. */
   grossAnnualOrigin: number | null;
+  /** Currency of the amount the person typed. Null on plans saved before this field. */
+  salaryCurrency: string | null;
+  /** The typed annual gross, in salaryCurrency, before conversion. */
+  salaryAnnual: number | null;
   grossAnnualDestination: number | null;
   destinationGrossIsConverted: boolean;
   takeHomeAnnualOrigin: number | null;

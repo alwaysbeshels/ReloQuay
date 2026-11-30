@@ -1,0 +1,42 @@
+{
+  "code": "KN",
+  "iso3": "KNA",
+  "name": {
+    "en": "St. Kitts & Nevis",
+    "fr": "Saint-Christophe-et-Niévès"
+  },
+  "currency": "XCD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "KN-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "kn-nat-basseterre",
+          "name": {
+            "en": "Basseterre",
+            "fr": "Basseterre"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 17.2955,
+          "lon": -62.72499
+        }
+      ]
+    }
+  ]
+}

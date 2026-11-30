@@ -1,0 +1,42 @@
+{
+  "code": "FI",
+  "iso3": "FIN",
+  "name": {
+    "en": "Finland",
+    "fr": "Finlande"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "FI-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "fi-nat-helsinki",
+          "name": {
+            "en": "Helsinki",
+            "fr": "Helsinki"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 60.16952,
+          "lon": 24.93545
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "ID",
+  "iso3": "IDN",
+  "name": {
+    "en": "Indonesia",
+    "fr": "Indonésie"
+  },
+  "currency": "IDR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "ID-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "id-nat-jakarta",
+          "name": {
+            "en": "Jakarta",
+            "fr": "Jakarta"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -6.21462,
+          "lon": 106.84513
+        }
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@ const dir = path.join(process.cwd(), "data", "locations");
 let countriesCache: Country[] | null = null;
 
 export function loadCountries(): Country[] {
-  if (countriesCache) return countriesCache;
+  if (countriesCache && process.env.NODE_ENV !== "development") return countriesCache;
   const countries: Country[] = [];
   for (const file of fs.readdirSync(dir).filter((name) => name.endsWith(".json") && !name.startsWith("_"))) {
     countries.push(JSON.parse(fs.readFileSync(path.join(dir, file), "utf8")) as Country);

@@ -1,0 +1,42 @@
+{
+  "code": "BH",
+  "iso3": "BHR",
+  "name": {
+    "en": "Bahrain",
+    "fr": "Bahreïn"
+  },
+  "currency": "BHD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "BH-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "bh-nat-manama",
+          "name": {
+            "en": "Manama",
+            "fr": "Manama"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 26.22787,
+          "lon": 50.58565
+        }
+      ]
+    }
+  ]
+}

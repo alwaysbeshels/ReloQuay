@@ -1,0 +1,44 @@
+{
+  "code": "CO",
+  "iso3": "COL",
+  "name": {
+    "en": "Colombia",
+    "fr": "Colombie"
+  },
+  "currency": "COP",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "CO-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "co-nat-bogota",
+          "name": {
+            "en": "Bogotá",
+            "fr": "Bogotá"
+          },
+          "aliases": [
+            "Bogota"
+          ],
+          "metro": null,
+          "lat": 4.60971,
+          "lon": -74.08175
+        }
+      ]
+    }
+  ]
+}

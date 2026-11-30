@@ -1,0 +1,42 @@
+{
+  "code": "KI",
+  "iso3": "KIR",
+  "name": {
+    "en": "Kiribati",
+    "fr": "Kiribati"
+  },
+  "currency": "AUD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "KI-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "ki-nat-tarawa",
+          "name": {
+            "en": "Tarawa",
+            "fr": "Tarawa"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 1.3278,
+          "lon": 172.97696
+        }
+      ]
+    }
+  ]
+}

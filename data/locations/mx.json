@@ -1,0 +1,42 @@
+{
+  "code": "MX",
+  "iso3": "MEX",
+  "name": {
+    "en": "Mexico",
+    "fr": "Mexique"
+  },
+  "currency": "MXN",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "MX-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "mx-nat-mexico-city",
+          "name": {
+            "en": "Mexico City",
+            "fr": "Mexico City"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 19.42847,
+          "lon": -99.12766
+        }
+      ]
+    }
+  ]
+}

@@ -15,7 +15,7 @@ const fraunces = Fraunces({
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
   const headerList = await headers();
-  const locale = headerList.get("x-next-intl-locale") ?? "fr";
+  const locale = headerList.get("x-next-intl-locale") ?? "en";
 
   return (
     <html lang={locale} className={`${outfit.variable} ${fraunces.variable}`}>

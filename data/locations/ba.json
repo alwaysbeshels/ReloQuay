@@ -1,0 +1,42 @@
+{
+  "code": "BA",
+  "iso3": "BIH",
+  "name": {
+    "en": "Bosnia & Herzegovina",
+    "fr": "Bosnie-Herzégovine"
+  },
+  "currency": "BAM",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "BA-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "ba-nat-sarajevo",
+          "name": {
+            "en": "Sarajevo",
+            "fr": "Sarajevo"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 43.84864,
+          "lon": 18.35644
+        }
+      ]
+    }
+  ]
+}

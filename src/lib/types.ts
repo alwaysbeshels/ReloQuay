@@ -1,3 +1,7 @@
+import type { RentTier } from "@/lib/housing";
+
+export type { RentTier };
+
 export type Locale = "fr" | "en";
 
 export type Localized = { en: string; fr: string };
@@ -229,6 +233,8 @@ export type PlaceTaxResult = {
   rulesets: RulesetResult[];
   socialLines: TaxLine[];
   complete: boolean;
+  /** False when the country has no tax file. Gross is still known; net must not be shown as if it were calculated. */
+  netKnown: boolean;
   gaps: Gap[];
   sources: SourceRef[];
   limitations: Localized[];
@@ -257,21 +263,20 @@ export type ColLineView = {
   missing: ("origin" | "destination")[];
 };
 
-export type ChecklistItem = {
-  id: string;
-  category: string;
-  title: Localized;
-  detail: Localized;
-  when: ChecklistWhen;
-};
-
 export type ChecklistWhen = {
   always?: boolean;
   international?: boolean;
   sameCountry?: boolean;
   divisionChange?: boolean;
+  /** Country or first-level division is different. */
+  placeChange?: boolean;
   destination?: { country?: string; division?: string };
   origin?: { country?: string; division?: string };
+};
+
+export type ChecklistLink = {
+  label: Localized;
+  url: string;
 };
 
 export type ChecklistView = {
@@ -279,6 +284,16 @@ export type ChecklistView = {
   category: string;
   title: Localized;
   detail: Localized;
+  links: ChecklistLink[];
+};
+
+export type ChecklistItem = {
+  id: string;
+  category: string;
+  title: Localized;
+  detail: Localized;
+  when: ChecklistWhen;
+  links?: ChecklistLink[];
 };
 
 export type ExampleMove = {
@@ -291,11 +306,24 @@ export type ExampleMove = {
   blurb: Localized;
 };
 
-export type RentTier = "rent_1br_typical" | "rent_1br_asking" | "rent_3br_typical";
+export type SeasonTemperatures = {
+  spring: number;
+  summer: number;
+  autumn: number;
+  winter: number;
+};
+
+export type PlaceClimate = {
+  cityId: string;
+  timezone: string | null;
+  temperatureC: SeasonTemperatures | null;
+};
 
 export type EstimateRequest = {
   originCityId: string;
   destinationCityId: string;
+  /** Currency of the typed gross. Both cards convert into the place currency. */
+  grossCurrency?: string | null;
   grossAnnual?: number | null;
   destinationGrossAnnual?: number | null;
   useDestinationGross?: boolean;
@@ -334,9 +362,20 @@ export type EstimateResponse = {
     currency: string;
   };
   fx: FxQuote;
+  places: {
+    origin: PlaceClimate;
+    destination: PlaceClimate;
+  };
   tax: null | {
     origin: PlaceTaxResult;
     destination: PlaceTaxResult;
+    /** Currency and amount the person typed, before conversion. */
+    salaryCurrency: string;
+    salaryAmount: number;
+    /** Rate used to put the typed amount into the origin currency. */
+    originFx: FxQuote;
+    /** Rate used to put the typed amount into the destination currency. */
+    destinationFx: FxQuote;
     originGross: number;
     destinationGross: number;
     destinationGrossIsConverted: boolean;

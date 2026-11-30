@@ -1,0 +1,42 @@
+{
+  "code": "ML",
+  "iso3": "MLI",
+  "name": {
+    "en": "Mali",
+    "fr": "Mali"
+  },
+  "currency": "XOF",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "ML-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "ml-nat-bamako",
+          "name": {
+            "en": "Bamako",
+            "fr": "Bamako"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 12.60915,
+          "lon": -7.97522
+        }
+      ]
+    }
+  ]
+}

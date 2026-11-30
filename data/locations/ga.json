@@ -1,0 +1,42 @@
+{
+  "code": "GA",
+  "iso3": "GAB",
+  "name": {
+    "en": "Gabon",
+    "fr": "Gabon"
+  },
+  "currency": "XAF",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "GA-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "ga-nat-libreville",
+          "name": {
+            "en": "Libreville",
+            "fr": "Libreville"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 0.39241,
+          "lon": 9.45356
+        }
+      ]
+    }
+  ]
+}

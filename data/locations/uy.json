@@ -1,0 +1,42 @@
+{
+  "code": "UY",
+  "iso3": "URY",
+  "name": {
+    "en": "Uruguay",
+    "fr": "Uruguay"
+  },
+  "currency": "UYU",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "UY-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "uy-nat-montevideo",
+          "name": {
+            "en": "Montevideo",
+            "fr": "Montevideo"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -34.90328,
+          "lon": -56.18816
+        }
+      ]
+    }
+  ]
+}

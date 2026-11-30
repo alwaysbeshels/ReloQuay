@@ -1,0 +1,42 @@
+{
+  "code": "MG",
+  "iso3": "MDG",
+  "name": {
+    "en": "Madagascar",
+    "fr": "Madagascar"
+  },
+  "currency": "MGA",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "MG-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "mg-nat-antananarivo",
+          "name": {
+            "en": "Antananarivo",
+            "fr": "Antananarivo"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -18.91368,
+          "lon": 47.53613
+        }
+      ]
+    }
+  ]
+}

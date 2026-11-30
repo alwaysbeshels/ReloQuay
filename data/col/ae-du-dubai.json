@@ -18,8 +18,11 @@
   ],
   "items": [
     {
-      "id": "rent_1br_typical",
-      "label": { "en": "1-bedroom outside the centre", "fr": "1 chambre hors du centre" },
+      "id": "rent_condo_1",
+      "label": {
+        "en": "Condo, 1 bedroom",
+        "fr": "Condo, 1 chambre"
+      },
       "monthly": 5501,
       "quality": "published_secondary",
       "sourceId": "dmcc-numbeo-2026-08",
@@ -31,7 +34,10 @@
     },
     {
       "id": "rent_1br_asking",
-      "label": { "en": "1-bedroom in the centre", "fr": "1 chambre dans le centre" },
+      "label": {
+        "en": "1-bedroom in the centre",
+        "fr": "1 chambre dans le centre"
+      },
       "monthly": 8974,
       "quality": "published_secondary",
       "sourceId": "dmcc-numbeo-2026-08",
@@ -42,8 +48,11 @@
       }
     },
     {
-      "id": "rent_3br_typical",
-      "label": { "en": "3-bedroom outside the centre", "fr": "3 chambres hors du centre" },
+      "id": "rent_condo_3",
+      "label": {
+        "en": "Condo, 3 bedrooms",
+        "fr": "Condo, 3 chambres"
+      },
       "monthly": 10907,
       "quality": "published_secondary",
       "sourceId": "dmcc-numbeo-2026-08",
@@ -55,7 +64,10 @@
     },
     {
       "id": "living_ex_rent",
-      "label": { "en": "Living costs excluding rent", "fr": "Coût de la vie hors loyer" },
+      "label": {
+        "en": "Living costs excluding rent",
+        "fr": "Coût de la vie hors loyer"
+      },
       "monthly": 4127,
       "quality": "published_secondary",
       "sourceId": "dmcc-numbeo-2026-08",

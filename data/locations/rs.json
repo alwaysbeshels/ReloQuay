@@ -1,0 +1,42 @@
+{
+  "code": "RS",
+  "iso3": "SRB",
+  "name": {
+    "en": "Serbia",
+    "fr": "Serbie"
+  },
+  "currency": "RSD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "RS-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "rs-nat-belgrade",
+          "name": {
+            "en": "Belgrade",
+            "fr": "Belgrade"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 44.80401,
+          "lon": 20.46513
+        }
+      ]
+    }
+  ]
+}

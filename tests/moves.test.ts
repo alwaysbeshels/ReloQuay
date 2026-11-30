@@ -2,6 +2,9 @@ import { describe, expect, it } from "vitest";
 import { getColSnapshot } from "@/lib/col/load";
 import { buildEstimate, loadExamples } from "@/lib/estimate";
 import { crossRate, loadFallbackBook } from "@/lib/fx/fx";
+import { formatMoney } from "@/lib/format";
+import { placeFacts } from "@/lib/places/facts";
+import { moveCountdown } from "@/lib/move";
 import { findCity, loadCountries } from "@/lib/locations/load";
 import { selectChecklist } from "@/lib/checklist/select";
 
@@ -48,7 +51,7 @@ describe("location hierarchy", () => {
 describe("cost snapshots stay honest", () => {
   it("keeps official Montreal rent and flags the sample groceries", () => {
     const snapshot = getColSnapshot("ca-qc-montreal").snapshot;
-    expect(snapshot?.items.find((item) => item.id === "rent_1br_typical")).toMatchObject({
+    expect(snapshot?.items.find((item) => item.id === "rent_condo_1")).toMatchObject({
       monthly: 1131,
       quality: "official",
     });
@@ -71,7 +74,7 @@ describe("end-to-end estimates", () => {
       originCityId: "ca-qc-montreal",
       destinationCityId: "ae-du-dubai",
       grossAnnual: 95000,
-      rentTier: "rent_1br_typical",
+      rentTier: "rent_condo_1",
     });
     expect(estimate.fx.source).toBe("fallback");
     expect(estimate.fx.from).toBe("CAD");
@@ -83,6 +86,14 @@ describe("end-to-end estimates", () => {
     expect(estimate.tax?.origin.takeHome).toBeLessThan(95000);
     expect(estimate.col.origin.selectedRentMonthly).toBe(1131);
     expect(estimate.col.destination.selectedRentMonthly).toBe(5501);
+    expect(estimate.tax?.origin.currency).toBe("CAD");
+    expect(estimate.tax?.origin.grossAnnual).toBe(95000);
+    expect(estimate.tax?.originFx.rate).toBe(1);
+    expect(estimate.places.origin.timezone).toBe("America/Toronto");
+    expect(estimate.places.destination.timezone).toBe("Asia/Dubai");
+    expect(estimate.places.destination.temperatureC?.summer).toBeGreaterThan(
+      estimate.places.origin.temperatureC?.summer ?? 100,
+    );
     expect(estimate.col.containsSample).toBe(true);
     expect(estimate.checklist.map((item) => item.id)).toEqual(
       expect.arrayContaining(["ae-visa", "ae-eid", "ae-du-ejari", "ae-iloe", "tax-exit"]),
@@ -91,12 +102,32 @@ describe("end-to-end estimates", () => {
     expect(estimate.checklist.map((item) => item.id)).not.toContain("ae-az-tawtheeq");
   });
 
+  it("converts a USD salary into CAD at origin and AED at the destination", async () => {
+    const estimate = await buildEstimate({
+      originCityId: "ca-qc-montreal",
+      destinationCityId: "ae-du-dubai",
+      grossAnnual: 100000,
+      grossCurrency: "USD",
+      rentTier: "rent_condo_1",
+    });
+    const book = loadFallbackBook();
+    expect(estimate.tax?.salaryCurrency).toBe("USD");
+    expect(estimate.tax?.origin.currency).toBe("CAD");
+    expect(estimate.tax?.origin.grossAnnual).toBeCloseTo(100000 * crossRate(book.rates, "USD", "CAD"), 1);
+    expect(estimate.tax?.destination.currency).toBe("AED");
+    expect(estimate.tax?.destination.grossAnnual).toBeCloseTo(100000 * crossRate(book.rates, "USD", "AED"), 1);
+    expect(estimate.tax?.originFx).toMatchObject({ from: "USD", to: "CAD" });
+    expect(estimate.tax?.destinationFx).toMatchObject({ from: "USD", to: "AED" });
+    expect(formatMoney(estimate.tax!.origin.grossAnnual, "CAD", "en")).toMatch(/CAD$/);
+    expect(formatMoney(1131, "CAD", "en")).not.toMatch(/\$/);
+  });
+
   it("runs Montreal to San Jose", async () => {
     const estimate = await buildEstimate({
       originCityId: "ca-qc-montreal",
       destinationCityId: "us-ca-sanjose",
       grossAnnual: 120000,
-      rentTier: "rent_1br_asking",
+      rentTier: "rent_condo_1",
     });
     expect(estimate.tax?.destination.complete).toBe(true);
     expect(estimate.tax?.destination.rulesets.map((ruleset) => ruleset.id)).toEqual([
@@ -104,7 +135,7 @@ describe("end-to-end estimates", () => {
       "us-ca-2026",
     ]);
     expect(estimate.tax?.destination.takeHome).toBeGreaterThan(0);
-    expect(estimate.col.destination.selectedRentMonthly).toBe(3163);
+    expect(estimate.col.destination.selectedRentMonthly).toBe(2746);
     expect(estimate.destination.label.en).toContain("San Jose");
     expect(estimate.checklist.map((item) => item.id)).toEqual(
       expect.arrayContaining(["us-ssn", "us-health", "us-ca-stub", "status"]),
@@ -151,5 +182,84 @@ describe("fallback exchange rates", () => {
     expect(book.rates.AED).toBe(3.6725);
     expect(book.asOf).toBe("2026-11-29");
     expect(crossRate(book.rates, "CAD", "AED")).toBeCloseTo(3.6725 / 1.42629909, 8);
+    expect(book.rates.BRL).toBeGreaterThan(0);
+  });
+});
+
+describe("world country list", () => {
+  it("includes sovereign countries beyond the seeded dozen, with a capital when GeoNames has one", () => {
+    const countries = loadCountries();
+    const codes = new Set(countries.map((country) => country.code));
+    for (const code of ["BR", "DE", "IN", "JP", "MX", "NG", "KR", "ZA"]) {
+      expect(codes.has(code)).toBe(true);
+    }
+    expect(countries.length).toBeGreaterThanOrEqual(190);
+    const brazil = countries.find((country) => country.code === "BR");
+    expect(brazil).toMatchObject({
+      currency: "BRL",
+      name: { en: "Brazil", fr: "Brésil" },
+      divisionCoverage: "partial",
+    });
+    expect(brazil?.divisions[0]?.cities[0]?.name.en).toBe("Brasília");
+    expect(formatMoney(1000, "", "fr")).not.toMatch(/NaN/);
+    expect(formatMoney(1000, "CAD", "en")).toBe("1,000 CAD");
+    const empty = [];
+    for (const country of countries) {
+      for (const division of country.divisions) {
+        if (division.cities.length === 0) empty.push(`${country.code}:${division.code}`);
+      }
+    }
+    expect(empty).toEqual([]);
+    expect(placeFacts("ca-qc-montreal").temperatureC?.winter).toBeLessThan(0);
+  });
+
+  it("estimates a move to a capital that has no tax file without dropping the currency", async () => {
+    const estimate = await buildEstimate({
+      originCityId: "ca-qc-montreal",
+      destinationCityId: "br-nat-brasilia",
+      grossAnnual: 95000,
+      rentTier: "rent_condo_1",
+    });
+    expect(estimate.fx.to).toBe("BRL");
+    expect(estimate.tax?.destination.currency).toBe("BRL");
+    expect(estimate.tax?.destination.gaps.map((gap) => gap.code)).toContain("no_country_rules");
+    expect(estimate.tax?.destination.takeHome).toBeGreaterThan(0);
+    expect(formatMoney(estimate.tax!.destination.takeHome, estimate.tax!.destination.currency, "fr")).toBeTruthy();
+    expect(estimate.tax?.destination.netKnown).toBe(false);
+    expect(estimate.tax?.origin.netKnown).toBe(true);
+    expect(estimate.col.lines.map((line) => line.id)).toEqual(
+      expect.arrayContaining(["rent_condo_1", "utilities_electric_heat", "telecom_internet_mobile"]),
+    );
+    const brasiliaPower = estimate.col.lines.find((line) => line.id === "utilities_electric_heat");
+    expect(brasiliaPower?.destinationMonthly).toBeGreaterThan(0);
+    expect(brasiliaPower?.quality).toBe("sample");
+    expect(brasiliaPower?.originMonthly).toBe(150);
+  });
+});
+
+describe("departure window", () => {
+  it("keeps a season open after it has started", () => {
+    const during = moveCountdown("2026-autumn", new Date(2026, 10, 1));
+    expect(during?.mode).toBe("during");
+    expect(during?.plan.anchor).toBe("2026-09-01");
+    const ahead = moveCountdown("2027", new Date(2026, 10, 29));
+    expect(ahead?.mode).toBe("until");
+    expect(ahead?.plan.precision).toBe("year");
+  });
+});
+
+describe("paperwork links", () => {
+  it("attaches an official page for a known country and a division, and still lists the task without one", () => {
+    const france = selectChecklist({ countryCode: "CA", divisionCode: "QC" }, { countryCode: "FR", divisionCode: "IDF" });
+    expect(france.find((item) => item.id === "status")?.links.map((link) => link.url)).toEqual([
+      "https://www.service-public.fr/particuliers/vosdroits/N19804",
+    ]);
+    expect(france.find((item) => item.id === "local-registration")).toBeTruthy();
+    const quebec = selectChecklist({ countryCode: "CA", divisionCode: "ON" }, { countryCode: "CA", divisionCode: "QC" });
+    expect(quebec.find((item) => item.id === "local-registration")?.links[0]?.url).toBe("https://www.ramq.gouv.qc.ca/en");
+    expect(quebec.find((item) => item.id === "ca-qc-ramq")?.links[0]?.url).toBe("https://www.ramq.gouv.qc.ca/en");
+    const brazil = selectChecklist({ countryCode: "CA", divisionCode: "QC" }, { countryCode: "BR", divisionCode: "NAT" });
+    expect(brazil.find((item) => item.id === "status")?.links).toEqual([]);
+    expect(brazil.find((item) => item.id === "local-registration")).toBeTruthy();
   });
 });

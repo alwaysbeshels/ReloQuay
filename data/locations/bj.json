@@ -1,0 +1,42 @@
+{
+  "code": "BJ",
+  "iso3": "BEN",
+  "name": {
+    "en": "Benin",
+    "fr": "Bénin"
+  },
+  "currency": "XOF",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "BJ-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "bj-nat-porto-novo",
+          "name": {
+            "en": "Porto-Novo",
+            "fr": "Porto-Novo"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 6.49646,
+          "lon": 2.60359
+        }
+      ]
+    }
+  ]
+}

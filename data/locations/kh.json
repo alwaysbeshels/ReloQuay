@@ -1,0 +1,42 @@
+{
+  "code": "KH",
+  "iso3": "KHM",
+  "name": {
+    "en": "Cambodia",
+    "fr": "Cambodge"
+  },
+  "currency": "KHR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "KH-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "kh-nat-phnom-penh",
+          "name": {
+            "en": "Phnom Penh",
+            "fr": "Phnom Penh"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 11.56245,
+          "lon": 104.91601
+        }
+      ]
+    }
+  ]
+}

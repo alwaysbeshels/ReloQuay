@@ -1,0 +1,42 @@
+{
+  "code": "UZ",
+  "iso3": "UZB",
+  "name": {
+    "en": "Uzbekistan",
+    "fr": "Ouzbékistan"
+  },
+  "currency": "UZS",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "UZ-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "uz-nat-tashkent",
+          "name": {
+            "en": "Tashkent",
+            "fr": "Tashkent"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 41.26465,
+          "lon": 69.21627
+        }
+      ]
+    }
+  ]
+}

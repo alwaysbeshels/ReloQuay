@@ -12,8 +12,8 @@
   },
   "divisionCoverage": "complete",
   "coverageNote": {
-    "en": "All states and territories are listed. Only Sydney and Melbourne have cities in the seed.",
-    "fr": "Tous les États et territoires sont listés. Seules Sydney et Melbourne ont une ville dans le jeu initial."
+    "en": "All states and territories are listed. Only Sydney and Melbourne have cities in the seed. The largest city is listed for each division that had none.",
+    "fr": "Tous les États et territoires sont listés. Seules Sydney et Melbourne ont une ville dans le jeu initial. La plus grande ville est indiquée pour chaque division qui n'en avait pas."
   },
   "divisions": [
     {
@@ -72,7 +72,21 @@
         "fr": "Queensland"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "au-qld-brisbane",
+          "name": {
+            "en": "Brisbane",
+            "fr": "Brisbane"
+          },
+          "aliases": [
+            "Brisbane"
+          ],
+          "metro": null,
+          "lat": -27.46794,
+          "lon": 153.02809
+        }
+      ]
     },
     {
       "code": "WA",
@@ -82,7 +96,21 @@
         "fr": "Australie-Occidentale"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "au-wa-perth",
+          "name": {
+            "en": "Perth",
+            "fr": "Perth"
+          },
+          "aliases": [
+            "Perth"
+          ],
+          "metro": null,
+          "lat": -31.95224,
+          "lon": 115.8614
+        }
+      ]
     },
     {
       "code": "SA",
@@ -92,7 +120,21 @@
         "fr": "Australie-Méridionale"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "au-sa-adelaide",
+          "name": {
+            "en": "Adelaide",
+            "fr": "Adelaide"
+          },
+          "aliases": [
+            "Adelaide"
+          ],
+          "metro": null,
+          "lat": -34.92866,
+          "lon": 138.59863
+        }
+      ]
     },
     {
       "code": "TAS",
@@ -102,7 +144,21 @@
         "fr": "Tasmanie"
       },
       "type": "state",
-      "cities": []
+      "cities": [
+        {
+          "id": "au-tas-hobart",
+          "name": {
+            "en": "Hobart",
+            "fr": "Hobart"
+          },
+          "aliases": [
+            "Hobart"
+          ],
+          "metro": null,
+          "lat": -42.87936,
+          "lon": 147.32941
+        }
+      ]
     },
     {
       "code": "ACT",
@@ -112,7 +168,21 @@
         "fr": "Territoire de la capitale australienne"
       },
       "type": "territory",
-      "cities": []
+      "cities": [
+        {
+          "id": "au-act-canberra",
+          "name": {
+            "en": "Canberra",
+            "fr": "Canberra"
+          },
+          "aliases": [
+            "Canberra"
+          ],
+          "metro": null,
+          "lat": -35.28346,
+          "lon": 149.12807
+        }
+      ]
     },
     {
       "code": "NT",
@@ -122,7 +192,21 @@
         "fr": "Territoire du Nord"
       },
       "type": "territory",
-      "cities": []
+      "cities": [
+        {
+          "id": "au-nt-darwin",
+          "name": {
+            "en": "Darwin",
+            "fr": "Darwin"
+          },
+          "aliases": [
+            "Darwin"
+          ],
+          "metro": null,
+          "lat": -12.46113,
+          "lon": 130.84185
+        }
+      ]
     }
   ]
 }

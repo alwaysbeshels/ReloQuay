@@ -1,0 +1,42 @@
+{
+  "code": "MD",
+  "iso3": "MDA",
+  "name": {
+    "en": "Moldova",
+    "fr": "Moldavie"
+  },
+  "currency": "MDL",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "MD-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "md-nat-chisinau",
+          "name": {
+            "en": "Chisinau",
+            "fr": "Chisinau"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 47.00902,
+          "lon": 28.85938
+        }
+      ]
+    }
+  ]
+}

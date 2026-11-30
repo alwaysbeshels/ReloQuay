@@ -18,40 +18,64 @@
   ],
   "items": [
     {
-      "id": "rent_1br_typical",
-      "label": { "en": "1-bedroom, typical (sample)", "fr": "1 chambre, typique (exemple)" },
+      "id": "rent_condo_1",
+      "label": {
+        "en": "Condo, 1 bedroom",
+        "fr": "Condo, 1 chambre"
+      },
       "monthly": 1400,
       "quality": "sample",
       "sourceId": "reloquay-sample",
       "basket": "rent",
-      "note": { "en": "Round sample, not an INSEE or observatory figure.", "fr": "Exemple rond, pas un chiffre de l'Insee ni d'un observatoire." }
+      "note": {
+        "en": "Round sample, not an INSEE or observatory figure.",
+        "fr": "Exemple rond, pas un chiffre de l'Insee ni d'un observatoire."
+      }
     },
     {
       "id": "rent_1br_asking",
-      "label": { "en": "1-bedroom, asking (sample)", "fr": "1 chambre, demandé (exemple)" },
+      "label": {
+        "en": "1-bedroom, asking (sample)",
+        "fr": "1 chambre, demandé (exemple)"
+      },
       "monthly": 1800,
       "quality": "sample",
       "sourceId": "reloquay-sample",
       "basket": "rent",
-      "note": { "en": "Round sample.", "fr": "Exemple rond." }
+      "note": {
+        "en": "Round sample.",
+        "fr": "Exemple rond."
+      }
     },
     {
       "id": "groceries",
-      "label": { "en": "Groceries", "fr": "Courses" },
+      "label": {
+        "en": "Groceries",
+        "fr": "Courses"
+      },
       "monthly": 350,
       "quality": "sample",
       "sourceId": "reloquay-sample",
       "basket": "baseline",
-      "note": { "en": "Sample placeholder.", "fr": "Exemple." }
+      "note": {
+        "en": "Sample placeholder.",
+        "fr": "Exemple."
+      }
     },
     {
       "id": "transport_pass",
-      "label": { "en": "Monthly transit pass", "fr": "Forfait de transport mensuel" },
+      "label": {
+        "en": "Monthly transit pass",
+        "fr": "Forfait de transport mensuel"
+      },
       "monthly": 90,
       "quality": "sample",
       "sourceId": "reloquay-sample",
       "basket": "baseline",
-      "note": { "en": "Sample placeholder, not the current Navigo fare.", "fr": "Exemple, pas le tarif Navigo en vigueur." }
+      "note": {
+        "en": "Sample placeholder, not the current Navigo fare.",
+        "fr": "Exemple, pas le tarif Navigo en vigueur."
+      }
     }
   ]
 }

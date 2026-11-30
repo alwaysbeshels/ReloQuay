@@ -1,0 +1,126 @@
+{
+  "countries": {
+    "AE": [
+      {
+        "label": { "en": "UAE visa and Emirates ID", "fr": "Visa et Emirates ID, Émirats" },
+        "url": "https://u.ae/en/information-and-services/visa-and-emirates-id"
+      }
+    ],
+    "AU": [
+      {
+        "label": { "en": "Australian Department of Home Affairs", "fr": "Ministère australien de l'Intérieur" },
+        "url": "https://immi.homeaffairs.gov.au/"
+      }
+    ],
+    "CA": [
+      {
+        "label": { "en": "Immigration, Refugees and Citizenship Canada", "fr": "Immigration, Réfugiés et Citoyenneté Canada" },
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship.html"
+      }
+    ],
+    "CH": [
+      {
+        "label": { "en": "Swiss State Secretariat for Migration", "fr": "Secrétariat d'État aux migrations" },
+        "url": "https://www.sem.admin.ch/sem/en/home.html"
+      }
+    ],
+    "DE": [
+      {
+        "label": { "en": "Make it in Germany, visa and residence", "fr": "Make it in Germany, visa et séjour" },
+        "url": "https://www.make-it-in-germany.com/en/visa-residence"
+      }
+    ],
+    "FR": [
+      {
+        "label": { "en": "Service-Public, foreign national in France", "fr": "Service-Public, étranger en France" },
+        "url": "https://www.service-public.fr/particuliers/vosdroits/N19804"
+      }
+    ],
+    "GB": [
+      {
+        "label": { "en": "GOV.UK visas and immigration", "fr": "GOV.UK, visas et immigration" },
+        "url": "https://www.gov.uk/browse/visas-immigration"
+      }
+    ],
+    "IE": [
+      {
+        "label": { "en": "Irish Immigration Service", "fr": "Service irlandais de l'immigration" },
+        "url": "https://www.irishimmigration.ie/"
+      }
+    ],
+    "JP": [
+      {
+        "label": { "en": "Immigration Services Agency of Japan", "fr": "Agence des services d'immigration du Japon" },
+        "url": "https://www.moj.go.jp/isa/index.html"
+      }
+    ],
+    "NL": [
+      {
+        "label": { "en": "Immigration and Naturalisation Service", "fr": "Service de l'immigration et de la naturalisation" },
+        "url": "https://ind.nl/en"
+      }
+    ],
+    "NZ": [
+      {
+        "label": { "en": "Immigration New Zealand", "fr": "Immigration New Zealand" },
+        "url": "https://www.immigration.govt.nz/"
+      }
+    ],
+    "SG": [
+      {
+        "label": { "en": "Singapore Ministry of Manpower, passes and permits", "fr": "Ministère du travail de Singapour, titres de séjour" },
+        "url": "https://www.mom.gov.sg/passes-and-permits"
+      }
+    ],
+    "US": [
+      {
+        "label": { "en": "U.S. Citizenship and Immigration Services", "fr": "Services de la citoyenneté et de l'immigration des États-Unis" },
+        "url": "https://www.uscis.gov/"
+      }
+    ]
+  },
+  "divisions": {
+    "AE:AZ": [
+      {
+        "label": { "en": "Abu Dhabi TAMM", "fr": "TAMM d'Abou Dhabi" },
+        "url": "https://www.tamm.abudhabi/"
+      }
+    ],
+    "AE:DU": [
+      {
+        "label": { "en": "Ejari, Dubai Land Department", "fr": "Ejari, Dubai Land Department" },
+        "url": "https://dubailand.gov.ae/en/eservices/ejari/"
+      }
+    ],
+    "CA:AB": [
+      {
+        "label": { "en": "Alberta Health Care Insurance Plan", "fr": "Régime d'assurance maladie de l'Alberta" },
+        "url": "https://www.alberta.ca/ahcip"
+      }
+    ],
+    "CA:BC": [
+      {
+        "label": { "en": "British Columbia Medical Services Plan", "fr": "Medical Services Plan de la Colombie-Britannique" },
+        "url": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp"
+      }
+    ],
+    "CA:ON": [
+      {
+        "label": { "en": "Apply for OHIP", "fr": "Demander l'Assurance-santé de l'Ontario" },
+        "url": "https://www.ontario.ca/page/apply-ohip-and-get-a-health-card"
+      }
+    ],
+    "CA:QC": [
+      {
+        "label": { "en": "Régie de l'assurance maladie du Québec", "fr": "Régie de l'assurance maladie du Québec" },
+        "url": "https://www.ramq.gouv.qc.ca/en"
+      }
+    ],
+    "US:CA": [
+      {
+        "label": { "en": "California Franchise Tax Board", "fr": "Franchise Tax Board de Californie" },
+        "url": "https://www.ftb.ca.gov/"
+      }
+    ]
+  }
+}

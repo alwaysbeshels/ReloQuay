@@ -1,0 +1,42 @@
+{
+  "code": "RO",
+  "iso3": "ROU",
+  "name": {
+    "en": "Romania",
+    "fr": "Roumanie"
+  },
+  "currency": "RON",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "RO-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "ro-nat-bucharest",
+          "name": {
+            "en": "Bucharest",
+            "fr": "Bucharest"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 44.43225,
+          "lon": 26.10626
+        }
+      ]
+    }
+  ]
+}

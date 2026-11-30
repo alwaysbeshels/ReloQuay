@@ -1,0 +1,42 @@
+{
+  "code": "FJ",
+  "iso3": "FJI",
+  "name": {
+    "en": "Fiji",
+    "fr": "Fidji"
+  },
+  "currency": "FJD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "FJ-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "fj-nat-suva",
+          "name": {
+            "en": "Suva",
+            "fr": "Suva"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -18.13683,
+          "lon": 178.42531
+        }
+      ]
+    }
+  ]
+}

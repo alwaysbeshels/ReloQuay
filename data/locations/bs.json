@@ -1,0 +1,42 @@
+{
+  "code": "BS",
+  "iso3": "BHS",
+  "name": {
+    "en": "Bahamas",
+    "fr": "Bahamas"
+  },
+  "currency": "BSD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "BS-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "bs-nat-nassau",
+          "name": {
+            "en": "Nassau",
+            "fr": "Nassau"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 25.05823,
+          "lon": -77.34306
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "code": "GD",
+  "iso3": "GRD",
+  "name": {
+    "en": "Grenada",
+    "fr": "Grenade"
+  },
+  "currency": "XCD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "GD-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "gd-nat-saint-george-s",
+          "name": {
+            "en": "Saint George's",
+            "fr": "Saint George's"
+          },
+          "aliases": [
+            "St. George's"
+          ],
+          "metro": null,
+          "lat": 12.05288,
+          "lon": -61.75226
+        }
+      ]
+    }
+  ]
+}

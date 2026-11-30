@@ -1,0 +1,42 @@
+{
+  "code": "EE",
+  "iso3": "EST",
+  "name": {
+    "en": "Estonia",
+    "fr": "Estonie"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "EE-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "ee-nat-tallinn",
+          "name": {
+            "en": "Tallinn",
+            "fr": "Tallinn"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 59.43696,
+          "lon": 24.75353
+        }
+      ]
+    }
+  ]
+}

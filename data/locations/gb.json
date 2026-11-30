@@ -84,7 +84,21 @@
         "fr": "Pays de Galles"
       },
       "type": "constituent_country",
-      "cities": []
+      "cities": [
+        {
+          "id": "gb-wls-cardiff",
+          "name": {
+            "en": "Cardiff",
+            "fr": "Cardiff"
+          },
+          "aliases": [
+            "Cardiff"
+          ],
+          "metro": null,
+          "lat": 51.48,
+          "lon": -3.18
+        }
+      ]
     },
     {
       "code": "NIR",
@@ -94,7 +108,21 @@
         "fr": "Irlande du Nord"
       },
       "type": "constituent_country",
-      "cities": []
+      "cities": [
+        {
+          "id": "gb-nir-belfast",
+          "name": {
+            "en": "Belfast",
+            "fr": "Belfast"
+          },
+          "aliases": [
+            "Belfast"
+          ],
+          "metro": null,
+          "lat": 54.59682,
+          "lon": -5.92541
+        }
+      ]
     }
   ]
 }

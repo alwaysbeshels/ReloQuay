@@ -1,0 +1,6 @@
+{
+  "countryNames": "Unicode CLDR territory display names, English and French.",
+  "capitals": "GeoNames cities with population above 500, feature code PPLC, aligned with GeoNames countryInfo. Capital names and coordinates are from GeoNames (CC BY 4.0). https://www.geonames.org/",
+  "currencies": "ISO 4217 code from GeoNames countryInfo.",
+  "scope": "Sovereign states, plus Taiwan, Kosovo, and Palestine. Dependent territories are not listed. Countries that already had a handwritten file were left untouched."
+}

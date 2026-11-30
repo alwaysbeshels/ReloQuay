@@ -12,8 +12,8 @@
   },
   "divisionCoverage": "complete",
   "coverageNote": {
-    "en": "The first level used here is the region, the division people actually move between. Income tax is national.",
-    "fr": "Le premier niveau retenu ici est la région, le découpage dans lequel on se relocalise. L'impôt sur le revenu est national."
+    "en": "The first level used here is the region, the division people actually move between. Income tax is national. The largest city is listed for each division that had none.",
+    "fr": "Le premier niveau retenu ici est la région, le découpage dans lequel on se relocalise. L'impôt sur le revenu est national. La plus grande ville est indiquée pour chaque division qui n'en avait pas."
   },
   "divisions": [
     {
@@ -75,7 +75,21 @@
         "fr": "Bourgogne-Franche-Comté"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-bfc-dijon",
+          "name": {
+            "en": "Dijon",
+            "fr": "Dijon"
+          },
+          "aliases": [
+            "Dijon"
+          ],
+          "metro": null,
+          "lat": 47.31344,
+          "lon": 5.01391
+        }
+      ]
     },
     {
       "code": "BRE",
@@ -85,7 +99,21 @@
         "fr": "Bretagne"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-bre-rennes",
+          "name": {
+            "en": "Rennes",
+            "fr": "Rennes"
+          },
+          "aliases": [
+            "Rennes"
+          ],
+          "metro": null,
+          "lat": 48.11109,
+          "lon": -1.67431
+        }
+      ]
     },
     {
       "code": "CVL",
@@ -95,7 +123,21 @@
         "fr": "Centre-Val de Loire"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-cvl-tours",
+          "name": {
+            "en": "Tours",
+            "fr": "Tours"
+          },
+          "aliases": [
+            "Tours"
+          ],
+          "metro": null,
+          "lat": 47.39484,
+          "lon": 0.70398
+        }
+      ]
     },
     {
       "code": "COR",
@@ -105,7 +147,21 @@
         "fr": "Corse"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-cor-ajaccio",
+          "name": {
+            "en": "Ajaccio",
+            "fr": "Ajaccio"
+          },
+          "aliases": [
+            "Ajaccio"
+          ],
+          "metro": null,
+          "lat": 41.91886,
+          "lon": 8.73812
+        }
+      ]
     },
     {
       "code": "GES",
@@ -115,7 +171,21 @@
         "fr": "Grand Est"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-ges-strasbourg",
+          "name": {
+            "en": "Strasbourg",
+            "fr": "Strasbourg"
+          },
+          "aliases": [
+            "Strasbourg"
+          ],
+          "metro": null,
+          "lat": 48.58392,
+          "lon": 7.74553
+        }
+      ]
     },
     {
       "code": "HDF",
@@ -149,7 +219,21 @@
         "fr": "Normandie"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-nor-lehavre",
+          "name": {
+            "en": "Le Havre",
+            "fr": "Le Havre"
+          },
+          "aliases": [
+            "Le Havre"
+          ],
+          "metro": null,
+          "lat": 49.49346,
+          "lon": 0.10785
+        }
+      ]
     },
     {
       "code": "NAQ",
@@ -207,7 +291,21 @@
         "fr": "Pays de la Loire"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-pdl-nantes",
+          "name": {
+            "en": "Nantes",
+            "fr": "Nantes"
+          },
+          "aliases": [
+            "Nantes"
+          ],
+          "metro": null,
+          "lat": 47.21725,
+          "lon": -1.55336
+        }
+      ]
     },
     {
       "code": "PAC",
@@ -241,7 +339,21 @@
         "fr": "Guadeloupe"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-gua-lesabymes",
+          "name": {
+            "en": "Les Abymes",
+            "fr": "Les Abymes"
+          },
+          "aliases": [
+            "Les Abymes"
+          ],
+          "metro": null,
+          "lat": 16.273,
+          "lon": -61.50507
+        }
+      ]
     },
     {
       "code": "MTQ",
@@ -251,7 +363,21 @@
         "fr": "Martinique"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-mtq-fortdefrance",
+          "name": {
+            "en": "Fort-de-France",
+            "fr": "Fort-de-France"
+          },
+          "aliases": [
+            "Fort-de-France"
+          ],
+          "metro": null,
+          "lat": 14.60365,
+          "lon": -61.07418
+        }
+      ]
     },
     {
       "code": "GUF",
@@ -261,7 +387,21 @@
         "fr": "Guyane"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-guf-cayenne",
+          "name": {
+            "en": "Cayenne",
+            "fr": "Cayenne"
+          },
+          "aliases": [
+            "Cayenne"
+          ],
+          "metro": null,
+          "lat": 4.9381,
+          "lon": -52.33455
+        }
+      ]
     },
     {
       "code": "LRE",
@@ -271,7 +411,21 @@
         "fr": "La Réunion"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-lre-saintdenis",
+          "name": {
+            "en": "Saint-Denis",
+            "fr": "Saint-Denis"
+          },
+          "aliases": [
+            "Saint-Denis"
+          ],
+          "metro": null,
+          "lat": -20.88231,
+          "lon": 55.4504
+        }
+      ]
     },
     {
       "code": "MAY",
@@ -281,7 +435,21 @@
         "fr": "Mayotte"
       },
       "type": "region",
-      "cities": []
+      "cities": [
+        {
+          "id": "fr-may-mamoudzou",
+          "name": {
+            "en": "Mamoudzou",
+            "fr": "Mamoudzou"
+          },
+          "aliases": [
+            "Mamoudzou"
+          ],
+          "metro": null,
+          "lat": -12.78234,
+          "lon": 45.22878
+        }
+      ]
     }
   ]
 }

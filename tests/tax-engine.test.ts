@@ -179,6 +179,17 @@ describe("worked examples", () => {
     const germany = resolveRulesets(2026, "DE", "BE");
     expect(germany.gaps.map((gap) => gap.code)).toEqual(["no_country_rules"]);
     expect(germany.rulesets).toEqual([]);
+    const result = estimateEmployment({
+      grossAnnual: 80000,
+      divisionCode: "BE",
+      rulesets: germany.rulesets,
+      gaps: germany.gaps,
+      currency: "EUR",
+    });
+    expect(result.currency).toBe("EUR");
+    expect(result.takeHome).toBe(80000);
+    expect(result.netKnown).toBe(false);
+    expect(result.complete).toBe(false);
   });
 
   it("runs the simplified French employee model on top of the official scale", () => {

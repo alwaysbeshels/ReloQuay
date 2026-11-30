@@ -12,8 +12,8 @@
   },
   "divisionCoverage": "complete",
   "coverageNote": {
-    "en": "All Länder are listed. A handful of cities are seeded.",
-    "fr": "Tous les Länder sont listés. Quelques villes sont semées."
+    "en": "All Länder are listed. A handful of cities are seeded. The largest city is listed for each division that had none.",
+    "fr": "Tous les Länder sont listés. Quelques villes sont semées. La plus grande ville est indiquée pour chaque division qui n'en avait pas."
   },
   "divisions": [
     {
@@ -24,7 +24,21 @@
         "fr": "Bade-Wurtemberg"
       },
       "type": "land",
-      "cities": []
+      "cities": [
+        {
+          "id": "de-bw-stuttgart",
+          "name": {
+            "en": "Stuttgart",
+            "fr": "Stuttgart"
+          },
+          "aliases": [
+            "Stuttgart"
+          ],
+          "metro": null,
+          "lat": 48.78232,
+          "lon": 9.17702
+        }
+      ]
     },
     {
       "code": "BY",
@@ -83,7 +97,21 @@
         "fr": "Brandebourg"
       },
       "type": "land",
-      "cities": []
+      "cities": [
+        {
+          "id": "de-bb-potsdam",
+          "name": {
+            "en": "Potsdam",
+            "fr": "Potsdam"
+          },
+          "aliases": [
+            "Potsdam"
+          ],
+          "metro": null,
+          "lat": 52.39886,
+          "lon": 13.06566
+        }
+      ]
     },
     {
       "code": "HB",
@@ -93,7 +121,21 @@
         "fr": "Brême"
       },
       "type": "land",
-      "cities": []
+      "cities": [
+        {
+          "id": "de-hb-bremen",
+          "name": {
+            "en": "Bremen",
+            "fr": "Bremen"
+          },
+          "aliases": [
+            "Bremen"
+          ],
+          "metro": null,
+          "lat": 53.07582,
+          "lon": 8.80717
+        }
+      ]
     },
     {
       "code": "HH",
@@ -153,7 +195,21 @@
         "fr": "Mecklembourg-Poméranie-Occidentale"
       },
       "type": "land",
-      "cities": []
+      "cities": [
+        {
+          "id": "de-mv-rostock",
+          "name": {
+            "en": "Rostock",
+            "fr": "Rostock"
+          },
+          "aliases": [
+            "Rostock"
+          ],
+          "metro": null,
+          "lat": 54.0887,
+          "lon": 12.14049
+        }
+      ]
     },
     {
       "code": "NI",
@@ -163,7 +219,21 @@
         "fr": "Basse-Saxe"
       },
       "type": "land",
-      "cities": []
+      "cities": [
+        {
+          "id": "de-ni-hannover",
+          "name": {
+            "en": "Hannover",
+            "fr": "Hannover"
+          },
+          "aliases": [
+            "Hannover"
+          ],
+          "metro": null,
+          "lat": 52.37052,
+          "lon": 9.73322
+        }
+      ]
     },
     {
       "code": "NW",
@@ -198,7 +268,21 @@
         "fr": "Rhénanie-Palatinat"
       },
       "type": "land",
-      "cities": []
+      "cities": [
+        {
+          "id": "de-rp-mainz",
+          "name": {
+            "en": "Mainz",
+            "fr": "Mainz"
+          },
+          "aliases": [
+            "Mainz"
+          ],
+          "metro": null,
+          "lat": 49.98185,
+          "lon": 8.28008
+        }
+      ]
     },
     {
       "code": "SL",
@@ -208,7 +292,21 @@
         "fr": "Sarre"
       },
       "type": "land",
-      "cities": []
+      "cities": [
+        {
+          "id": "de-sl-saarbrucken",
+          "name": {
+            "en": "Saarbrücken",
+            "fr": "Saarbrücken"
+          },
+          "aliases": [
+            "Saarbrücken"
+          ],
+          "metro": null,
+          "lat": 49.23262,
+          "lon": 7.00982
+        }
+      ]
     },
     {
       "code": "SN",
@@ -218,7 +316,21 @@
         "fr": "Saxe"
       },
       "type": "land",
-      "cities": []
+      "cities": [
+        {
+          "id": "de-sn-dresden",
+          "name": {
+            "en": "Dresden",
+            "fr": "Dresden"
+          },
+          "aliases": [
+            "Dresden"
+          ],
+          "metro": null,
+          "lat": 51.05089,
+          "lon": 13.73832
+        }
+      ]
     },
     {
       "code": "ST",
@@ -228,7 +340,21 @@
         "fr": "Saxe-Anhalt"
       },
       "type": "land",
-      "cities": []
+      "cities": [
+        {
+          "id": "de-st-magdeburg",
+          "name": {
+            "en": "Magdeburg",
+            "fr": "Magdeburg"
+          },
+          "aliases": [
+            "Magdeburg"
+          ],
+          "metro": null,
+          "lat": 52.13129,
+          "lon": 11.63189
+        }
+      ]
     },
     {
       "code": "SH",
@@ -238,7 +364,21 @@
         "fr": "Schleswig-Holstein"
       },
       "type": "land",
-      "cities": []
+      "cities": [
+        {
+          "id": "de-sh-kiel",
+          "name": {
+            "en": "Kiel",
+            "fr": "Kiel"
+          },
+          "aliases": [
+            "Kiel"
+          ],
+          "metro": null,
+          "lat": 54.32133,
+          "lon": 10.13489
+        }
+      ]
     },
     {
       "code": "TH",
@@ -248,7 +388,21 @@
         "fr": "Thuringe"
       },
       "type": "land",
-      "cities": []
+      "cities": [
+        {
+          "id": "de-th-erfurt",
+          "name": {
+            "en": "Erfurt",
+            "fr": "Erfurt"
+          },
+          "aliases": [
+            "Erfurt"
+          ],
+          "metro": null,
+          "lat": 50.97734,
+          "lon": 11.03536
+        }
+      ]
     }
   ]
 }

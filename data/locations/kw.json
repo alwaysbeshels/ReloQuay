@@ -1,0 +1,42 @@
+{
+  "code": "KW",
+  "iso3": "KWT",
+  "name": {
+    "en": "Kuwait",
+    "fr": "Koweït"
+  },
+  "currency": "KWD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "KW-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "kw-nat-kuwait-city",
+          "name": {
+            "en": "Kuwait City",
+            "fr": "Kuwait City"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 29.367,
+          "lon": 47.97429
+        }
+      ]
+    }
+  ]
+}

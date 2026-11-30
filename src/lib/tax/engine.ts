@@ -33,6 +33,8 @@ export type EstimateEmploymentInput = {
   divisionCode: string;
   rulesets: TaxRuleset[];
   gaps?: Gap[];
+  /** Used when no ruleset is loaded, so the page can still format the untouched gross. */
+  currency?: string;
 };
 
 type ComputedSocial = SocialContribution & {
@@ -408,7 +410,7 @@ export function estimateEmployment(input: EstimateEmploymentInput): PlaceTaxResu
   const incomeTax = roundCents(rulesetResults.reduce((total, ruleset) => total + ruleset.payable, 0));
   const social = roundCents(socials.reduce((total, item) => total + item.amount, 0));
   const takeHome = roundCents(gross - incomeTax - social);
-  const currency = ordered[0]?.currency ?? "";
+  const currency = ordered[0]?.currency || input.currency || "";
   const gaps = input.gaps ?? [];
   const sources: SourceRef[] = [];
   const seen = new Set<string>();
@@ -439,6 +441,7 @@ export function estimateEmployment(input: EstimateEmploymentInput): PlaceTaxResu
     rulesets: rulesetResults,
     socialLines,
     complete: gaps.length === 0,
+    netKnown: !gaps.some((gap) => gap.code === "no_country_rules"),
     gaps,
     sources,
     limitations: ordered.map((ruleset) => ruleset.limitations),

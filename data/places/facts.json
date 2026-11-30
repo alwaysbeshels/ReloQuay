@@ -1,0 +1,2956 @@
+{
+  "cities": {
+    "ad-nat-andorra-la-vella": {
+      "timezone": "Europe/Andorra",
+      "temperatureC": {
+        "spring": 4.9,
+        "summer": 15.4,
+        "autumn": 7.3,
+        "winter": -1.4
+      }
+    },
+    "ae-az-abudhabi": {
+      "timezone": "Asia/Dubai",
+      "temperatureC": {
+        "spring": 26.9,
+        "summer": 34.3,
+        "autumn": 30.3,
+        "winter": 21
+      }
+    },
+    "ae-aj-ajman": {
+      "timezone": "Asia/Dubai",
+      "temperatureC": {
+        "spring": 27.6,
+        "summer": 35.2,
+        "autumn": 30.3,
+        "winter": 21.2
+      }
+    },
+    "ae-du-dubai": {
+      "timezone": "Asia/Dubai",
+      "temperatureC": {
+        "spring": 26.9,
+        "summer": 34.5,
+        "autumn": 30.2,
+        "winter": 21.1
+      }
+    },
+    "ae-fu-fujairah": {
+      "timezone": "Asia/Dubai",
+      "temperatureC": {
+        "spring": 28.6,
+        "summer": 34.8,
+        "autumn": 29.4,
+        "winter": 20.5
+      }
+    },
+    "ae-rk-rasalkhaimah": {
+      "timezone": "Asia/Dubai",
+      "temperatureC": {
+        "spring": 27.3,
+        "summer": 33.6,
+        "autumn": 29.5,
+        "winter": 21.1
+      }
+    },
+    "ae-sh-sharjah": {
+      "timezone": "Asia/Dubai",
+      "temperatureC": {
+        "spring": 27.6,
+        "summer": 35.2,
+        "autumn": 30.3,
+        "winter": 21.2
+      }
+    },
+    "ae-uq-ummalquwaincity": {
+      "timezone": "Asia/Dubai",
+      "temperatureC": {
+        "spring": 27.6,
+        "summer": 35.2,
+        "autumn": 30.3,
+        "winter": 21.2
+      }
+    },
+    "af-nat-kabul": {
+      "timezone": "Asia/Kabul",
+      "temperatureC": {
+        "spring": 11.9,
+        "summer": 21.8,
+        "autumn": 12.3,
+        "winter": 0.7
+      }
+    },
+    "ag-nat-saint-john-s": {
+      "timezone": "America/Antigua",
+      "temperatureC": {
+        "spring": 26.4,
+        "summer": 28.1,
+        "autumn": 28,
+        "winter": 26.1
+      }
+    },
+    "al-nat-tirana": {
+      "timezone": "Europe/Tirane",
+      "temperatureC": {
+        "spring": 10.8,
+        "summer": 22.6,
+        "autumn": 13.4,
+        "winter": 2.9
+      }
+    },
+    "am-nat-yerevan": {
+      "timezone": "Asia/Yerevan",
+      "temperatureC": {
+        "spring": 12.6,
+        "summer": 25.9,
+        "autumn": 14.6,
+        "winter": 1.1
+      }
+    },
+    "ao-nat-luanda": {
+      "timezone": "Africa/Luanda",
+      "temperatureC": {
+        "spring": 27.3,
+        "summer": 22.7,
+        "autumn": 25.1,
+        "winter": 27.3
+      }
+    },
+    "ar-nat-buenos-aires": {
+      "timezone": "America/Argentina/Buenos_Aires",
+      "temperatureC": {
+        "spring": 18.7,
+        "summer": 12,
+        "autumn": 17.5,
+        "winter": 24
+      }
+    },
+    "at-nat-vienna": {
+      "timezone": "Europe/Vienna",
+      "temperatureC": {
+        "spring": 9.5,
+        "summer": 20,
+        "autumn": 9.7,
+        "winter": -0.7
+      }
+    },
+    "au-nsw-sydney": {
+      "timezone": "Australia/Sydney",
+      "temperatureC": {
+        "spring": 19.6,
+        "summer": 14.5,
+        "autumn": 18.3,
+        "winter": 22.4
+      }
+    },
+    "au-vic-melbourne": {
+      "timezone": "Australia/Melbourne",
+      "temperatureC": {
+        "spring": 15.6,
+        "summer": 9.9,
+        "autumn": 14,
+        "winter": 19.3
+      }
+    },
+    "au-qld-brisbane": {
+      "timezone": "Australia/Brisbane",
+      "temperatureC": {
+        "spring": 21.6,
+        "summer": 16.6,
+        "autumn": 21.3,
+        "winter": 25
+      }
+    },
+    "au-wa-perth": {
+      "timezone": "Australia/Perth",
+      "temperatureC": {
+        "spring": 20.4,
+        "summer": 16,
+        "autumn": 17.5,
+        "winter": 22.5
+      }
+    },
+    "au-sa-adelaide": {
+      "timezone": "Australia/Adelaide",
+      "temperatureC": {
+        "spring": 16.6,
+        "summer": 10.3,
+        "autumn": 15.4,
+        "winter": 21.6
+      }
+    },
+    "au-tas-hobart": {
+      "timezone": "Australia/Hobart",
+      "temperatureC": {
+        "spring": 12.9,
+        "summer": 8.5,
+        "autumn": 11.4,
+        "winter": 15.9
+      }
+    },
+    "au-act-canberra": {
+      "timezone": "Australia/Sydney",
+      "temperatureC": {
+        "spring": 12.7,
+        "summer": 5.8,
+        "autumn": 12.6,
+        "winter": 19.3
+      }
+    },
+    "au-nt-darwin": {
+      "timezone": "Australia/Darwin",
+      "temperatureC": {
+        "spring": 28,
+        "summer": 26,
+        "autumn": 29.6,
+        "winter": 29
+      }
+    },
+    "az-nat-baku": {
+      "timezone": "Asia/Baku",
+      "temperatureC": {
+        "spring": 11.9,
+        "summer": 25,
+        "autumn": 17.7,
+        "winter": 6.6
+      }
+    },
+    "ba-nat-sarajevo": {
+      "timezone": "Europe/Sarajevo",
+      "temperatureC": {
+        "spring": 7.8,
+        "summer": 18.4,
+        "autumn": 9.5,
+        "winter": -0.9
+      }
+    },
+    "bb-nat-bridgetown": {
+      "timezone": "America/Barbados",
+      "temperatureC": {
+        "spring": 26.9,
+        "summer": 27.9,
+        "autumn": 28.2,
+        "winter": 26.6
+      }
+    },
+    "bd-nat-dhaka": {
+      "timezone": "Asia/Dhaka",
+      "temperatureC": {
+        "spring": 28.6,
+        "summer": 28.4,
+        "autumn": 25.6,
+        "winter": 19.5
+      }
+    },
+    "be-nat-brussels": {
+      "timezone": "Europe/Brussels",
+      "temperatureC": {
+        "spring": 9.7,
+        "summer": 17.8,
+        "autumn": 11,
+        "winter": 3
+      }
+    },
+    "bf-nat-ouagadougou": {
+      "timezone": "Africa/Ouagadougou",
+      "temperatureC": {
+        "spring": 31.5,
+        "summer": 27.8,
+        "autumn": 26.7,
+        "winter": 24.3
+      }
+    },
+    "bg-nat-sofia": {
+      "timezone": "Europe/Sofia",
+      "temperatureC": {
+        "spring": 9,
+        "summer": 20.2,
+        "autumn": 10.6,
+        "winter": -1
+      }
+    },
+    "bh-nat-manama": {
+      "timezone": "Asia/Bahrain",
+      "temperatureC": {
+        "spring": 25.6,
+        "summer": 34.1,
+        "autumn": 29.7,
+        "winter": 18.9
+      }
+    },
+    "bi-nat-gitega": {
+      "timezone": "Africa/Bujumbura",
+      "temperatureC": {
+        "spring": 18.9,
+        "summer": 17.8,
+        "autumn": 19.9,
+        "winter": 19.4
+      }
+    },
+    "bj-nat-porto-novo": {
+      "timezone": "Africa/Porto-Novo",
+      "temperatureC": {
+        "spring": 27.5,
+        "summer": 25.3,
+        "autumn": 26.1,
+        "winter": 26.9
+      }
+    },
+    "bn-nat-bandar-seri-begawan": {
+      "timezone": "Asia/Brunei",
+      "temperatureC": {
+        "spring": 27.5,
+        "summer": 27.7,
+        "autumn": 27.4,
+        "winter": 26.8
+      }
+    },
+    "bo-nat-sucre": {
+      "timezone": "America/La_Paz",
+      "temperatureC": {
+        "spring": 13.9,
+        "summer": 11.8,
+        "autumn": 15.4,
+        "winter": 15.8
+      }
+    },
+    "br-nat-brasilia": {
+      "timezone": "America/Sao_Paulo",
+      "temperatureC": {
+        "spring": 21.3,
+        "summer": 20.7,
+        "autumn": 24.4,
+        "winter": 22.4
+      }
+    },
+    "bs-nat-nassau": {
+      "timezone": "America/Nassau",
+      "temperatureC": {
+        "spring": 24.6,
+        "summer": 28.5,
+        "autumn": 27.2,
+        "winter": 23.3
+      }
+    },
+    "bt-nat-thimphu": {
+      "timezone": "Asia/Thimphu",
+      "temperatureC": {
+        "spring": 5.5,
+        "summer": 12.3,
+        "autumn": 7.1,
+        "winter": -0.6
+      }
+    },
+    "bw-nat-gaborone": {
+      "timezone": "Africa/Gaborone",
+      "temperatureC": {
+        "spring": 20.4,
+        "summer": 14.3,
+        "autumn": 23.5,
+        "winter": 25.9
+      }
+    },
+    "by-nat-minsk": {
+      "timezone": "Europe/Minsk",
+      "temperatureC": {
+        "spring": 5.7,
+        "summer": 17.4,
+        "autumn": 6.2,
+        "winter": -6.3
+      }
+    },
+    "bz-nat-belmopan": {
+      "timezone": "America/Belize",
+      "temperatureC": {
+        "spring": 27.5,
+        "summer": 26.9,
+        "autumn": 25.3,
+        "winter": 23.5
+      }
+    },
+    "ca-ab-calgary": {
+      "timezone": "America/Edmonton",
+      "temperatureC": {
+        "spring": 2.9,
+        "summer": 15,
+        "autumn": 3.6,
+        "winter": -7.3
+      }
+    },
+    "ca-ab-edmonton": {
+      "timezone": "America/Edmonton",
+      "temperatureC": {
+        "spring": 3.5,
+        "summer": 16.4,
+        "autumn": 3.5,
+        "winter": -9.7
+      }
+    },
+    "ca-bc-vancouver": {
+      "timezone": "America/Vancouver",
+      "temperatureC": {
+        "spring": 5.6,
+        "summer": 15.4,
+        "autumn": 7.6,
+        "winter": -0.7
+      }
+    },
+    "ca-bc-victoria": {
+      "timezone": "America/Vancouver",
+      "temperatureC": {
+        "spring": 9.4,
+        "summer": 16.2,
+        "autumn": 11.1,
+        "winter": 5.4
+      }
+    },
+    "ca-mb-winnipeg": {
+      "timezone": "America/Winnipeg",
+      "temperatureC": {
+        "spring": 3.6,
+        "summer": 19.6,
+        "autumn": 4.9,
+        "winter": -15.4
+      }
+    },
+    "ca-nb-moncton": {
+      "timezone": "America/Moncton",
+      "temperatureC": {
+        "spring": 3.4,
+        "summer": 17.2,
+        "autumn": 8.1,
+        "winter": -6.8
+      }
+    },
+    "ca-nl-stjohns": {
+      "timezone": "America/St_Johns",
+      "temperatureC": {
+        "spring": 1.3,
+        "summer": 12.5,
+        "autumn": 8.8,
+        "winter": -1.2
+      }
+    },
+    "ca-ns-halifax": {
+      "timezone": "America/Halifax",
+      "temperatureC": {
+        "spring": 4,
+        "summer": 16.4,
+        "autumn": 10.9,
+        "winter": -1.7
+      }
+    },
+    "ca-nt-yellowknife": {
+      "timezone": "America/Edmonton",
+      "temperatureC": {
+        "spring": -6.3,
+        "summer": 15.5,
+        "autumn": -5.8,
+        "winter": -27.7
+      }
+    },
+    "ca-nu-iqaluit": {
+      "timezone": "America/Iqaluit",
+      "temperatureC": {
+        "spring": -12.4,
+        "summer": 5.5,
+        "autumn": -5.9,
+        "winter": -23.9
+      }
+    },
+    "ca-on-toronto": {
+      "timezone": "America/Toronto",
+      "temperatureC": {
+        "spring": 5.8,
+        "summer": 20.3,
+        "autumn": 11.7,
+        "winter": -1.7
+      }
+    },
+    "ca-on-ottawa": {
+      "timezone": "America/Toronto",
+      "temperatureC": {
+        "spring": 4.6,
+        "summer": 19.3,
+        "autumn": 8.3,
+        "winter": -9.4
+      }
+    },
+    "ca-on-mississauga": {
+      "timezone": "America/Toronto",
+      "temperatureC": {
+        "spring": 5.8,
+        "summer": 20.3,
+        "autumn": 11.7,
+        "winter": -1.7
+      }
+    },
+    "ca-pe-charlottetown": {
+      "timezone": "America/Halifax",
+      "temperatureC": {
+        "spring": 2.8,
+        "summer": 17.3,
+        "autumn": 10.1,
+        "winter": -4.4
+      }
+    },
+    "ca-qc-montreal": {
+      "timezone": "America/Toronto",
+      "temperatureC": {
+        "spring": 5.1,
+        "summer": 20.4,
+        "autumn": 9,
+        "winter": -9.2
+      }
+    },
+    "ca-qc-quebec": {
+      "timezone": "America/Toronto",
+      "temperatureC": {
+        "spring": 1.3,
+        "summer": 16.8,
+        "autumn": 5.8,
+        "winter": -11.9
+      }
+    },
+    "ca-qc-laval": {
+      "timezone": "America/Toronto",
+      "temperatureC": {
+        "spring": 5.1,
+        "summer": 20.4,
+        "autumn": 9,
+        "winter": -9.2
+      }
+    },
+    "ca-sk-saskatoon": {
+      "timezone": "America/Regina",
+      "temperatureC": {
+        "spring": 4.1,
+        "summer": 18.5,
+        "autumn": 4.2,
+        "winter": -12.6
+      }
+    },
+    "ca-yt-whitehorse": {
+      "timezone": "America/Whitehorse",
+      "temperatureC": {
+        "spring": -4.7,
+        "summer": 9.5,
+        "autumn": -4.6,
+        "winter": -15.9
+      }
+    },
+    "cd-nat-kinshasa": {
+      "timezone": "Africa/Kinshasa",
+      "temperatureC": {
+        "spring": 25.2,
+        "summer": 24,
+        "autumn": 25.3,
+        "winter": 24.9
+      }
+    },
+    "cf-nat-bangui": {
+      "timezone": "Africa/Bangui",
+      "temperatureC": {
+        "spring": 27.2,
+        "summer": 25.4,
+        "autumn": 25.4,
+        "winter": 27.5
+      }
+    },
+    "cg-nat-brazzaville": {
+      "timezone": "Africa/Brazzaville",
+      "temperatureC": {
+        "spring": 25.4,
+        "summer": 24.2,
+        "autumn": 25.5,
+        "winter": 25.2
+      }
+    },
+    "ch-zh-zurich": {
+      "timezone": "Europe/Zurich",
+      "temperatureC": {
+        "spring": 8.8,
+        "summer": 18,
+        "autumn": 9.4,
+        "winter": -0.1
+      }
+    },
+    "ch-be-bern": {
+      "timezone": "Europe/Zurich",
+      "temperatureC": {
+        "spring": 8,
+        "summer": 17.4,
+        "autumn": 9,
+        "winter": -0.3
+      }
+    },
+    "ch-ge-geneva": {
+      "timezone": "Europe/Zurich",
+      "temperatureC": {
+        "spring": 8.1,
+        "summer": 18,
+        "autumn": 9.6,
+        "winter": -0.2
+      }
+    },
+    "ch-vd-lausanne": {
+      "timezone": "Europe/Zurich",
+      "temperatureC": {
+        "spring": 6.6,
+        "summer": 16.3,
+        "autumn": 8,
+        "winter": -1.8
+      }
+    },
+    "ch-bs-basel": {
+      "timezone": "Europe/Zurich",
+      "temperatureC": {
+        "spring": 8.5,
+        "summer": 17.8,
+        "autumn": 9.2,
+        "winter": 0
+      }
+    },
+    "ch-ti-lugano": {
+      "timezone": "Europe/Zurich",
+      "temperatureC": {
+        "spring": 9.3,
+        "summer": 19.3,
+        "autumn": 10.3,
+        "winter": -0.1
+      }
+    },
+    "ci-nat-yamoussoukro": {
+      "timezone": "Africa/Abidjan",
+      "temperatureC": {
+        "spring": 27.6,
+        "summer": 25.3,
+        "autumn": 26.1,
+        "winter": 27.6
+      }
+    },
+    "cl-nat-santiago": {
+      "timezone": "America/Santiago",
+      "temperatureC": {
+        "spring": 16.1,
+        "summer": 9.1,
+        "autumn": 14.8,
+        "winter": 21.3
+      }
+    },
+    "cm-nat-yaounde": {
+      "timezone": "Africa/Douala",
+      "temperatureC": {
+        "spring": 24.4,
+        "summer": 22.9,
+        "autumn": 23.3,
+        "winter": 24.1
+      }
+    },
+    "cn-nat-beijing": {
+      "timezone": "Asia/Shanghai",
+      "temperatureC": {
+        "spring": 12.9,
+        "summer": 25.4,
+        "autumn": 11.5,
+        "winter": -3.7
+      }
+    },
+    "co-nat-bogota": {
+      "timezone": "America/Bogota",
+      "temperatureC": {
+        "spring": 19.1,
+        "summer": 18.3,
+        "autumn": 18.6,
+        "winter": 19.1
+      }
+    },
+    "cr-nat-san-jose": {
+      "timezone": "America/Costa_Rica",
+      "temperatureC": {
+        "spring": 24.8,
+        "summer": 23.4,
+        "autumn": 22.7,
+        "winter": 22.9
+      }
+    },
+    "cu-nat-havana": {
+      "timezone": "America/Havana",
+      "temperatureC": {
+        "spring": 26.3,
+        "summer": 28.9,
+        "autumn": 26.7,
+        "winter": 23.2
+      }
+    },
+    "cv-nat-praia": {
+      "timezone": "Atlantic/Cape_Verde",
+      "temperatureC": {
+        "spring": 22.6,
+        "summer": 25.3,
+        "autumn": 26.6,
+        "winter": 23
+      }
+    },
+    "cy-nat-nicosia": {
+      "timezone": "Asia/Nicosia",
+      "temperatureC": {
+        "spring": 17.6,
+        "summer": 29,
+        "autumn": 22,
+        "winter": 11.4
+      }
+    },
+    "cz-nat-prague": {
+      "timezone": "Europe/Prague",
+      "temperatureC": {
+        "spring": 8.6,
+        "summer": 19.2,
+        "autumn": 8.9,
+        "winter": -1.2
+      }
+    },
+    "de-bw-stuttgart": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 9.2,
+        "summer": 19.1,
+        "autumn": 9.9,
+        "winter": 0.5
+      }
+    },
+    "de-by-munich": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 8.2,
+        "summer": 17.6,
+        "autumn": 8.7,
+        "winter": -0.8
+      }
+    },
+    "de-be-berlin": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 9,
+        "summer": 19.6,
+        "autumn": 9.8,
+        "winter": 0.2
+      }
+    },
+    "de-bb-potsdam": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 9,
+        "summer": 19.6,
+        "autumn": 9.8,
+        "winter": 0.2
+      }
+    },
+    "de-hb-bremen": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 8.6,
+        "summer": 17.4,
+        "autumn": 9.9,
+        "winter": 1.6
+      }
+    },
+    "de-hh-hamburg": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 8.4,
+        "summer": 17.4,
+        "autumn": 9.7,
+        "winter": 1.2
+      }
+    },
+    "de-he-frankfurt": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 9.7,
+        "summer": 19.9,
+        "autumn": 10.3,
+        "winter": 1
+      }
+    },
+    "de-mv-rostock": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 7.9,
+        "summer": 17.5,
+        "autumn": 10.1,
+        "winter": 1.2
+      }
+    },
+    "de-ni-hannover": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 8.9,
+        "summer": 17.9,
+        "autumn": 9.8,
+        "winter": 1.1
+      }
+    },
+    "de-nw-cologne": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 9.4,
+        "summer": 18.5,
+        "autumn": 10.5,
+        "winter": 2
+      }
+    },
+    "de-rp-mainz": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 9,
+        "summer": 18.9,
+        "autumn": 9.8,
+        "winter": 0.7
+      }
+    },
+    "de-sl-saarbrucken": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 9.2,
+        "summer": 18.8,
+        "autumn": 10,
+        "winter": 1.1
+      }
+    },
+    "de-sn-dresden": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 8.2,
+        "summer": 18.6,
+        "autumn": 9,
+        "winter": -0.9
+      }
+    },
+    "de-st-magdeburg": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 9.2,
+        "summer": 19.1,
+        "autumn": 9.9,
+        "winter": 0.6
+      }
+    },
+    "de-sh-kiel": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 7.5,
+        "summer": 16.9,
+        "autumn": 10.4,
+        "winter": 1.8
+      }
+    },
+    "de-th-erfurt": {
+      "timezone": "Europe/Berlin",
+      "temperatureC": {
+        "spring": 8.3,
+        "summer": 18.3,
+        "autumn": 9.1,
+        "winter": -0.2
+      }
+    },
+    "dj-nat-djibouti": {
+      "timezone": "Africa/Djibouti",
+      "temperatureC": {
+        "spring": 28.6,
+        "summer": 34.2,
+        "autumn": 29.5,
+        "winter": 24.7
+      }
+    },
+    "dk-nat-copenhagen": {
+      "timezone": "Europe/Copenhagen",
+      "temperatureC": {
+        "spring": 6.9,
+        "summer": 17,
+        "autumn": 10.3,
+        "winter": 1.6
+      }
+    },
+    "dm-nat-roseau": {
+      "timezone": "America/Dominica",
+      "temperatureC": {
+        "spring": 26.3,
+        "summer": 27.7,
+        "autumn": 27.6,
+        "winter": 25.8
+      }
+    },
+    "do-nat-santo-domingo": {
+      "timezone": "America/Santo_Domingo",
+      "temperatureC": {
+        "spring": 26.2,
+        "summer": 27.6,
+        "autumn": 27,
+        "winter": 25
+      }
+    },
+    "dz-nat-algiers": {
+      "timezone": "Africa/Algiers",
+      "temperatureC": {
+        "spring": 15.2,
+        "summer": 26.1,
+        "autumn": 18.9,
+        "winter": 9.7
+      }
+    },
+    "ec-nat-quito": {
+      "timezone": "America/Guayaquil",
+      "temperatureC": {
+        "spring": 17.7,
+        "summer": 17.5,
+        "autumn": 17.5,
+        "winter": 17.2
+      }
+    },
+    "ee-nat-tallinn": {
+      "timezone": "Europe/Tallinn",
+      "temperatureC": {
+        "spring": 3.8,
+        "summer": 16.7,
+        "autumn": 7.6,
+        "winter": -3.3
+      }
+    },
+    "eg-nat-cairo": {
+      "timezone": "Africa/Cairo",
+      "temperatureC": {
+        "spring": 21.1,
+        "summer": 29.5,
+        "autumn": 23.3,
+        "winter": 13.3
+      }
+    },
+    "er-nat-asmara": {
+      "timezone": "Africa/Asmara",
+      "temperatureC": {
+        "spring": 24.7,
+        "summer": 24.3,
+        "autumn": 22.4,
+        "winter": 20
+      }
+    },
+    "es-nat-madrid": {
+      "timezone": "Europe/Madrid",
+      "temperatureC": {
+        "spring": 11.6,
+        "summer": 24,
+        "autumn": 13.9,
+        "winter": 4.3
+      }
+    },
+    "et-nat-addis-ababa": {
+      "timezone": "Africa/Addis_Ababa",
+      "temperatureC": {
+        "spring": 17.9,
+        "summer": 16.4,
+        "autumn": 14.7,
+        "winter": 15.5
+      }
+    },
+    "fi-nat-helsinki": {
+      "timezone": "Europe/Helsinki",
+      "temperatureC": {
+        "spring": 3.4,
+        "summer": 16.1,
+        "autumn": 8,
+        "winter": -2.3
+      }
+    },
+    "fj-nat-suva": {
+      "timezone": "Pacific/Fiji",
+      "temperatureC": {
+        "spring": 25.1,
+        "summer": 22.7,
+        "autumn": 23.9,
+        "winter": 26
+      }
+    },
+    "fm-nat-palikir": {
+      "timezone": "Pacific/Pohnpei",
+      "temperatureC": {
+        "spring": 28.2,
+        "summer": 28.1,
+        "autumn": 28.2,
+        "winter": 28.2
+      }
+    },
+    "fr-idf-paris": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 10.3,
+        "summer": 18.5,
+        "autumn": 11.4,
+        "winter": 3.4
+      }
+    },
+    "fr-ara-lyon": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 10.6,
+        "summer": 20.7,
+        "autumn": 11.9,
+        "winter": 2.4
+      }
+    },
+    "fr-bfc-dijon": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 9.4,
+        "summer": 18.3,
+        "autumn": 10.2,
+        "winter": 1.6
+      }
+    },
+    "fr-bre-rennes": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 10.5,
+        "summer": 18.1,
+        "autumn": 12.4,
+        "winter": 5.4
+      }
+    },
+    "fr-cvl-tours": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 10.5,
+        "summer": 19.5,
+        "autumn": 12.3,
+        "winter": 4.1
+      }
+    },
+    "fr-cor-ajaccio": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 13.8,
+        "summer": 24,
+        "autumn": 17.5,
+        "winter": 9
+      }
+    },
+    "fr-ges-strasbourg": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 9.9,
+        "summer": 19.4,
+        "autumn": 10.4,
+        "winter": 1.2
+      }
+    },
+    "fr-hdf-lille": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 9.7,
+        "summer": 17.4,
+        "autumn": 11,
+        "winter": 3.4
+      }
+    },
+    "fr-nor-lehavre": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 10,
+        "summer": 17,
+        "autumn": 13.2,
+        "winter": 6.4
+      }
+    },
+    "fr-naq-bordeaux": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 12.4,
+        "summer": 20.8,
+        "autumn": 14.3,
+        "winter": 6.1
+      }
+    },
+    "fr-occ-toulouse": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 12.1,
+        "summer": 22.1,
+        "autumn": 14.5,
+        "winter": 5.6
+      }
+    },
+    "fr-pdl-nantes": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 10.8,
+        "summer": 18.4,
+        "autumn": 12.6,
+        "winter": 5.4
+      }
+    },
+    "fr-pac-marseille": {
+      "timezone": "Europe/Paris",
+      "temperatureC": {
+        "spring": 12.6,
+        "summer": 23.5,
+        "autumn": 14.8,
+        "winter": 5.7
+      }
+    },
+    "fr-gua-lesabymes": {
+      "timezone": "America/Guadeloupe",
+      "temperatureC": {
+        "spring": 26.4,
+        "summer": 28,
+        "autumn": 28,
+        "winter": 26.1
+      }
+    },
+    "fr-mtq-fortdefrance": {
+      "timezone": "America/Martinique",
+      "temperatureC": {
+        "spring": 26.9,
+        "summer": 28.1,
+        "autumn": 28.2,
+        "winter": 26.4
+      }
+    },
+    "fr-guf-cayenne": {
+      "timezone": "America/Cayenne",
+      "temperatureC": {
+        "spring": 26.1,
+        "summer": 26.1,
+        "autumn": 27,
+        "winter": 25.9
+      }
+    },
+    "fr-lre-saintdenis": {
+      "timezone": "Indian/Reunion",
+      "temperatureC": {
+        "spring": 22.8,
+        "summer": 19,
+        "autumn": 20.7,
+        "winter": 24.2
+      }
+    },
+    "fr-may-mamoudzou": {
+      "timezone": "Indian/Mayotte",
+      "temperatureC": {
+        "spring": 28,
+        "summer": 25.6,
+        "autumn": 26.3,
+        "winter": 28
+      }
+    },
+    "ga-nat-libreville": {
+      "timezone": "Africa/Libreville",
+      "temperatureC": {
+        "spring": 27.1,
+        "summer": 24.8,
+        "autumn": 25.8,
+        "winter": 26.9
+      }
+    },
+    "gb-eng-london": {
+      "timezone": "Europe/London",
+      "temperatureC": {
+        "spring": 9.1,
+        "summer": 16.8,
+        "autumn": 11.1,
+        "winter": 4.4
+      }
+    },
+    "gb-eng-manchester": {
+      "timezone": "Europe/London",
+      "temperatureC": {
+        "spring": 7.9,
+        "summer": 14.8,
+        "autumn": 9.8,
+        "winter": 3.8
+      }
+    },
+    "gb-sct-edinburgh": {
+      "timezone": "Europe/London",
+      "temperatureC": {
+        "spring": 7.1,
+        "summer": 13.7,
+        "autumn": 9.1,
+        "winter": 3.6
+      }
+    },
+    "gb-wls-cardiff": {
+      "timezone": "Europe/London",
+      "temperatureC": {
+        "spring": 8.9,
+        "summer": 15.8,
+        "autumn": 11.3,
+        "winter": 5.3
+      }
+    },
+    "gb-nir-belfast": {
+      "timezone": "Europe/London",
+      "temperatureC": {
+        "spring": 8.2,
+        "summer": 14,
+        "autumn": 10.9,
+        "winter": 6
+      }
+    },
+    "gd-nat-saint-george-s": {
+      "timezone": "America/Grenada",
+      "temperatureC": {
+        "spring": 27.1,
+        "summer": 27.9,
+        "autumn": 28.3,
+        "winter": 26.8
+      }
+    },
+    "ge-nat-tbilisi": {
+      "timezone": "Asia/Tbilisi",
+      "temperatureC": {
+        "spring": 12.2,
+        "summer": 24.8,
+        "autumn": 13.8,
+        "winter": 1.9
+      }
+    },
+    "gh-nat-accra": {
+      "timezone": "Africa/Accra",
+      "temperatureC": {
+        "spring": 27.6,
+        "summer": 24.9,
+        "autumn": 26.1,
+        "winter": 27.5
+      }
+    },
+    "gm-nat-banjul": {
+      "timezone": "Africa/Banjul",
+      "temperatureC": {
+        "spring": 23.2,
+        "summer": 26.9,
+        "autumn": 27.6,
+        "winter": 23.3
+      }
+    },
+    "gn-nat-conakry": {
+      "timezone": "Africa/Conakry",
+      "temperatureC": {
+        "spring": 27.4,
+        "summer": 26.4,
+        "autumn": 26.9,
+        "winter": 27.5
+      }
+    },
+    "gq-nat-ciudad-de-la-paz": {
+      "timezone": "Africa/Malabo",
+      "temperatureC": {
+        "spring": 23.6,
+        "summer": 22.4,
+        "autumn": 22.7,
+        "winter": 23.6
+      }
+    },
+    "gr-nat-athens": {
+      "timezone": "Europe/Athens",
+      "temperatureC": {
+        "spring": 15.5,
+        "summer": 26.6,
+        "autumn": 19.2,
+        "winter": 9.9
+      }
+    },
+    "gt-nat-guatemala-city": {
+      "timezone": "America/Guatemala",
+      "temperatureC": {
+        "spring": 22.7,
+        "summer": 21.3,
+        "autumn": 20.2,
+        "winter": 19.6
+      }
+    },
+    "gw-nat-bissau": {
+      "timezone": "Africa/Bissau",
+      "temperatureC": {
+        "spring": 28.5,
+        "summer": 27,
+        "autumn": 26.6,
+        "winter": 23.9
+      }
+    },
+    "gy-nat-georgetown": {
+      "timezone": "America/Guyana",
+      "temperatureC": {
+        "spring": 26.8,
+        "summer": 27.1,
+        "autumn": 27.7,
+        "winter": 26.5
+      }
+    },
+    "hn-nat-tegucigalpa": {
+      "timezone": "America/Tegucigalpa",
+      "temperatureC": {
+        "spring": 25.2,
+        "summer": 23.3,
+        "autumn": 22,
+        "winter": 22.2
+      }
+    },
+    "hr-nat-zagreb": {
+      "timezone": "Europe/Zagreb",
+      "temperatureC": {
+        "spring": 10.8,
+        "summer": 21.8,
+        "autumn": 11.1,
+        "winter": 0.2
+      }
+    },
+    "ht-nat-port-au-prince": {
+      "timezone": "America/Port-au-Prince",
+      "temperatureC": {
+        "spring": 27.1,
+        "summer": 28.9,
+        "autumn": 27.9,
+        "winter": 26
+      }
+    },
+    "hu-nat-budapest": {
+      "timezone": "Europe/Budapest",
+      "temperatureC": {
+        "spring": 10.8,
+        "summer": 21.9,
+        "autumn": 10.9,
+        "winter": -0.6
+      }
+    },
+    "id-nat-jakarta": {
+      "timezone": "Asia/Jakarta",
+      "temperatureC": {
+        "spring": 27.5,
+        "summer": 27,
+        "autumn": 27.8,
+        "winter": 27
+      }
+    },
+    "ie-d-dublin": {
+      "timezone": "Europe/Dublin",
+      "temperatureC": {
+        "spring": 8.6,
+        "summer": 14.6,
+        "autumn": 11,
+        "winter": 6
+      }
+    },
+    "il-nat-jerusalem": {
+      "timezone": "Asia/Jerusalem",
+      "temperatureC": {
+        "spring": 18.1,
+        "summer": 26.1,
+        "autumn": 22.1,
+        "winter": 12.4
+      }
+    },
+    "in-nat-new-delhi": {
+      "timezone": "Asia/Kolkata",
+      "temperatureC": {
+        "spring": 29.7,
+        "summer": 32.6,
+        "autumn": 24.5,
+        "winter": 15.4
+      }
+    },
+    "iq-nat-baghdad": {
+      "timezone": "Asia/Baghdad",
+      "temperatureC": {
+        "spring": 22.9,
+        "summer": 36.4,
+        "autumn": 25.4,
+        "winter": 10.6
+      }
+    },
+    "ir-nat-tehran": {
+      "timezone": "Asia/Tehran",
+      "temperatureC": {
+        "spring": 16.1,
+        "summer": 29.2,
+        "autumn": 17.5,
+        "winter": 4.5
+      }
+    },
+    "is-nat-reykjavik": {
+      "timezone": "Atlantic/Reykjavik",
+      "temperatureC": {
+        "spring": 3.2,
+        "summer": 10.3,
+        "autumn": 4.6,
+        "winter": 0.1
+      }
+    },
+    "it-nat-rome": {
+      "timezone": "Europe/Rome",
+      "temperatureC": {
+        "spring": 14.1,
+        "summer": 25,
+        "autumn": 17,
+        "winter": 7.6
+      }
+    },
+    "jm-nat-kingston": {
+      "timezone": "America/Jamaica",
+      "temperatureC": {
+        "spring": 26.8,
+        "summer": 27.8,
+        "autumn": 27.4,
+        "winter": 25.8
+      }
+    },
+    "jo-nat-amman": {
+      "timezone": "Asia/Amman",
+      "temperatureC": {
+        "spring": 16.9,
+        "summer": 26.1,
+        "autumn": 20,
+        "winter": 8.7
+      }
+    },
+    "jp-13-tokyo": {
+      "timezone": "Asia/Tokyo",
+      "temperatureC": {
+        "spring": 12,
+        "summer": 23.8,
+        "autumn": 16.2,
+        "winter": 3.5
+      }
+    },
+    "jp-27-osaka": {
+      "timezone": "Asia/Tokyo",
+      "temperatureC": {
+        "spring": 12,
+        "summer": 24,
+        "autumn": 16.4,
+        "winter": 3.8
+      }
+    },
+    "jp-14-yokohama": {
+      "timezone": "Asia/Tokyo",
+      "temperatureC": {
+        "spring": 12,
+        "summer": 23.8,
+        "autumn": 16.2,
+        "winter": 3.5
+      }
+    },
+    "ke-nat-nairobi": {
+      "timezone": "Africa/Nairobi",
+      "temperatureC": {
+        "spring": 20.5,
+        "summer": 18.9,
+        "autumn": 20.5,
+        "winter": 20.6
+      }
+    },
+    "kg-nat-bishkek": {
+      "timezone": "Asia/Bishkek",
+      "temperatureC": {
+        "spring": 14,
+        "summer": 26.2,
+        "autumn": 13.2,
+        "winter": 1.5
+      }
+    },
+    "kh-nat-phnom-penh": {
+      "timezone": "Asia/Phnom_Penh",
+      "temperatureC": {
+        "spring": 30.7,
+        "summer": 27.5,
+        "autumn": 26.9,
+        "winter": 28.1
+      }
+    },
+    "ki-nat-tarawa": {
+      "timezone": "Pacific/Tarawa",
+      "temperatureC": {
+        "spring": 28,
+        "summer": 28.2,
+        "autumn": 28.2,
+        "winter": 28
+      }
+    },
+    "km-nat-moroni": {
+      "timezone": "Indian/Comoro",
+      "temperatureC": {
+        "spring": 27.8,
+        "summer": 25.5,
+        "autumn": 26.2,
+        "winter": 27.9
+      }
+    },
+    "kn-nat-basseterre": {
+      "timezone": "America/St_Kitts",
+      "temperatureC": {
+        "spring": 26.4,
+        "summer": 28.1,
+        "autumn": 28,
+        "winter": 26
+      }
+    },
+    "kp-nat-pyongyang": {
+      "timezone": "Asia/Pyongyang",
+      "temperatureC": {
+        "spring": 9.4,
+        "summer": 23.4,
+        "autumn": 12.1,
+        "winter": -4.1
+      }
+    },
+    "kr-nat-seoul": {
+      "timezone": "Asia/Seoul",
+      "temperatureC": {
+        "spring": 9.8,
+        "summer": 23.3,
+        "autumn": 13.6,
+        "winter": -1.7
+      }
+    },
+    "kw-nat-kuwait-city": {
+      "timezone": "Asia/Kuwait",
+      "temperatureC": {
+        "spring": 25.3,
+        "summer": 36.5,
+        "autumn": 28.2,
+        "winter": 15
+      }
+    },
+    "kz-nat-astana": {
+      "timezone": "Asia/Almaty",
+      "temperatureC": {
+        "spring": 4.7,
+        "summer": 19.8,
+        "autumn": 3.4,
+        "winter": -15.1
+      }
+    },
+    "la-nat-vientiane": {
+      "timezone": "Asia/Vientiane",
+      "temperatureC": {
+        "spring": 29.3,
+        "summer": 27.3,
+        "autumn": 25,
+        "winter": 22.2
+      }
+    },
+    "lb-nat-beirut": {
+      "timezone": "Asia/Beirut",
+      "temperatureC": {
+        "spring": 17.1,
+        "summer": 25.4,
+        "autumn": 21.4,
+        "winter": 12.1
+      }
+    },
+    "lc-nat-castries": {
+      "timezone": "America/St_Lucia",
+      "temperatureC": {
+        "spring": 27,
+        "summer": 28.1,
+        "autumn": 28.3,
+        "winter": 26.6
+      }
+    },
+    "li-nat-vaduz": {
+      "timezone": "Europe/Vaduz",
+      "temperatureC": {
+        "spring": 3.8,
+        "summer": 13.6,
+        "autumn": 5.3,
+        "winter": -5.1
+      }
+    },
+    "lk-nat-colombo": {
+      "timezone": "Asia/Colombo",
+      "temperatureC": {
+        "spring": 27.4,
+        "summer": 26.3,
+        "autumn": 26.2,
+        "winter": 25.7
+      }
+    },
+    "lr-nat-monrovia": {
+      "timezone": "Africa/Monrovia",
+      "temperatureC": {
+        "spring": 27.5,
+        "summer": 25.5,
+        "autumn": 25.9,
+        "winter": 26.9
+      }
+    },
+    "ls-nat-maseru": {
+      "timezone": "Africa/Maseru",
+      "temperatureC": {
+        "spring": 14.2,
+        "summer": 7.7,
+        "autumn": 16.3,
+        "winter": 20.4
+      }
+    },
+    "lt-nat-vilnius": {
+      "timezone": "Europe/Vilnius",
+      "temperatureC": {
+        "spring": 6.2,
+        "summer": 17.5,
+        "autumn": 6.9,
+        "winter": -5.1
+      }
+    },
+    "lu-nat-luxembourg": {
+      "timezone": "Europe/Luxembourg",
+      "temperatureC": {
+        "spring": 8.9,
+        "summer": 18.4,
+        "autumn": 9.9,
+        "winter": 1.1
+      }
+    },
+    "lv-nat-riga": {
+      "timezone": "Europe/Riga",
+      "temperatureC": {
+        "spring": 5.1,
+        "summer": 16.9,
+        "autumn": 7.3,
+        "winter": -3.9
+      }
+    },
+    "ly-nat-tripoli": {
+      "timezone": "Africa/Tripoli",
+      "temperatureC": {
+        "spring": 18.3,
+        "summer": 26.5,
+        "autumn": 23.8,
+        "winter": 15.1
+      }
+    },
+    "ma-nat-rabat": {
+      "timezone": "Africa/Casablanca",
+      "temperatureC": {
+        "spring": 17.3,
+        "summer": 23.3,
+        "autumn": 20.4,
+        "winter": 14.2
+      }
+    },
+    "mc-nat-monaco": {
+      "timezone": "Europe/Monaco",
+      "temperatureC": {
+        "spring": 14.6,
+        "summer": 23.1,
+        "autumn": 18.1,
+        "winter": 11
+      }
+    },
+    "md-nat-chisinau": {
+      "timezone": "Europe/Chisinau",
+      "temperatureC": {
+        "spring": 10.2,
+        "summer": 22.9,
+        "autumn": 10.6,
+        "winter": -2.5
+      }
+    },
+    "me-nat-podgorica": {
+      "timezone": "Europe/Podgorica",
+      "temperatureC": {
+        "spring": 8.4,
+        "summer": 19.7,
+        "autumn": 10.9,
+        "winter": 0.3
+      }
+    },
+    "mg-nat-antananarivo": {
+      "timezone": "Indian/Antananarivo",
+      "temperatureC": {
+        "spring": 17.2,
+        "summer": 12.9,
+        "autumn": 16.9,
+        "winter": 19.2
+      }
+    },
+    "mh-nat-majuro": {
+      "timezone": "Pacific/Majuro",
+      "temperatureC": {
+        "spring": 28.1,
+        "summer": 28.1,
+        "autumn": 28.3,
+        "winter": 28.1
+      }
+    },
+    "mk-nat-skopje": {
+      "timezone": "Europe/Skopje",
+      "temperatureC": {
+        "spring": 9.6,
+        "summer": 21.7,
+        "autumn": 11.7,
+        "winter": -0.2
+      }
+    },
+    "ml-nat-bamako": {
+      "timezone": "Africa/Bamako",
+      "temperatureC": {
+        "spring": 31.8,
+        "summer": 27.1,
+        "autumn": 26.7,
+        "winter": 25.2
+      }
+    },
+    "mm-nat-nay-pyi-taw": {
+      "timezone": "Asia/Yangon",
+      "temperatureC": {
+        "spring": 29.7,
+        "summer": 27.5,
+        "autumn": 26.8,
+        "winter": 24
+      }
+    },
+    "mn-nat-ulan-bator": {
+      "timezone": "Asia/Ulaanbaatar",
+      "temperatureC": {
+        "spring": -0.4,
+        "summer": 15.6,
+        "autumn": -1.6,
+        "winter": -19.3
+      }
+    },
+    "mr-nat-nouakchott": {
+      "timezone": "Africa/Nouakchott",
+      "temperatureC": {
+        "spring": 21.2,
+        "summer": 25.8,
+        "autumn": 26.6,
+        "winter": 20.4
+      }
+    },
+    "mt-nat-valletta": {
+      "timezone": "Europe/Malta",
+      "temperatureC": {
+        "spring": 16.6,
+        "summer": 25,
+        "autumn": 22.5,
+        "winter": 15
+      }
+    },
+    "mu-nat-port-louis": {
+      "timezone": "Indian/Mauritius",
+      "temperatureC": {
+        "spring": 26.4,
+        "summer": 23.2,
+        "autumn": 23.9,
+        "winter": 27.1
+      }
+    },
+    "mv-nat-male": {
+      "timezone": "Indian/Maldives",
+      "temperatureC": {
+        "spring": 28.4,
+        "summer": 28,
+        "autumn": 27.6,
+        "winter": 27.4
+      }
+    },
+    "mw-nat-lilongwe": {
+      "timezone": "Africa/Blantyre",
+      "temperatureC": {
+        "spring": 19.2,
+        "summer": 16.7,
+        "autumn": 23.4,
+        "winter": 21.7
+      }
+    },
+    "mx-nat-mexico-city": {
+      "timezone": "America/Mexico_City",
+      "temperatureC": {
+        "spring": 15.9,
+        "summer": 15.3,
+        "autumn": 12.9,
+        "winter": 11.2
+      }
+    },
+    "my-nat-kuala-lumpur": {
+      "timezone": "Asia/Kuala_Lumpur",
+      "temperatureC": {
+        "spring": 26.1,
+        "summer": 25.5,
+        "autumn": 25.4,
+        "winter": 24.9
+      }
+    },
+    "mz-nat-maputo": {
+      "timezone": "Africa/Maputo",
+      "temperatureC": {
+        "spring": 23.7,
+        "summer": 19.8,
+        "autumn": 23.7,
+        "winter": 26.2
+      }
+    },
+    "na-nat-windhoek": {
+      "timezone": "Africa/Windhoek",
+      "temperatureC": {
+        "spring": 18.7,
+        "summer": 13.4,
+        "autumn": 21.8,
+        "winter": 23.7
+      }
+    },
+    "ne-nat-niamey": {
+      "timezone": "Africa/Niamey",
+      "temperatureC": {
+        "spring": 32.8,
+        "summer": 29.6,
+        "autumn": 28,
+        "winter": 24.6
+      }
+    },
+    "ng-nat-abuja": {
+      "timezone": "Africa/Lagos",
+      "temperatureC": {
+        "spring": 27.7,
+        "summer": 24.6,
+        "autumn": 24.8,
+        "winter": 25.5
+      }
+    },
+    "ni-nat-managua": {
+      "timezone": "America/Managua",
+      "temperatureC": {
+        "spring": 29.4,
+        "summer": 27.3,
+        "autumn": 26.5,
+        "winter": 27.1
+      }
+    },
+    "nl-nh-amsterdam": {
+      "timezone": "Europe/Amsterdam",
+      "temperatureC": {
+        "spring": 9.1,
+        "summer": 17.2,
+        "autumn": 11.5,
+        "winter": 3.9
+      }
+    },
+    "nl-zh-rotterdam": {
+      "timezone": "Europe/Amsterdam",
+      "temperatureC": {
+        "spring": 9.2,
+        "summer": 17.4,
+        "autumn": 12,
+        "winter": 4.2
+      }
+    },
+    "nl-ut-utrecht": {
+      "timezone": "Europe/Amsterdam",
+      "temperatureC": {
+        "spring": 9.4,
+        "summer": 17.6,
+        "autumn": 10.9,
+        "winter": 3
+      }
+    },
+    "no-nat-oslo": {
+      "timezone": "Europe/Oslo",
+      "temperatureC": {
+        "spring": 4,
+        "summer": 14.9,
+        "autumn": 4.8,
+        "winter": -5.4
+      }
+    },
+    "np-nat-kathmandu": {
+      "timezone": "Asia/Kathmandu",
+      "temperatureC": {
+        "spring": 21.6,
+        "summer": 23.6,
+        "autumn": 18.7,
+        "winter": 12.4
+      }
+    },
+    "nr-nat-yaren": {
+      "timezone": "Pacific/Nauru",
+      "temperatureC": {
+        "spring": 28.1,
+        "summer": 28.3,
+        "autumn": 28.3,
+        "winter": 28.2
+      }
+    },
+    "nz-nat-wellington": {
+      "timezone": "Pacific/Auckland",
+      "temperatureC": {
+        "spring": 14.1,
+        "summer": 10.2,
+        "autumn": 12,
+        "winter": 16.3
+      }
+    },
+    "om-nat-muscat": {
+      "timezone": "Asia/Muscat",
+      "temperatureC": {
+        "spring": 28.9,
+        "summer": 34.5,
+        "autumn": 28.4,
+        "winter": 20.3
+      }
+    },
+    "pa-nat-panama-city": {
+      "timezone": "America/Panama",
+      "temperatureC": {
+        "spring": 27.8,
+        "summer": 27.3,
+        "autumn": 26.9,
+        "winter": 26.7
+      }
+    },
+    "pe-nat-lima": {
+      "timezone": "America/Lima",
+      "temperatureC": {
+        "spring": 19.2,
+        "summer": 16.9,
+        "autumn": 17.5,
+        "winter": 19.3
+      }
+    },
+    "pg-nat-port-moresby": {
+      "timezone": "Pacific/Port_Moresby",
+      "temperatureC": {
+        "spring": 27.7,
+        "summer": 26.1,
+        "autumn": 26.9,
+        "winter": 28.1
+      }
+    },
+    "ph-nat-manila": {
+      "timezone": "Asia/Manila",
+      "temperatureC": {
+        "spring": 26.8,
+        "summer": 26.5,
+        "autumn": 25.7,
+        "winter": 23.9
+      }
+    },
+    "pk-nat-islamabad": {
+      "timezone": "Asia/Karachi",
+      "temperatureC": {
+        "spring": 24.3,
+        "summer": 31.6,
+        "autumn": 22.7,
+        "winter": 12.4
+      }
+    },
+    "pl-nat-warsaw": {
+      "timezone": "Europe/Warsaw",
+      "temperatureC": {
+        "spring": 8.5,
+        "summer": 19.6,
+        "autumn": 8.8,
+        "winter": -2.6
+      }
+    },
+    "ps-nat-east-jerusalem": {
+      "timezone": "Asia/Hebron",
+      "temperatureC": {
+        "spring": 18.1,
+        "summer": 26.1,
+        "autumn": 22.1,
+        "winter": 12.4
+      }
+    },
+    "pt-nat-lisbon": {
+      "timezone": "Europe/Lisbon",
+      "temperatureC": {
+        "spring": 15.2,
+        "summer": 19.7,
+        "autumn": 18,
+        "winter": 13.1
+      }
+    },
+    "pw-nat-ngerulmud": {
+      "timezone": "Pacific/Palau",
+      "temperatureC": {
+        "spring": 28.2,
+        "summer": 28,
+        "autumn": 28.1,
+        "winter": 28
+      }
+    },
+    "py-nat-asuncion": {
+      "timezone": "America/Asuncion",
+      "temperatureC": {
+        "spring": 22.9,
+        "summer": 17.2,
+        "autumn": 23.6,
+        "winter": 27.8
+      }
+    },
+    "qa-nat-doha": {
+      "timezone": "Asia/Qatar",
+      "temperatureC": {
+        "spring": 27.1,
+        "summer": 35.6,
+        "autumn": 29.8,
+        "winter": 18.7
+      }
+    },
+    "ro-nat-bucharest": {
+      "timezone": "Europe/Bucharest",
+      "temperatureC": {
+        "spring": 12.1,
+        "summer": 24.1,
+        "autumn": 12.8,
+        "winter": -0.1
+      }
+    },
+    "rs-nat-belgrade": {
+      "timezone": "Europe/Belgrade",
+      "temperatureC": {
+        "spring": 12.3,
+        "summer": 23.5,
+        "autumn": 12.8,
+        "winter": 0.9
+      }
+    },
+    "ru-nat-moscow": {
+      "timezone": "Europe/Moscow",
+      "temperatureC": {
+        "spring": 4.2,
+        "summer": 17.4,
+        "autumn": 4.5,
+        "winter": -9.3
+      }
+    },
+    "rw-nat-kigali": {
+      "timezone": "Africa/Kigali",
+      "temperatureC": {
+        "spring": 19.7,
+        "summer": 19.3,
+        "autumn": 20,
+        "winter": 20.2
+      }
+    },
+    "sa-nat-riyadh": {
+      "timezone": "Asia/Riyadh",
+      "temperatureC": {
+        "spring": 26.6,
+        "summer": 35.4,
+        "autumn": 26.6,
+        "winter": 15.2
+      }
+    },
+    "sb-nat-honiara": {
+      "timezone": "Pacific/Guadalcanal",
+      "temperatureC": {
+        "spring": 26.4,
+        "summer": 25.8,
+        "autumn": 26.4,
+        "winter": 26.7
+      }
+    },
+    "sc-nat-victoria": {
+      "timezone": "Indian/Mahe",
+      "temperatureC": {
+        "spring": 28.3,
+        "summer": 26.3,
+        "autumn": 27.1,
+        "winter": 27.4
+      }
+    },
+    "sd-nat-khartoum": {
+      "timezone": "Africa/Khartoum",
+      "temperatureC": {
+        "spring": 31.1,
+        "summer": 32.6,
+        "autumn": 30.4,
+        "winter": 23.3
+      }
+    },
+    "se-nat-stockholm": {
+      "timezone": "Europe/Stockholm",
+      "temperatureC": {
+        "spring": 5.2,
+        "summer": 17,
+        "autumn": 7.4,
+        "winter": -2.3
+      }
+    },
+    "sg-sg-singapore": {
+      "timezone": "Asia/Singapore",
+      "temperatureC": {
+        "spring": 27.6,
+        "summer": 27.3,
+        "autumn": 27.1,
+        "winter": 26.1
+      }
+    },
+    "si-nat-ljubljana": {
+      "timezone": "Europe/Ljubljana",
+      "temperatureC": {
+        "spring": 8.8,
+        "summer": 19.1,
+        "autumn": 9.7,
+        "winter": -0.4
+      }
+    },
+    "sk-nat-bratislava": {
+      "timezone": "Europe/Bratislava",
+      "temperatureC": {
+        "spring": 10.7,
+        "summer": 21.8,
+        "autumn": 10.8,
+        "winter": -0.1
+      }
+    },
+    "sl-nat-freetown": {
+      "timezone": "Africa/Freetown",
+      "temperatureC": {
+        "spring": 27.7,
+        "summer": 25.7,
+        "autumn": 26,
+        "winter": 26.1
+      }
+    },
+    "sm-nat-san-marino": {
+      "timezone": "Europe/San_Marino",
+      "temperatureC": {
+        "spring": 12.8,
+        "summer": 23.9,
+        "autumn": 15.5,
+        "winter": 6.2
+      }
+    },
+    "sn-nat-dakar": {
+      "timezone": "Africa/Dakar",
+      "temperatureC": {
+        "spring": 21.1,
+        "summer": 26.3,
+        "autumn": 27.6,
+        "winter": 22.2
+      }
+    },
+    "so-nat-mogadishu": {
+      "timezone": "Africa/Mogadishu",
+      "temperatureC": {
+        "spring": 28,
+        "summer": 26,
+        "autumn": 26.7,
+        "winter": 26.8
+      }
+    },
+    "sr-nat-paramaribo": {
+      "timezone": "America/Paramaribo",
+      "temperatureC": {
+        "spring": 26.5,
+        "summer": 26.6,
+        "autumn": 27.8,
+        "winter": 26.2
+      }
+    },
+    "ss-nat-juba": {
+      "timezone": "Africa/Juba",
+      "temperatureC": {
+        "spring": 30.3,
+        "summer": 26.6,
+        "autumn": 27.4,
+        "winter": 30.3
+      }
+    },
+    "st-nat-sao-tome": {
+      "timezone": "Africa/Sao_Tome",
+      "temperatureC": {
+        "spring": 27.4,
+        "summer": 25,
+        "autumn": 26.1,
+        "winter": 27.1
+      }
+    },
+    "sv-nat-san-salvador": {
+      "timezone": "America/El_Salvador",
+      "temperatureC": {
+        "spring": 27.9,
+        "summer": 27.2,
+        "autumn": 26.1,
+        "winter": 26.3
+      }
+    },
+    "sy-nat-damascus": {
+      "timezone": "Asia/Damascus",
+      "temperatureC": {
+        "spring": 14,
+        "summer": 25.4,
+        "autumn": 17.7,
+        "winter": 6
+      }
+    },
+    "sz-nat-mbabane": {
+      "timezone": "Africa/Mbabane",
+      "temperatureC": {
+        "spring": 19.5,
+        "summer": 15.3,
+        "autumn": 20.7,
+        "winter": 22.9
+      }
+    },
+    "td-nat-n-djamena": {
+      "timezone": "Africa/Ndjamena",
+      "temperatureC": {
+        "spring": 33.3,
+        "summer": 29.5,
+        "autumn": 27.9,
+        "winter": 25.7
+      }
+    },
+    "tg-nat-lome": {
+      "timezone": "Africa/Lome",
+      "temperatureC": {
+        "spring": 28,
+        "summer": 25.3,
+        "autumn": 26.4,
+        "winter": 27.8
+      }
+    },
+    "th-nat-bangkok": {
+      "timezone": "Asia/Bangkok",
+      "temperatureC": {
+        "spring": 30.2,
+        "summer": 27.9,
+        "autumn": 26.7,
+        "winter": 26.7
+      }
+    },
+    "tj-nat-dushanbe": {
+      "timezone": "Asia/Dushanbe",
+      "temperatureC": {
+        "spring": 13.7,
+        "summer": 26.2,
+        "autumn": 13.8,
+        "winter": 1.5
+      }
+    },
+    "tl-nat-dili": {
+      "timezone": "Asia/Dili",
+      "temperatureC": {
+        "spring": 26.9,
+        "summer": 25.8,
+        "autumn": 28.3,
+        "winter": 27
+      }
+    },
+    "tm-nat-ashgabat": {
+      "timezone": "Asia/Ashgabat",
+      "temperatureC": {
+        "spring": 15.3,
+        "summer": 27.2,
+        "autumn": 15.1,
+        "winter": 3.6
+      }
+    },
+    "tn-nat-tunis": {
+      "timezone": "Africa/Tunis",
+      "temperatureC": {
+        "spring": 16.3,
+        "summer": 26.5,
+        "autumn": 20.5,
+        "winter": 11.7
+      }
+    },
+    "to-nat-nuku-alofa": {
+      "timezone": "Pacific/Tongatapu",
+      "temperatureC": {
+        "spring": 25.9,
+        "summer": 23.1,
+        "autumn": 23.6,
+        "winter": 26.4
+      }
+    },
+    "tr-nat-ankara": {
+      "timezone": "Europe/Istanbul",
+      "temperatureC": {
+        "spring": 9.1,
+        "summer": 21.1,
+        "autumn": 11.7,
+        "winter": -0.6
+      }
+    },
+    "tt-nat-port-of-spain": {
+      "timezone": "America/Port_of_Spain",
+      "temperatureC": {
+        "spring": 27.3,
+        "summer": 26.9,
+        "autumn": 27,
+        "winter": 25.9
+      }
+    },
+    "tv-nat-funafuti": {
+      "timezone": "Pacific/Funafuti",
+      "temperatureC": {
+        "spring": 28.4,
+        "summer": 28.4,
+        "autumn": 28.4,
+        "winter": 28.5
+      }
+    },
+    "tw-nat-taipei": {
+      "timezone": "Asia/Taipei",
+      "temperatureC": {
+        "spring": 20.7,
+        "summer": 27.1,
+        "autumn": 22.7,
+        "winter": 15.2
+      }
+    },
+    "tz-nat-dodoma": {
+      "timezone": "Africa/Dar_es_Salaam",
+      "temperatureC": {
+        "spring": 22.5,
+        "summer": 20.8,
+        "autumn": 24.5,
+        "winter": 23.5
+      }
+    },
+    "ua-nat-kyiv": {
+      "timezone": "Europe/Kyiv",
+      "temperatureC": {
+        "spring": 8.5,
+        "summer": 20.7,
+        "autumn": 8.4,
+        "winter": -4.9
+      }
+    },
+    "ug-nat-kampala": {
+      "timezone": "Africa/Kampala",
+      "temperatureC": {
+        "spring": 22.5,
+        "summer": 21.7,
+        "autumn": 22.2,
+        "winter": 23.5
+      }
+    },
+    "us-al-huntsville": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 15.7,
+        "summer": 26,
+        "autumn": 16.7,
+        "winter": 5.4
+      }
+    },
+    "us-ak-anchorage": {
+      "timezone": "America/Anchorage",
+      "temperatureC": {
+        "spring": 0.4,
+        "summer": 12.4,
+        "autumn": 1.7,
+        "winter": -7.3
+      }
+    },
+    "us-az-phoenix": {
+      "timezone": "America/Phoenix",
+      "temperatureC": {
+        "spring": 21.1,
+        "summer": 32.9,
+        "autumn": 23.4,
+        "winter": 11.8
+      }
+    },
+    "us-ar-littlerock": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 16.4,
+        "summer": 27.5,
+        "autumn": 17.3,
+        "winter": 5.5
+      }
+    },
+    "us-ca-sanjose": {
+      "timezone": "America/Los_Angeles",
+      "temperatureC": {
+        "spring": 12.4,
+        "summer": 19,
+        "autumn": 15.8,
+        "winter": 8.6
+      }
+    },
+    "us-ca-sanfrancisco": {
+      "timezone": "America/Los_Angeles",
+      "temperatureC": {
+        "spring": 12.5,
+        "summer": 16.7,
+        "autumn": 15.3,
+        "winter": 9.8
+      }
+    },
+    "us-ca-losangeles": {
+      "timezone": "America/Los_Angeles",
+      "temperatureC": {
+        "spring": 15.5,
+        "summer": 22.5,
+        "autumn": 19.3,
+        "winter": 12
+      }
+    },
+    "us-ca-sandiego": {
+      "timezone": "America/Los_Angeles",
+      "temperatureC": {
+        "spring": 15.1,
+        "summer": 21.6,
+        "autumn": 19.1,
+        "winter": 12.3
+      }
+    },
+    "us-co-denver": {
+      "timezone": "America/Denver",
+      "temperatureC": {
+        "spring": 7.6,
+        "summer": 20.8,
+        "autumn": 9.3,
+        "winter": -1.7
+      }
+    },
+    "us-ct-bridgeport": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 8.6,
+        "summer": 22.1,
+        "autumn": 14.4,
+        "winter": 1.2
+      }
+    },
+    "us-de-wilmington": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 11.3,
+        "summer": 24.2,
+        "autumn": 14.4,
+        "winter": 1.2
+      }
+    },
+    "us-dc-washington": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 11.9,
+        "summer": 24.6,
+        "autumn": 14.5,
+        "winter": 1.4
+      }
+    },
+    "us-fl-miami": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 24.7,
+        "summer": 28.6,
+        "autumn": 26.5,
+        "winter": 22
+      }
+    },
+    "us-ga-atlanta": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 16.3,
+        "summer": 26.2,
+        "autumn": 17.2,
+        "winter": 6.7
+      }
+    },
+    "us-hi-honolulu": {
+      "timezone": "Pacific/Honolulu",
+      "temperatureC": {
+        "spring": 23.7,
+        "summer": 25.9,
+        "autumn": 25.7,
+        "winter": 23.1
+      }
+    },
+    "us-id-boise": {
+      "timezone": "America/Boise",
+      "temperatureC": {
+        "spring": 9.3,
+        "summer": 23.2,
+        "autumn": 10.9,
+        "winter": -0.9
+      }
+    },
+    "us-il-chicago": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 6.9,
+        "summer": 21.1,
+        "autumn": 12.5,
+        "winter": -1.5
+      }
+    },
+    "us-in-indianapolis": {
+      "timezone": "America/Indiana/Indianapolis",
+      "temperatureC": {
+        "spring": 10.7,
+        "summer": 22.6,
+        "autumn": 12.1,
+        "winter": -1.8
+      }
+    },
+    "us-ia-desmoines": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 10,
+        "summer": 23.5,
+        "autumn": 11.1,
+        "winter": -4.2
+      }
+    },
+    "us-ks-wichita": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 14,
+        "summer": 26.6,
+        "autumn": 14.7,
+        "winter": 1.2
+      }
+    },
+    "us-ky-louisville": {
+      "timezone": "America/Kentucky/Louisville",
+      "temperatureC": {
+        "spring": 12.5,
+        "summer": 23.8,
+        "autumn": 13.7,
+        "winter": 0.5
+      }
+    },
+    "us-la-neworleans": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 21,
+        "summer": 28.3,
+        "autumn": 22,
+        "winter": 13.2
+      }
+    },
+    "us-me-portland": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 5.8,
+        "summer": 17.7,
+        "autumn": 11.5,
+        "winter": -0.1
+      }
+    },
+    "us-md-baltimore": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 10.9,
+        "summer": 23.7,
+        "autumn": 13.4,
+        "winter": 0.1
+      }
+    },
+    "us-ma-boston": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 7.4,
+        "summer": 21,
+        "autumn": 11.7,
+        "winter": -2.1
+      }
+    },
+    "us-mi-detroit": {
+      "timezone": "America/Detroit",
+      "temperatureC": {
+        "spring": 7.7,
+        "summer": 21.2,
+        "autumn": 11,
+        "winter": -3.4
+      }
+    },
+    "us-mn-minneapolis": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 6.8,
+        "summer": 21.3,
+        "autumn": 8.5,
+        "winter": -8.8
+      }
+    },
+    "us-ms-jackson": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 17.8,
+        "summer": 27.1,
+        "autumn": 18.8,
+        "winter": 8.1
+      }
+    },
+    "us-mo-kansascity": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 12.5,
+        "summer": 25,
+        "autumn": 13.2,
+        "winter": -0.7
+      }
+    },
+    "us-mt-billings": {
+      "timezone": "America/Denver",
+      "temperatureC": {
+        "spring": 7.3,
+        "summer": 21.3,
+        "autumn": 8.5,
+        "winter": -3
+      }
+    },
+    "us-ne-omaha": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 10.3,
+        "summer": 24,
+        "autumn": 11.2,
+        "winter": -3.9
+      }
+    },
+    "us-nv-lasvegas": {
+      "timezone": "America/Los_Angeles",
+      "temperatureC": {
+        "spring": 18.9,
+        "summer": 32,
+        "autumn": 20.3,
+        "winter": 8.1
+      }
+    },
+    "us-nh-manchester": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 6.8,
+        "summer": 20.4,
+        "autumn": 10.7,
+        "winter": -3.6
+      }
+    },
+    "us-nj-newark": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 9.8,
+        "summer": 23,
+        "autumn": 13.6,
+        "winter": 0.2
+      }
+    },
+    "us-nm-albuquerque": {
+      "timezone": "America/Denver",
+      "temperatureC": {
+        "spring": 13.4,
+        "summer": 25.3,
+        "autumn": 13.6,
+        "winter": 2.4
+      }
+    },
+    "us-ny-newyork": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 9.2,
+        "summer": 22.4,
+        "autumn": 14.9,
+        "winter": 2.3
+      }
+    },
+    "us-nc-charlotte": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 15.8,
+        "summer": 26.3,
+        "autumn": 16.6,
+        "winter": 5.7
+      }
+    },
+    "us-nd-fargo": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 6.3,
+        "summer": 21.3,
+        "autumn": 7.4,
+        "winter": -10.5
+      }
+    },
+    "us-oh-columbus": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 10.4,
+        "summer": 22.6,
+        "autumn": 12.2,
+        "winter": -1.4
+      }
+    },
+    "us-ok-oklahomacity": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 15.9,
+        "summer": 27.6,
+        "autumn": 16.4,
+        "winter": 3.7
+      }
+    },
+    "us-or-portland": {
+      "timezone": "America/Los_Angeles",
+      "temperatureC": {
+        "spring": 9,
+        "summer": 17.9,
+        "autumn": 11.2,
+        "winter": 3.6
+      }
+    },
+    "us-pa-philadelphia": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 10.6,
+        "summer": 23.4,
+        "autumn": 13.7,
+        "winter": 0.4
+      }
+    },
+    "us-ri-providence": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 7.8,
+        "summer": 21.4,
+        "autumn": 12.3,
+        "winter": -1.2
+      }
+    },
+    "us-sc-columbia": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 17.3,
+        "summer": 27.1,
+        "autumn": 18.1,
+        "winter": 7.5
+      }
+    },
+    "us-sd-siouxfalls": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 8.3,
+        "summer": 22.8,
+        "autumn": 9.5,
+        "winter": -6.4
+      }
+    },
+    "us-tn-nashville": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 14.6,
+        "summer": 25.4,
+        "autumn": 15.6,
+        "winter": 3.6
+      }
+    },
+    "us-tx-austin": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 20.2,
+        "summer": 29.3,
+        "autumn": 20.8,
+        "winter": 10.4
+      }
+    },
+    "us-tx-houston": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 20.5,
+        "summer": 28.5,
+        "autumn": 21.2,
+        "winter": 11.5
+      }
+    },
+    "us-tx-dallas": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 18.3,
+        "summer": 29.1,
+        "autumn": 19.3,
+        "winter": 7.5
+      }
+    },
+    "us-ut-saltlakecity": {
+      "timezone": "America/Denver",
+      "temperatureC": {
+        "spring": 7,
+        "summer": 21.4,
+        "autumn": 9.1,
+        "winter": -3.8
+      }
+    },
+    "us-vt-burlington": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 5.4,
+        "summer": 19.7,
+        "autumn": 8.8,
+        "winter": -7.3
+      }
+    },
+    "us-va-virginiabeach": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 13.9,
+        "summer": 25.6,
+        "autumn": 17.3,
+        "winter": 5.5
+      }
+    },
+    "us-wa-seattle": {
+      "timezone": "America/Los_Angeles",
+      "temperatureC": {
+        "spring": 9.5,
+        "summer": 17.2,
+        "autumn": 10.9,
+        "winter": 4.3
+      }
+    },
+    "us-wv-huntington": {
+      "timezone": "America/New_York",
+      "temperatureC": {
+        "spring": 12.4,
+        "summer": 24,
+        "autumn": 13.9,
+        "winter": 1.1
+      }
+    },
+    "us-wi-milwaukee": {
+      "timezone": "America/Chicago",
+      "temperatureC": {
+        "spring": 7,
+        "summer": 21.1,
+        "autumn": 10.2,
+        "winter": -5.3
+      }
+    },
+    "us-wy-cheyenne": {
+      "timezone": "America/Denver",
+      "temperatureC": {
+        "spring": 6.7,
+        "summer": 20.5,
+        "autumn": 8.4,
+        "winter": -2.9
+      }
+    },
+    "uy-nat-montevideo": {
+      "timezone": "America/Montevideo",
+      "temperatureC": {
+        "spring": 17.9,
+        "summer": 11.2,
+        "autumn": 15.8,
+        "winter": 22.5
+      }
+    },
+    "uz-nat-tashkent": {
+      "timezone": "Asia/Tashkent",
+      "temperatureC": {
+        "spring": 14.4,
+        "summer": 27.6,
+        "autumn": 13.9,
+        "winter": 1.3
+      }
+    },
+    "va-nat-vatican-city": {
+      "timezone": "Europe/Vatican",
+      "temperatureC": {
+        "spring": 14.1,
+        "summer": 25,
+        "autumn": 17,
+        "winter": 7.6
+      }
+    },
+    "vc-nat-kingstown": {
+      "timezone": "America/St_Vincent",
+      "temperatureC": {
+        "spring": 27,
+        "summer": 27.9,
+        "autumn": 28.2,
+        "winter": 26.6
+      }
+    },
+    "ve-nat-caracas": {
+      "timezone": "America/Caracas",
+      "temperatureC": {
+        "spring": 24.2,
+        "summer": 24.4,
+        "autumn": 24.5,
+        "winter": 22.9
+      }
+    },
+    "vn-nat-hanoi": {
+      "timezone": "Asia/Bangkok",
+      "temperatureC": {
+        "spring": 24.7,
+        "summer": 28.2,
+        "autumn": 23.6,
+        "winter": 16.5
+      }
+    },
+    "vu-nat-port-vila": {
+      "timezone": "Pacific/Efate",
+      "temperatureC": {
+        "spring": 27.2,
+        "summer": 24.8,
+        "autumn": 25.4,
+        "winter": 27.6
+      }
+    },
+    "ws-nat-apia": {
+      "timezone": "Pacific/Apia",
+      "temperatureC": {
+        "spring": 27.8,
+        "summer": 26.9,
+        "autumn": 27.2,
+        "winter": 27.7
+      }
+    },
+    "xk-nat-pristina": {
+      "timezone": "Europe/Belgrade",
+      "temperatureC": {
+        "spring": 9.3,
+        "summer": 20.9,
+        "autumn": 11.1,
+        "winter": -0.6
+      }
+    },
+    "ye-nat-sanaa": {
+      "timezone": "Asia/Aden",
+      "temperatureC": {
+        "spring": 19.7,
+        "summer": 22.6,
+        "autumn": 17.3,
+        "winter": 14.7
+      }
+    },
+    "za-nat-pretoria": {
+      "timezone": "Africa/Johannesburg",
+      "temperatureC": {
+        "spring": 19.3,
+        "summer": 13.7,
+        "autumn": 22.1,
+        "winter": 24.2
+      }
+    },
+    "zm-nat-lusaka": {
+      "timezone": "Africa/Lusaka",
+      "temperatureC": {
+        "spring": 21.1,
+        "summer": 18.5,
+        "autumn": 25.5,
+        "winter": 22.6
+      }
+    },
+    "zw-nat-harare": {
+      "timezone": "Africa/Harare",
+      "temperatureC": {
+        "spring": 18.4,
+        "summer": 14.6,
+        "autumn": 21.7,
+        "winter": 21.3
+      }
+    }
+  }
+}

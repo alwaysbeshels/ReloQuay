@@ -12,8 +12,8 @@
   },
   "divisionCoverage": "complete",
   "coverageNote": {
-    "en": "Every province and territory is listed. Cities are seeded for Quebec, Ontario, British Columbia, Alberta, and Nova Scotia.",
-    "fr": "Toutes les provinces et tous les territoires sont listés. Des villes sont semées pour le Québec, l'Ontario, la Colombie-Britannique, l'Alberta et la Nouvelle-Écosse."
+    "en": "Every province and territory is listed. Cities are seeded for Quebec, Ontario, British Columbia, Alberta, and Nova Scotia. The largest city is listed for each division that had none.",
+    "fr": "Toutes les provinces et tous les territoires sont listés. Des villes sont semées pour le Québec, l'Ontario, la Colombie-Britannique, l'Alberta et la Nouvelle-Écosse. La plus grande ville est indiquée pour chaque division qui n'en avait pas."
   },
   "divisions": [
     {
@@ -98,7 +98,21 @@
         "fr": "Manitoba"
       },
       "type": "province",
-      "cities": []
+      "cities": [
+        {
+          "id": "ca-mb-winnipeg",
+          "name": {
+            "en": "Winnipeg",
+            "fr": "Winnipeg"
+          },
+          "aliases": [
+            "Winnipeg"
+          ],
+          "metro": null,
+          "lat": 49.8844,
+          "lon": -97.14704
+        }
+      ]
     },
     {
       "code": "NB",
@@ -108,7 +122,21 @@
         "fr": "Nouveau-Brunswick"
       },
       "type": "province",
-      "cities": []
+      "cities": [
+        {
+          "id": "ca-nb-moncton",
+          "name": {
+            "en": "Moncton",
+            "fr": "Moncton"
+          },
+          "aliases": [
+            "Moncton"
+          ],
+          "metro": null,
+          "lat": 46.09454,
+          "lon": -64.7965
+        }
+      ]
     },
     {
       "code": "NL",
@@ -118,7 +146,21 @@
         "fr": "Terre-Neuve-et-Labrador"
       },
       "type": "province",
-      "cities": []
+      "cities": [
+        {
+          "id": "ca-nl-stjohns",
+          "name": {
+            "en": "St. John's",
+            "fr": "St. John's"
+          },
+          "aliases": [
+            "St. John's"
+          ],
+          "metro": null,
+          "lat": 47.56494,
+          "lon": -52.70931
+        }
+      ]
     },
     {
       "code": "NS",
@@ -152,7 +194,21 @@
         "fr": "Territoires du Nord-Ouest"
       },
       "type": "territory",
-      "cities": []
+      "cities": [
+        {
+          "id": "ca-nt-yellowknife",
+          "name": {
+            "en": "Yellowknife",
+            "fr": "Yellowknife"
+          },
+          "aliases": [
+            "Yellowknife"
+          ],
+          "metro": null,
+          "lat": 62.45411,
+          "lon": -114.37248
+        }
+      ]
     },
     {
       "code": "NU",
@@ -162,7 +218,21 @@
         "fr": "Nunavut"
       },
       "type": "territory",
-      "cities": []
+      "cities": [
+        {
+          "id": "ca-nu-iqaluit",
+          "name": {
+            "en": "Iqaluit",
+            "fr": "Iqaluit"
+          },
+          "aliases": [
+            "Iqaluit"
+          ],
+          "metro": null,
+          "lat": 63.74697,
+          "lon": -68.51727
+        }
+      ]
     },
     {
       "code": "ON",
@@ -226,7 +296,21 @@
         "fr": "Île-du-Prince-Édouard"
       },
       "type": "province",
-      "cities": []
+      "cities": [
+        {
+          "id": "ca-pe-charlottetown",
+          "name": {
+            "en": "Charlottetown",
+            "fr": "Charlottetown"
+          },
+          "aliases": [
+            "Charlottetown"
+          ],
+          "metro": null,
+          "lat": 46.23459,
+          "lon": -63.1256
+        }
+      ]
     },
     {
       "code": "QC",
@@ -293,7 +377,21 @@
         "fr": "Saskatchewan"
       },
       "type": "province",
-      "cities": []
+      "cities": [
+        {
+          "id": "ca-sk-saskatoon",
+          "name": {
+            "en": "Saskatoon",
+            "fr": "Saskatoon"
+          },
+          "aliases": [
+            "Saskatoon"
+          ],
+          "metro": null,
+          "lat": 52.13238,
+          "lon": -106.66892
+        }
+      ]
     },
     {
       "code": "YT",
@@ -303,7 +401,21 @@
         "fr": "Yukon"
       },
       "type": "territory",
-      "cities": []
+      "cities": [
+        {
+          "id": "ca-yt-whitehorse",
+          "name": {
+            "en": "Whitehorse",
+            "fr": "Whitehorse"
+          },
+          "aliases": [
+            "Whitehorse"
+          ],
+          "metro": null,
+          "lat": 60.71611,
+          "lon": -135.05375
+        }
+      ]
     }
   ]
 }

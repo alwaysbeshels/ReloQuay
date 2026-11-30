@@ -1,0 +1,42 @@
+{
+  "code": "GQ",
+  "iso3": "GNQ",
+  "name": {
+    "en": "Equatorial Guinea",
+    "fr": "Guinée équatoriale"
+  },
+  "currency": "XAF",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "GQ-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "gq-nat-ciudad-de-la-paz",
+          "name": {
+            "en": "Ciudad de la Paz",
+            "fr": "Ciudad de la Paz"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 1.5925,
+          "lon": 10.82361
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "NA",
+  "iso3": "NAM",
+  "name": {
+    "en": "Namibia",
+    "fr": "Namibie"
+  },
+  "currency": "NAD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "NA-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "na-nat-windhoek",
+          "name": {
+            "en": "Windhoek",
+            "fr": "Windhoek"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -22.55941,
+          "lon": 17.08323
+        }
+      ]
+    }
+  ]
+}

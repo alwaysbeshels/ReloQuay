@@ -1,0 +1,42 @@
+{
+  "code": "AD",
+  "iso3": "AND",
+  "name": {
+    "en": "Andorra",
+    "fr": "Andorre"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "AD-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "ad-nat-andorra-la-vella",
+          "name": {
+            "en": "Andorra la Vella",
+            "fr": "Andorra la Vella"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 42.50779,
+          "lon": 1.52109
+        }
+      ]
+    }
+  ]
+}

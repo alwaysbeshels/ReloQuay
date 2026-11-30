@@ -1,0 +1,42 @@
+{
+  "code": "DJ",
+  "iso3": "DJI",
+  "name": {
+    "en": "Djibouti",
+    "fr": "Djibouti"
+  },
+  "currency": "DJF",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "DJ-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "dj-nat-djibouti",
+          "name": {
+            "en": "Djibouti",
+            "fr": "Djibouti"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 11.58901,
+          "lon": 43.14503
+        }
+      ]
+    }
+  ]
+}

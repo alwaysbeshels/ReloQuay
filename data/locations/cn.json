@@ -1,0 +1,42 @@
+{
+  "code": "CN",
+  "iso3": "CHN",
+  "name": {
+    "en": "China",
+    "fr": "Chine"
+  },
+  "currency": "CNY",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "CN-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "cn-nat-beijing",
+          "name": {
+            "en": "Beijing",
+            "fr": "Beijing"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 39.9075,
+          "lon": 116.39723
+        }
+      ]
+    }
+  ]
+}

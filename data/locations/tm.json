@@ -1,0 +1,42 @@
+{
+  "code": "TM",
+  "iso3": "TKM",
+  "name": {
+    "en": "Turkmenistan",
+    "fr": "Turkménistan"
+  },
+  "currency": "TMT",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "TM-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "tm-nat-ashgabat",
+          "name": {
+            "en": "Ashgabat",
+            "fr": "Ashgabat"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 37.95,
+          "lon": 58.38333
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "ZM",
+  "iso3": "ZMB",
+  "name": {
+    "en": "Zambia",
+    "fr": "Zambie"
+  },
+  "currency": "ZMW",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "ZM-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "zm-nat-lusaka",
+          "name": {
+            "en": "Lusaka",
+            "fr": "Lusaka"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -15.40669,
+          "lon": 28.28713
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "MT",
+  "iso3": "MLT",
+  "name": {
+    "en": "Malta",
+    "fr": "Malte"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "MT-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "mt-nat-valletta",
+          "name": {
+            "en": "Valletta",
+            "fr": "Valletta"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 35.89968,
+          "lon": 14.5148
+        }
+      ]
+    }
+  ]
+}

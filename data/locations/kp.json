@@ -1,0 +1,42 @@
+{
+  "code": "KP",
+  "iso3": "PRK",
+  "name": {
+    "en": "North Korea",
+    "fr": "Corée du Nord"
+  },
+  "currency": "KPW",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "KP-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "kp-nat-pyongyang",
+          "name": {
+            "en": "Pyongyang",
+            "fr": "Pyongyang"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 39.03385,
+          "lon": 125.75432
+        }
+      ]
+    }
+  ]
+}

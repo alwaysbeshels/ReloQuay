@@ -1,0 +1,42 @@
+{
+  "code": "ER",
+  "iso3": "ERI",
+  "name": {
+    "en": "Eritrea",
+    "fr": "Érythrée"
+  },
+  "currency": "ERN",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "ER-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "er-nat-asmara",
+          "name": {
+            "en": "Asmara",
+            "fr": "Asmara"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 15.33805,
+          "lon": 38.93184
+        }
+      ]
+    }
+  ]
+}

@@ -8,18 +8,22 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { LocationField } from "@/components/location-field";
 import { Link } from "@/i18n/navigation";
-import { daysUntil, formatDay, formatMoney, formatNumber, formatPercent, movePhase } from "@/lib/format";
+import { formatDay, formatMoney, formatNumber, formatPercent, intlLocale } from "@/lib/format";
+import { BEDROOM_COUNTS, HOUSING_FORMS, parseRentTier, type RentTier } from "@/lib/housing";
+import { encodeMovePlan, moveCountdown, parseMovePlan, SEASONS, type MovePrecision, type Season } from "@/lib/move";
 import type {
   ChecklistView,
   ColQuality,
   Country,
   EstimateResponse,
   ExampleMove,
+  FxQuote,
   Gap,
   Locale,
   Localized,
+  PlaceClimate,
   PlaceTaxResult,
-  RentTier,
+  SeasonTemperatures,
   TaxLine,
 } from "@/lib/types";
 
@@ -29,17 +33,28 @@ type SavedPlan = {
   destinationCityId: string | null;
   moveDate: string | null;
   grossAnnual: number | null;
+  grossCurrency: string | null;
   destinationGrossAnnual: number | null;
   useDestinationGross: boolean;
   rentTier: string;
   checklist: Record<string, boolean>;
 };
 
-const RENT_TIERS: RentTier[] = ["rent_1br_typical", "rent_1br_asking", "rent_3br_typical"];
 const CATEGORIES = ["documents", "status", "housing", "money", "health", "admin", "arrival", "work"];
+const MOVE_YEARS = Array.from({ length: 8 }, (_, index) => new Date().getFullYear() + index);
 
 function text(value: Localized, locale: Locale) {
   return value[locale];
+}
+
+function currencyOf(countries: Country[], cityId: string | null): string | null {
+  if (!cityId) return null;
+  for (const country of countries) {
+    for (const division of country.divisions) {
+      if (division.cities.some((city) => city.id === cityId)) return country.currency;
+    }
+  }
+  return null;
 }
 
 function QualityBadge({ quality }: { quality: ColQuality | "simplified" }) {
@@ -82,15 +97,19 @@ export function Dashboard() {
   const t = useTranslations();
   const locale = useLocale() as Locale;
   const [countries, setCountries] = useState<Country[] | null>(null);
+  const [currencies, setCurrencies] = useState<string[]>(["USD", "CAD", "AED", "EUR"]);
   const [examples, setExamples] = useState<ExampleMove[]>([]);
   const [planId, setPlanId] = useState<string | null>(null);
   const [originId, setOriginId] = useState<string | null>(null);
   const [destinationId, setDestinationId] = useState<string | null>(null);
   const [moveDate, setMoveDate] = useState("");
   const [gross, setGross] = useState("");
+  const [grossCurrency, setGrossCurrency] = useState("USD");
+  const [currencyReady, setCurrencyReady] = useState(false);
   const [offer, setOffer] = useState("");
   const [useOffer, setUseOffer] = useState(false);
-  const [rentTier, setRentTier] = useState<RentTier>("rent_1br_typical");
+  const [rentTier, setRentTier] = useState<RentTier>("rent_condo_1");
+  const [movePrecision, setMovePrecision] = useState<MovePrecision>("season");
   const [checks, setChecks] = useState<Record<string, boolean>>({});
   const [estimate, setEstimate] = useState<EstimateResponse | null>(null);
   const [bootError, setBootError] = useState(false);
@@ -99,6 +118,8 @@ export function Dashboard() {
   const [saved, setSaved] = useState(false);
   const hydrated = useRef(false);
   const dirty = useRef(false);
+  const currencyTouched = useRef(false);
+  const currencyDefaulted = useRef(false);
   const planRef = useRef<string | null>(null);
 
   useEffect(() => {
@@ -111,11 +132,12 @@ export function Dashboard() {
           fetch("/api/v1/plans"),
         ]);
         if (!locationResponse.ok || !exampleResponse.ok || !planResponse.ok) throw new Error("boot");
-        const locationBody = (await locationResponse.json()) as { countries: Country[] };
+        const locationBody = (await locationResponse.json()) as { countries: Country[]; currencies?: string[] };
         const exampleBody = (await exampleResponse.json()) as { examples: ExampleMove[] };
         const planBody = (await planResponse.json()) as { plans: SavedPlan[] };
         if (cancelled) return;
         setCountries(locationBody.countries);
+        if (locationBody.currencies?.length) setCurrencies(locationBody.currencies);
         setExamples(exampleBody.examples);
         const plan = planBody.plans[0];
         if (plan) {
@@ -124,10 +146,15 @@ export function Dashboard() {
           setOriginId(plan.originCityId);
           setDestinationId(plan.destinationCityId);
           setMoveDate(plan.moveDate ?? "");
+          setMovePrecision(plan.moveDate ? (parseMovePlan(plan.moveDate)?.precision ?? "date") : "season");
           setGross(plan.grossAnnual == null ? "" : String(plan.grossAnnual));
+          if (plan.grossCurrency) {
+            currencyTouched.current = true;
+            setGrossCurrency(plan.grossCurrency);
+          }
           setOffer(plan.destinationGrossAnnual == null ? "" : String(plan.destinationGrossAnnual));
           setUseOffer(plan.useDestinationGross);
-          if (RENT_TIERS.includes(plan.rentTier as RentTier)) setRentTier(plan.rentTier as RentTier);
+          setRentTier(parseRentTier(plan.rentTier).tier);
           setChecks(plan.checklist ?? {});
         }
         hydrated.current = true;
@@ -142,10 +169,22 @@ export function Dashboard() {
   }, []);
 
   useEffect(() => {
+    if (!countries) return;
+    if (!currencyTouched.current && !currencyDefaulted.current && originId) {
+      const next = currencyOf(countries, originId);
+      if (next) setGrossCurrency(next);
+      currencyDefaulted.current = true;
+    }
+    setCurrencyReady(true);
+  }, [countries, originId]);
+
+  useEffect(() => {
     if (!originId || !destinationId) {
       setEstimate(null);
       return;
     }
+    if (!currencyReady) return;
+    let cancelled = false;
     const handle = window.setTimeout(async () => {
       setEstimating(true);
       setEstimateError(false);
@@ -158,6 +197,7 @@ export function Dashboard() {
           body: JSON.stringify({
             originCityId: originId,
             destinationCityId: destinationId,
+            grossCurrency,
             grossAnnual: grossAnnual != null && Number.isFinite(grossAnnual) ? grossAnnual : null,
             destinationGrossAnnual:
               destinationGrossAnnual != null && Number.isFinite(destinationGrossAnnual) ? destinationGrossAnnual : null,
@@ -166,15 +206,19 @@ export function Dashboard() {
           }),
         });
         if (!response.ok) throw new Error("estimate");
+        if (cancelled) return;
         setEstimate((await response.json()) as EstimateResponse);
       } catch {
-        setEstimateError(true);
+        if (!cancelled) setEstimateError(true);
       } finally {
-        setEstimating(false);
+        if (!cancelled) setEstimating(false);
       }
     }, 250);
-    return () => window.clearTimeout(handle);
-  }, [originId, destinationId, gross, offer, useOffer, rentTier]);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(handle);
+    };
+  }, [originId, destinationId, gross, grossCurrency, currencyReady, offer, useOffer, rentTier]);
 
   useEffect(() => {
     if (!hydrated.current || !dirty.current) return;
@@ -184,6 +228,7 @@ export function Dashboard() {
         destinationCityId: destinationId || null,
         moveDate: moveDate || null,
         grossAnnual: gross.trim() === "" ? null : Number(gross),
+        grossCurrency,
         destinationGrossAnnual: offer.trim() === "" ? null : Number(offer),
         useDestinationGross: useOffer,
         rentTier,
@@ -201,7 +246,7 @@ export function Dashboard() {
       setSaved(true);
     }, 400);
     return () => window.clearTimeout(handle);
-  }, [originId, destinationId, moveDate, gross, offer, useOffer, rentTier]);
+  }, [originId, destinationId, moveDate, gross, grossCurrency, offer, useOffer, rentTier]);
 
   function mark(next: () => void) {
     dirty.current = true;
@@ -209,15 +254,57 @@ export function Dashboard() {
     next();
   }
 
+  function choosePrecision(next: MovePrecision) {
+    const current = parseMovePlan(moveDate);
+    const year = current?.year ?? new Date().getFullYear() + 1;
+    mark(() => {
+      setMovePrecision(next);
+      setMoveDate(
+        encodeMovePlan({
+          precision: next,
+          year,
+          season: current?.season ?? "summer",
+          date: current?.precision === "date" ? moveDate : null,
+        }),
+      );
+    });
+  }
+
+  function chooseYear(year: number) {
+    const current = parseMovePlan(moveDate);
+    const monthDay = current?.precision === "date" ? current.anchor.slice(5) : "06-01";
+    mark(() => {
+      setMoveDate(
+        encodeMovePlan({
+          precision: movePrecision,
+          year,
+          season: current?.season ?? "summer",
+          date: `${year}-${monthDay}`,
+        }),
+      );
+    });
+  }
+
+  function chooseSeason(season: Season) {
+    const year = parseMovePlan(moveDate)?.year ?? new Date().getFullYear() + 1;
+    mark(() => setMoveDate(encodeMovePlan({ precision: "season", year, season })));
+  }
+
   function applyExample(example: ExampleMove) {
     mark(() => {
       setOriginId(example.originCityId);
       setDestinationId(example.destinationCityId);
       setGross(String(example.grossAnnual));
+      const nextCurrency = currencyOf(countries ?? [], example.originCityId);
+      if (nextCurrency) {
+        currencyTouched.current = true;
+        setGrossCurrency(nextCurrency);
+      }
       setMoveDate(example.moveDate);
+      setMovePrecision("date");
       setUseOffer(false);
       setOffer("");
-      setRentTier("rent_1br_typical");
+      setRentTier("rent_condo_1");
     });
   }
 
@@ -231,9 +318,11 @@ export function Dashboard() {
     setDestinationId(null);
     setMoveDate("");
     setGross("");
+    currencyTouched.current = false;
+    currencyDefaulted.current = false;
     setOffer("");
     setUseOffer(false);
-    setRentTier("rent_1br_typical");
+    setRentTier("rent_condo_1");
     setChecks({});
     setEstimate(null);
     setSaved(false);
@@ -253,6 +342,7 @@ export function Dashboard() {
           destinationCityId: destinationId,
           moveDate: moveDate || null,
           grossAnnual: gross.trim() === "" ? null : Number(gross),
+          grossCurrency,
           rentTier,
         }),
       });
@@ -269,8 +359,8 @@ export function Dashboard() {
     });
   }
 
-  const days = moveDate ? daysUntil(moveDate) : null;
-  const phase = days == null ? null : movePhase(days);
+  const countdown = moveCountdown(moveDate);
+  const phase = countdown?.phase ?? null
   const grouped = useMemo(() => {
     const items = estimate?.checklist ?? [];
     return CATEGORIES.map((category) => ({
@@ -302,6 +392,7 @@ export function Dashboard() {
   }
 
   const currency = estimate?.origin.currency ?? "CAD";
+  const offerCurrency = currencyOf(countries, destinationId) ?? estimate?.destination.currency ?? null;
   const phaseCopy =
     phase === "later"
       ? t("move.phaseLater")
@@ -331,19 +422,19 @@ export function Dashboard() {
             <div className="flex rounded-full border border-border bg-background p-0.5 text-sm">
               <Link
                 href="/"
-                locale="fr"
-                className={`rounded-full px-3 py-1 ${locale === "fr" ? "bg-foreground text-background" : ""}`}
-                hrefLang="fr"
-              >
-                {t("locale.fr")}
-              </Link>
-              <Link
-                href="/"
                 locale="en"
                 className={`rounded-full px-3 py-1 ${locale === "en" ? "bg-foreground text-background" : ""}`}
                 hrefLang="en"
               >
                 {t("locale.en")}
+              </Link>
+              <Link
+                href="/"
+                locale="fr"
+                className={`rounded-full px-3 py-1 ${locale === "fr" ? "bg-foreground text-background" : ""}`}
+                hrefLang="fr"
+              >
+                {t("locale.fr")}
               </Link>
             </div>
           </div>
@@ -394,34 +485,102 @@ export function Dashboard() {
             />
           </div>
           {originId && originId === destinationId ? <p className="mt-3 text-sm text-muted-foreground">{t("sameCity")}</p> : null}
+          {estimate ? (
+            <PlaceClock
+              originLabel={text(estimate.origin.label, locale).split(",")[0] ?? text(estimate.origin.label, locale)}
+              destinationLabel={text(estimate.destination.label, locale).split(",")[0] ?? text(estimate.destination.label, locale)}
+              origin={estimate.places.origin}
+              destination={estimate.places.destination}
+              locale={locale}
+            />
+          ) : null}
         </section>
 
         <section className="mt-14">
           <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">{t("move.kicker")}</p>
           <h2 className="mt-2 font-display text-4xl tracking-tight">{t("move.title")}</h2>
-          <div className="mt-5 grid gap-4 md:grid-cols-[16rem_1fr]">
-            <div>
-              <Label htmlFor="move-date">{t("move.date")}</Label>
-              <Input
-                id="move-date"
-                type="date"
-                className="mt-1.5 h-11 bg-card"
-                value={moveDate}
-                onChange={(event) => mark(() => setMoveDate(event.target.value))}
-              />
+          <div className="mt-5 grid gap-4 md:grid-cols-[18rem_1fr]">
+            <div className="space-y-3">
+              <div className="flex flex-wrap gap-2">
+                {(["season", "year", "date"] as const).map((precision) => (
+                  <Button
+                    key={precision}
+                    variant={movePrecision === precision ? "default" : "outline"}
+                    onClick={() => choosePrecision(precision)}
+                  >
+                    {precision === "season"
+                      ? t("move.precisionSeason")
+                      : precision === "year"
+                        ? t("move.precisionYear")
+                        : t("move.precisionDate")}
+                  </Button>
+                ))}
+              </div>
+              {movePrecision === "date" ? (
+                <div>
+                  <Label htmlFor="move-date">{t("move.date")}</Label>
+                  <Input
+                    id="move-date"
+                    type="date"
+                    className="mt-1.5 h-11 bg-card"
+                    value={countdown?.plan.precision === "date" ? countdown.plan.anchor : ""}
+                    onChange={(event) => mark(() => setMoveDate(event.target.value))}
+                  />
+                </div>
+              ) : (
+                <div className="grid gap-3">
+                  <div>
+                    <Label htmlFor="move-year">{t("move.year")}</Label>
+                    <select
+                      id="move-year"
+                      className="mt-1.5 h-11 w-full rounded-lg border border-input bg-card px-2 text-sm"
+                      value={countdown?.plan.year ?? ""}
+                      onChange={(event) => {
+                        if (event.target.value) chooseYear(Number(event.target.value));
+                      }}
+                    >
+                      <option value="">{t("places.emptyOption")}</option>
+                      {MOVE_YEARS.map((year) => (
+                        <option key={year} value={year}>
+                          {year}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                  {movePrecision === "season" ? (
+                    <div>
+                      <Label htmlFor="move-season">{t("move.season")}</Label>
+                      <select
+                        id="move-season"
+                        className="mt-1.5 h-11 w-full rounded-lg border border-input bg-card px-2 text-sm"
+                        value={countdown?.plan.season ?? ""}
+                        onChange={(event) => {
+                          if (event.target.value) chooseSeason(event.target.value as Season);
+                        }}
+                      >
+                        <option value="">{t("places.emptyOption")}</option>
+                        {SEASONS.map((season) => (
+                          <option key={season} value={season}>
+                            {t(`move.${season}`)}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+                  ) : null}
+                </div>
+              )}
             </div>
             <div className="rounded-2xl border border-border bg-card p-5">
-              {days == null ? (
+              {countdown == null ? (
                 <p className="text-sm text-muted-foreground">{t("move.empty")}</p>
               ) : (
                 <>
                   <p className="font-display text-5xl tabular-nums tracking-tight">
-                    {days >= 0 ? t("move.days", { count: days }) : t("move.past", { count: Math.abs(days) })}
+                    {countdown.mode === "past"
+                      ? t("move.past", { count: Math.abs(countdown.days) })
+                      : t("move.days", { count: countdown.days })}
                   </p>
-                  <p className="mt-1 text-sm text-muted-foreground">
-                    {formatDay(moveDate, locale)}
-                    {days > 0 ? ` · ${t("move.weeks", { count: Math.max(1, Math.round(days / 7)) })}` : ""}
-                  </p>
+                  <p className="mt-1 text-sm text-muted-foreground">{moveCaption(countdown, t, locale)}</p>
                   <p className="mt-4 max-w-xl text-sm leading-relaxed">{phaseCopy}</p>
                 </>
               )}
@@ -453,6 +612,24 @@ export function Dashboard() {
                   }}
                 />
               </div>
+              <div>
+                <Label htmlFor="gross-currency">{t("money.currency")}</Label>
+                <select
+                  id="gross-currency"
+                  className="mt-1.5 h-11 w-full rounded-lg border border-input bg-background px-2 text-sm"
+                  value={grossCurrency}
+                  onChange={(event) => {
+                    currencyTouched.current = true;
+                    mark(() => setGrossCurrency(event.target.value));
+                  }}
+                >
+                  {currencies.map((code) => (
+                    <option key={code} value={code}>
+                      {code}
+                    </option>
+                  ))}
+                </select>
+              </div>
               <label className="flex items-start gap-2 text-sm">
                 <Checkbox
                   className="mt-0.5"
@@ -463,7 +640,7 @@ export function Dashboard() {
               </label>
               {useOffer ? (
                 <div>
-                  <Label htmlFor="offer">{t("money.offer")}</Label>
+                  <Label htmlFor="offer">{offerCurrency ? t("money.offerIn", { currency: offerCurrency }) : t("money.offer")}</Label>
                   <Input
                     id="offer"
                     inputMode="decimal"
@@ -491,30 +668,24 @@ export function Dashboard() {
                     title={text(estimate.origin.label, locale)}
                     tone="origin"
                     result={estimate.tax.origin}
+                    quote={estimate.tax.originFx}
                     locale={locale}
                   />
                   <PayCard
                     title={text(estimate.destination.label, locale)}
                     tone="destination"
                     result={estimate.tax.destination}
+                    quote={estimate.tax.destinationFx}
                     locale={locale}
                   />
                 </div>
               ) : null}
               {estimate?.tax ? (
                 <div className="mt-4 rounded-2xl border border-border bg-card px-4 py-3 text-sm">
-                  <p className="tabular-nums">
-                    {t("money.rate", {
-                      from: estimate.fx.from,
-                      to: estimate.fx.to,
-                      rate: formatNumber(estimate.fx.rate, locale, 4),
-                    })}
-                  </p>
-                  <p className="mt-1 text-muted-foreground">
-                    {fxSourceLabel(estimate.fx.source, t)} · {t("money.asOf", { date: formatDay(estimate.fx.asOf, locale) })}
-                  </p>
-                  <p className="mt-2">{estimate.tax.destinationGrossIsConverted ? t("money.converted") : t("money.offerUsed")}</p>
-                  {estimate.tax.origin.gaps.length + estimate.tax.destination.gaps.length > 0 ? (
+                  <p>{estimate.tax.destinationGrossIsConverted ? t("money.converted") : t("money.offerUsed")}</p>
+                  {estimate.tax.origin.netKnown &&
+                  estimate.tax.destination.netKnown &&
+                  (!estimate.tax.origin.complete || !estimate.tax.destination.complete) ? (
                     <p className="mt-2 text-warn">{t("money.incomplete")}</p>
                   ) : null}
                   <GapList gaps={[...estimate.tax.origin.gaps, ...estimate.tax.destination.gaps]} />
@@ -527,16 +698,35 @@ export function Dashboard() {
         <section className="mt-14">
           <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">{t("col.kicker")}</p>
           <h2 className="mt-2 font-display text-4xl tracking-tight">{t("col.title")}</h2>
-          <div className="mt-4 flex flex-wrap gap-2">
-            {RENT_TIERS.map((tier) => (
-              <Button
-                key={tier}
-                variant={rentTier === tier ? "default" : "outline"}
-                onClick={() => mark(() => setRentTier(tier))}
-              >
-                {tier === "rent_1br_typical" ? t("col.typical") : tier === "rent_1br_asking" ? t("col.asking") : t("col.three")}
-              </Button>
-            ))}
+          <div className="mt-4 space-y-3">
+            <div>
+              <p className="text-xs uppercase tracking-[0.14em] text-muted-foreground">{t("col.home")}</p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {HOUSING_FORMS.map((form) => (
+                  <Button
+                    key={form}
+                    variant={parseRentTier(rentTier).form === form ? "default" : "outline"}
+                    onClick={() => mark(() => setRentTier(`rent_${form}_${parseRentTier(rentTier).bedrooms}`))}
+                  >
+                    {t(`col.form.${form}`)}
+                  </Button>
+                ))}
+              </div>
+            </div>
+            <div>
+              <p className="text-xs uppercase tracking-[0.14em] text-muted-foreground">{t("col.size")}</p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {BEDROOM_COUNTS.map((count) => (
+                  <Button
+                    key={count}
+                    variant={parseRentTier(rentTier).bedrooms === count ? "default" : "outline"}
+                    onClick={() => mark(() => setRentTier(`rent_${parseRentTier(rentTier).form}_${count}`))}
+                  >
+                    {t(`col.bedrooms.${count}`)}
+                  </Button>
+                ))}
+              </div>
+            </div>
           </div>
           {!estimate ? <p className="mt-4 text-sm text-muted-foreground">{t("money.needCities")}</p> : null}
           {estimate ? (
@@ -670,6 +860,22 @@ export function Dashboard() {
                           {text(item.title, locale)}
                         </p>
                         <p className="text-sm text-muted-foreground">{text(item.detail, locale)}</p>
+                        {item.links.length > 0 ? (
+                          <ul className="mt-1 space-y-1">
+                            {item.links.map((link) => (
+                              <li key={link.url}>
+                                <a
+                                  href={link.url}
+                                  target="_blank"
+                                  rel="noreferrer"
+                                  className="text-sm underline decoration-border underline-offset-4"
+                                >
+                                  {text(link.label, locale)}
+                                </a>
+                              </li>
+                            ))}
+                          </ul>
+                        ) : null}
                       </div>
                     </li>
                   ))}
@@ -689,22 +895,168 @@ export function Dashboard() {
   );
 }
 
-function fxSourceLabel(source: EstimateResponse["fx"]["source"], t: ReturnType<typeof useTranslations>) {
-  if (source === "live") return t("money.live");
-  if (source === "cache") return t("money.cache");
-  if (source === "fallback") return t("money.fallback");
-  return t("money.identity");
+function moveCaption(
+  countdown: NonNullable<ReturnType<typeof moveCountdown>>,
+  t: ReturnType<typeof useTranslations>,
+  locale: Locale,
+) {
+  const plan = countdown.plan;
+  const season = plan.season ? t(`move.${plan.season}`) : "";
+  if (plan.precision === "date") {
+    const weeks =
+      countdown.days > 0 ? ` · ${t("move.weeks", { count: Math.max(1, Math.round(countdown.days / 7)) })}` : "";
+    return `${formatDay(plan.anchor, locale)}${weeks}`;
+  }
+  if (countdown.mode === "during" && plan.precision === "season") {
+    return t("move.duringSeason", { season, year: String(plan.year), count: countdown.days });
+  }
+  if (countdown.mode === "during") {
+    return t("move.duringYear", { year: String(plan.year), count: countdown.days });
+  }
+  if (plan.precision === "season") {
+    return t("move.seasonStarts", {
+      season,
+      year: String(plan.year),
+      date: formatDay(plan.anchor, locale),
+    });
+  }
+  return t("move.yearStarts", { year: String(plan.year), date: formatDay(plan.anchor, locale) });
+}
+
+function zoneOffsetMinutes(timeZone: string, date: Date): number | null {
+  try {
+    const name = new Intl.DateTimeFormat("en-US", { timeZone, timeZoneName: "shortOffset", hour: "2-digit" })
+      .formatToParts(date)
+      .find((part) => part.type === "timeZoneName")?.value;
+    if (!name || /^(GMT|UTC)$/.test(name)) return 0;
+    const match = name.match(/([+-])(\d{1,2})(?::(\d{2}))?/);
+    if (!match) return null;
+    const sign = match[1] === "-" ? -1 : 1;
+    return sign * (Number(match[2]) * 60 + Number(match[3] ?? 0));
+  } catch {
+    return null;
+  }
+}
+
+function zoneLabel(timeZone: string, date: Date, locale: Locale): string {
+  try {
+    const generic = new Intl.DateTimeFormat(intlLocale(locale), { timeZone, timeZoneName: "longGeneric" })
+      .formatToParts(date)
+      .find((part) => part.type === "timeZoneName")?.value;
+    const offset = new Intl.DateTimeFormat("en-US", { timeZone, timeZoneName: "shortOffset", hour: "2-digit" })
+      .formatToParts(date)
+      .find((part) => part.type === "timeZoneName")?.value;
+    if (generic && offset) return `${generic} (${offset})`;
+    return generic || timeZone;
+  } catch {
+    return timeZone;
+  }
+}
+
+function localClock(timeZone: string, date: Date, locale: Locale): string {
+  return new Intl.DateTimeFormat(intlLocale(locale), { timeZone, hour: "numeric", minute: "2-digit" }).format(date);
+}
+
+function formatGap(minutes: number): string {
+  const abs = Math.abs(minutes);
+  const hours = Math.floor(abs / 60);
+  const rest = abs % 60;
+  return rest === 0 ? `${hours} h` : `${hours} h ${rest}`;
+}
+
+function formatTemp(value: number, locale: Locale): string {
+  return `${formatNumber(value, locale, 1)} °C`;
+}
+
+function PlaceClock({
+  originLabel,
+  destinationLabel,
+  origin,
+  destination,
+  locale,
+}: {
+  originLabel: string;
+  destinationLabel: string;
+  origin: PlaceClimate;
+  destination: PlaceClimate;
+  locale: Locale;
+}) {
+  const t = useTranslations();
+  const [now, setNow] = useState(() => new Date());
+  useEffect(() => {
+    const handle = window.setInterval(() => setNow(new Date()), 60_000);
+    return () => window.clearInterval(handle);
+  }, []);
+  const originOffset = origin.timezone ? zoneOffsetMinutes(origin.timezone, now) : null;
+  const destinationOffset = destination.timezone ? zoneOffsetMinutes(destination.timezone, now) : null;
+  const gap = originOffset == null || destinationOffset == null ? null : destinationOffset - originOffset;
+  const seasons: (keyof SeasonTemperatures)[] = ["spring", "summer", "autumn", "winter"];
+  return (
+    <div className="mt-5 overflow-x-auto rounded-2xl border border-border bg-card">
+      <table className="w-full min-w-[36rem] text-left text-sm">
+        <caption className="px-4 py-3 text-left font-display text-2xl tracking-tight">{t("clock.title")}</caption>
+        <thead className="border-b border-border text-xs uppercase tracking-[0.14em] text-muted-foreground">
+          <tr>
+            <th className="px-4 py-2 font-medium" />
+            <th className="px-4 py-2 font-medium">{originLabel}</th>
+            <th className="px-4 py-2 font-medium">{destinationLabel}</th>
+            <th className="px-4 py-2 font-medium">{t("clock.difference")}</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr className="border-b border-border/70">
+            <th className="px-4 py-3 text-left font-medium">{t("clock.zone")}</th>
+            <td className="px-4 py-3">{origin.timezone ? zoneLabel(origin.timezone, now, locale) : t("clock.noZone")}</td>
+            <td className="px-4 py-3">{destination.timezone ? zoneLabel(destination.timezone, now, locale) : t("clock.noZone")}</td>
+            <td className="px-4 py-3 tabular-nums">
+              {gap == null
+                ? "—"
+                : gap === 0
+                  ? t("clock.same")
+                  : gap > 0
+                    ? t("clock.ahead", { gap: formatGap(gap), place: destinationLabel })
+                    : t("clock.behind", { gap: formatGap(gap), place: destinationLabel })}
+            </td>
+          </tr>
+          <tr className="border-b border-border/70">
+            <th className="px-4 py-3 text-left font-medium">{t("clock.local")}</th>
+            <td className="px-4 py-3 tabular-nums">{origin.timezone ? localClock(origin.timezone, now, locale) : "—"}</td>
+            <td className="px-4 py-3 tabular-nums">{destination.timezone ? localClock(destination.timezone, now, locale) : "—"}</td>
+            <td className="px-4 py-3 text-muted-foreground">—</td>
+          </tr>
+          {seasons.map((season) => {
+            const left = origin.temperatureC?.[season];
+            const right = destination.temperatureC?.[season];
+            const delta = left == null || right == null ? null : right - left;
+            return (
+              <tr key={season} className="border-b border-border/70 last:border-0">
+                <th className="px-4 py-3 text-left font-medium">{t(`move.${season}`)}</th>
+                <td className="px-4 py-3 tabular-nums">{left == null ? "—" : formatTemp(left, locale)}</td>
+                <td className="px-4 py-3 tabular-nums">{right == null ? "—" : formatTemp(right, locale)}</td>
+                <td className="px-4 py-3 tabular-nums">
+                  {delta == null ? "—" : `${delta > 0 ? "+" : ""}${formatNumber(delta, locale, 1)} °C`}
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <p className="px-4 py-3 text-xs text-muted-foreground">{t("clock.source")}</p>
+    </div>
+  );
 }
 
 function PayCard({
   title,
   tone,
   result,
+  quote,
   locale,
 }: {
   title: string;
   tone: "origin" | "destination";
   result: PlaceTaxResult;
+  quote: FxQuote;
   locale: Locale;
 }) {
   const t = useTranslations("money");
@@ -714,21 +1066,47 @@ function PayCard({
       <div className={`h-1.5 ${tone === "origin" ? "bg-origin" : "bg-dest"}`} />
       <div className="p-4">
       <h3 className="text-sm text-muted-foreground">{title}</h3>
-      <p className="mt-2 font-display text-3xl tabular-nums tracking-tight break-words sm:text-4xl">
-        {formatMoney(place.takeHome, place.currency, locale)}
-      </p>
+      <dl className="mt-3 space-y-3">
+        <div>
+          <dt className="text-xs uppercase tracking-[0.14em] text-muted-foreground">{t("grossRow")}</dt>
+          <dd className="font-display text-3xl tabular-nums tracking-tight break-words sm:text-4xl">
+            {formatMoney(place.grossAnnual, place.currency, locale)}
+          </dd>
+        </div>
+        <div>
+          <dt className="text-xs uppercase tracking-[0.14em] text-muted-foreground">{t("netRow")}</dt>
+          <dd className={place.netKnown ? "font-display text-3xl tabular-nums tracking-tight break-words sm:text-4xl" : "mt-1 text-sm text-warn"}>
+            {place.netKnown ? formatMoney(place.takeHome, place.currency, locale) : t("netUnavailable")}
+          </dd>
+        </div>
+      </dl>
+      <div className="mt-4 border-t border-border pt-3">
+        <p className="text-sm tabular-nums">
+          {t("rate", { from: quote.from, to: quote.to, rate: formatNumber(quote.rate, locale, 4) })}
+        </p>
+        <p className="mt-1 text-xs text-muted-foreground">
+          {quote.source === "live"
+            ? t("live")
+            : quote.source === "cache"
+              ? t("cache")
+              : quote.source === "fallback"
+                ? t("fallback")
+                : t("identity")}
+          {" · "}
+          {t("asOf", { date: formatDay(quote.asOf, locale) })}
+        </p>
+      </div>
       {place.rulesets.some((ruleset) => ruleset.noIncomeTax) ? (
         <p className="mt-2 text-sm">{t("none")}</p>
       ) : null}
-      <p className="text-sm text-muted-foreground">
-        {t("monthly")} {formatMoney(place.monthlyTakeHome, place.currency, locale)} · {t("effective")}{" "}
-        {formatPercent(place.effectiveRate, locale)}
-      </p>
+      {place.netKnown ? (
+        <p className="text-sm text-muted-foreground">
+          {t("monthly")} {formatMoney(place.monthlyTakeHome, place.currency, locale)} · {t("effective")}{" "}
+          {formatPercent(place.effectiveRate, locale)}
+        </p>
+      ) : null}
+      {place.netKnown ? (
       <dl className="mt-4 space-y-1 text-sm tabular-nums">
-        <div className="flex justify-between gap-3">
-          <dt>{t("grossRow")}</dt>
-          <dd>{formatMoney(place.grossAnnual, place.currency, locale, 2)}</dd>
-        </div>
         <div className="flex justify-between gap-3">
           <dt>{t("incomeTax")}</dt>
           <dd>{formatMoney(place.incomeTax, place.currency, locale, 2)}</dd>
@@ -738,7 +1116,9 @@ function PayCard({
           <dd>{formatMoney(place.social, place.currency, locale, 2)}</dd>
         </div>
       </dl>
-      {!place.complete ? <p className="mt-3 text-xs text-warn">{t("incomplete")}</p> : null}
+      ) : null}
+      {place.netKnown && !place.complete ? <p className="mt-3 text-xs text-warn">{t("incomplete")}</p> : null}
+      {place.netKnown ? (
       <details className="mt-4 text-sm">
         <summary className="cursor-pointer text-muted-foreground">{t("details")}</summary>
         <ul className="mt-3 space-y-2">
@@ -789,6 +1169,7 @@ function PayCard({
           </div>
         ) : null}
       </details>
+      ) : null}
       </div>
     </article>
   );

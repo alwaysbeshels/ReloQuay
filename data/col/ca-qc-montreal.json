@@ -39,8 +39,11 @@
   ],
   "items": [
     {
-      "id": "rent_1br_typical",
-      "label": { "en": "1-bedroom, typical occupied rent", "fr": "1 chambre, loyer occupé typique" },
+      "id": "rent_condo_1",
+      "label": {
+        "en": "Condo, 1 bedroom",
+        "fr": "Condo, 1 chambre"
+      },
       "monthly": 1131,
       "quality": "official",
       "sourceId": "cmhc-rms-2025",
@@ -52,7 +55,10 @@
     },
     {
       "id": "rent_1br_asking",
-      "label": { "en": "1-bedroom, asking rent", "fr": "1 chambre, loyer demandé" },
+      "label": {
+        "en": "1-bedroom, asking rent",
+        "fr": "1 chambre, loyer demandé"
+      },
       "monthly": 1480,
       "quality": "official",
       "sourceId": "statcan-asking-2026",
@@ -63,8 +69,11 @@
       }
     },
     {
-      "id": "rent_3br_typical",
-      "label": { "en": "3-bedroom or more, typical occupied rent", "fr": "3 chambres et plus, loyer occupé typique" },
+      "id": "rent_condo_3",
+      "label": {
+        "en": "Condo, 3 bedrooms",
+        "fr": "Condo, 3 chambres"
+      },
       "monthly": 1625,
       "quality": "official",
       "sourceId": "cmhc-rms-2025",
@@ -76,7 +85,10 @@
     },
     {
       "id": "transport_pass",
-      "label": { "en": "Monthly transit pass", "fr": "Titre de transport mensuel" },
+      "label": {
+        "en": "Monthly transit pass",
+        "fr": "Titre de transport mensuel"
+      },
       "monthly": 110,
       "quality": "official",
       "sourceId": "stm-2026-07",
@@ -88,7 +100,10 @@
     },
     {
       "id": "groceries",
-      "label": { "en": "Groceries", "fr": "Épicerie" },
+      "label": {
+        "en": "Groceries",
+        "fr": "Épicerie"
+      },
       "monthly": 450,
       "quality": "sample",
       "sourceId": "reloquay-sample",
@@ -99,8 +114,11 @@
       }
     },
     {
-      "id": "utilities",
-      "label": { "en": "Utilities", "fr": "Électricité et chauffage" },
+      "id": "utilities_electric_heat",
+      "label": {
+        "en": "Electricity and heating",
+        "fr": "Électricité et chauffage"
+      },
       "monthly": 150,
       "quality": "sample",
       "sourceId": "reloquay-sample",
@@ -111,15 +129,18 @@
       }
     },
     {
-      "id": "internet",
-      "label": { "en": "Home internet", "fr": "Internet à la maison" },
+      "id": "telecom_internet_mobile",
+      "label": {
+        "en": "Internet and mobile phone",
+        "fr": "Internet et téléphonie cellulaire"
+      },
       "monthly": 70,
       "quality": "sample",
       "sourceId": "reloquay-sample",
       "basket": "baseline",
       "note": {
-        "en": "Sample placeholder.",
-        "fr": "Exemple."
+        "en": "Home internet only. The mobile phone bill is not in this figure.",
+        "fr": "Internet à la maison seulement. Le forfait cellulaire n'est pas dans ce chiffre."
       }
     }
   ]

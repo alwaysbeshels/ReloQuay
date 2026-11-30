@@ -1,0 +1,44 @@
+{
+  "code": "PW",
+  "iso3": "PLW",
+  "name": {
+    "en": "Palau",
+    "fr": "Palaos"
+  },
+  "currency": "USD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "PW-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "pw-nat-ngerulmud",
+          "name": {
+            "en": "Ngerulmud",
+            "fr": "Ngerulmud"
+          },
+          "aliases": [
+            "Melekeok"
+          ],
+          "metro": null,
+          "lat": 7.50077,
+          "lon": 134.6238
+        }
+      ]
+    }
+  ]
+}

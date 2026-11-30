@@ -40,6 +40,10 @@ export function LocationField({
   const t = useTranslations("places");
   const locale = useLocale() as Locale;
   const rows = useMemo(() => flatten(countries), [countries]);
+  const orderedCountries = useMemo(
+    () => [...countries].sort((a, b) => a.name[locale].localeCompare(b.name[locale], locale)),
+    [countries, locale],
+  );
   const selected = rows.find((row) => row.id === cityId) ?? null;
   const [countryCode, setCountryCode] = useState(selected?.country.code ?? "");
   const [divisionCode, setDivisionCode] = useState(selected?.division.code ?? "");
@@ -163,7 +167,7 @@ export function LocationField({
             }}
           >
             <option value="">{t("emptyOption")}</option>
-            {countries.map((item) => (
+            {orderedCountries.map((item) => (
               <option key={item.code} value={item.code}>
                 {item.name[locale]}
               </option>

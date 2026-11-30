@@ -1,0 +1,42 @@
+{
+  "code": "HT",
+  "iso3": "HTI",
+  "name": {
+    "en": "Haiti",
+    "fr": "Haïti"
+  },
+  "currency": "HTG",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "HT-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "ht-nat-port-au-prince",
+          "name": {
+            "en": "Port-au-Prince",
+            "fr": "Port-au-Prince"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 18.54349,
+          "lon": -72.33881
+        }
+      ]
+    }
+  ]
+}

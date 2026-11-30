@@ -1,0 +1,42 @@
+{
+  "code": "AM",
+  "iso3": "ARM",
+  "name": {
+    "en": "Armenia",
+    "fr": "Arménie"
+  },
+  "currency": "AMD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "AM-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "am-nat-yerevan",
+          "name": {
+            "en": "Yerevan",
+            "fr": "Yerevan"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 40.17765,
+          "lon": 44.5126
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "PT",
+  "iso3": "PRT",
+  "name": {
+    "en": "Portugal",
+    "fr": "Portugal"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "PT-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "pt-nat-lisbon",
+          "name": {
+            "en": "Lisbon",
+            "fr": "Lisbon"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 38.72509,
+          "lon": -9.1498
+        }
+      ]
+    }
+  ]
+}

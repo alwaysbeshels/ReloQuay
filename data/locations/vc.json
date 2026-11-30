@@ -1,0 +1,42 @@
+{
+  "code": "VC",
+  "iso3": "VCT",
+  "name": {
+    "en": "St. Vincent & Grenadines",
+    "fr": "Saint-Vincent-et-les Grenadines"
+  },
+  "currency": "XCD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "VC-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "vc-nat-kingstown",
+          "name": {
+            "en": "Kingstown",
+            "fr": "Kingstown"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 13.15527,
+          "lon": -61.22742
+        }
+      ]
+    }
+  ]
+}

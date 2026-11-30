@@ -1,0 +1,42 @@
+{
+  "code": "CY",
+  "iso3": "CYP",
+  "name": {
+    "en": "Cyprus",
+    "fr": "Chypre"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "CY-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "cy-nat-nicosia",
+          "name": {
+            "en": "Nicosia",
+            "fr": "Nicosia"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 35.17284,
+          "lon": 33.35397
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "SZ",
+  "iso3": "SWZ",
+  "name": {
+    "en": "Eswatini",
+    "fr": "Eswatini"
+  },
+  "currency": "SZL",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "SZ-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "sz-nat-mbabane",
+          "name": {
+            "en": "Mbabane",
+            "fr": "Mbabane"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": -26.31667,
+          "lon": 31.13333
+        }
+      ]
+    }
+  ]
+}

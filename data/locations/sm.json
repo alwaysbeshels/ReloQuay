@@ -1,0 +1,42 @@
+{
+  "code": "SM",
+  "iso3": "SMR",
+  "name": {
+    "en": "San Marino",
+    "fr": "Saint-Marin"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "SM-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "sm-nat-san-marino",
+          "name": {
+            "en": "San Marino",
+            "fr": "San Marino"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 43.93667,
+          "lon": 12.44639
+        }
+      ]
+    }
+  ]
+}

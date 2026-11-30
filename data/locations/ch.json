@@ -12,8 +12,8 @@
   },
   "divisionCoverage": "partial",
   "coverageNote": {
-    "en": "Starter set of cantons, not all 26. Add the others in data/locations/ch.json.",
-    "fr": "Jeu de départ de cantons, pas les 26. Ajoutez les autres dans data/locations/ch.json."
+    "en": "Starter set of cantons, not all 26. Add the others in data/locations/ch.json. The largest city is listed for each division that had none.",
+    "fr": "Jeu de départ de cantons, pas les 26. Ajoutez les autres dans data/locations/ch.json. La plus grande ville est indiquée pour chaque division qui n'en avait pas."
   },
   "divisions": [
     {
@@ -49,7 +49,21 @@
         "fr": "Berne"
       },
       "type": "canton",
-      "cities": []
+      "cities": [
+        {
+          "id": "ch-be-bern",
+          "name": {
+            "en": "Bern",
+            "fr": "Bern"
+          },
+          "aliases": [
+            "Bern"
+          ],
+          "metro": null,
+          "lat": 46.94809,
+          "lon": 7.44744
+        }
+      ]
     },
     {
       "code": "GE",
@@ -84,7 +98,21 @@
         "fr": "Vaud"
       },
       "type": "canton",
-      "cities": []
+      "cities": [
+        {
+          "id": "ch-vd-lausanne",
+          "name": {
+            "en": "Lausanne",
+            "fr": "Lausanne"
+          },
+          "aliases": [
+            "Lausanne"
+          ],
+          "metro": null,
+          "lat": 46.516,
+          "lon": 6.63282
+        }
+      ]
     },
     {
       "code": "BS",
@@ -94,7 +122,21 @@
         "fr": "Bâle-Ville"
       },
       "type": "canton",
-      "cities": []
+      "cities": [
+        {
+          "id": "ch-bs-basel",
+          "name": {
+            "en": "Basel",
+            "fr": "Basel"
+          },
+          "aliases": [
+            "Basel"
+          ],
+          "metro": null,
+          "lat": 47.55839,
+          "lon": 7.57327
+        }
+      ]
     },
     {
       "code": "TI",
@@ -104,7 +146,21 @@
         "fr": "Tessin"
       },
       "type": "canton",
-      "cities": []
+      "cities": [
+        {
+          "id": "ch-ti-lugano",
+          "name": {
+            "en": "Lugano",
+            "fr": "Lugano"
+          },
+          "aliases": [
+            "Lugano"
+          ],
+          "metro": null,
+          "lat": 46.01008,
+          "lon": 8.96004
+        }
+      ]
     }
   ]
 }

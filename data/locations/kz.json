@@ -1,0 +1,44 @@
+{
+  "code": "KZ",
+  "iso3": "KAZ",
+  "name": {
+    "en": "Kazakhstan",
+    "fr": "Kazakhstan"
+  },
+  "currency": "KZT",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "KZ-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "kz-nat-astana",
+          "name": {
+            "en": "Astana",
+            "fr": "Astana"
+          },
+          "aliases": [
+            "Nur-Sultan"
+          ],
+          "metro": null,
+          "lat": 51.1801,
+          "lon": 71.44598
+        }
+      ]
+    }
+  ]
+}

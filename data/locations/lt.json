@@ -1,0 +1,42 @@
+{
+  "code": "LT",
+  "iso3": "LTU",
+  "name": {
+    "en": "Lithuania",
+    "fr": "Lituanie"
+  },
+  "currency": "EUR",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "LT-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "lt-nat-vilnius",
+          "name": {
+            "en": "Vilnius",
+            "fr": "Vilnius"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 54.68916,
+          "lon": 25.2798
+        }
+      ]
+    }
+  ]
+}

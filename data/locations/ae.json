@@ -46,7 +46,21 @@
         "fr": "Ajman"
       },
       "type": "emirate",
-      "cities": []
+      "cities": [
+        {
+          "id": "ae-aj-ajman",
+          "name": {
+            "en": "Ajman",
+            "fr": "Ajman"
+          },
+          "aliases": [
+            "Ajman"
+          ],
+          "metro": null,
+          "lat": 25.40177,
+          "lon": 55.47878
+        }
+      ]
     },
     {
       "code": "DU",
@@ -82,7 +96,21 @@
         "fr": "Foudjaïrah"
       },
       "type": "emirate",
-      "cities": []
+      "cities": [
+        {
+          "id": "ae-fu-fujairah",
+          "name": {
+            "en": "Fujairah",
+            "fr": "Fujairah"
+          },
+          "aliases": [
+            "Fujairah"
+          ],
+          "metro": null,
+          "lat": 25.11641,
+          "lon": 56.34141
+        }
+      ]
     },
     {
       "code": "RK",
@@ -92,7 +120,21 @@
         "fr": "Ras el Khaïmah"
       },
       "type": "emirate",
-      "cities": []
+      "cities": [
+        {
+          "id": "ae-rk-rasalkhaimah",
+          "name": {
+            "en": "Ras Al Khaimah",
+            "fr": "Ras Al Khaimah"
+          },
+          "aliases": [
+            "Ras Al Khaimah"
+          ],
+          "metro": null,
+          "lat": 25.78953,
+          "lon": 55.9432
+        }
+      ]
     },
     {
       "code": "SH",
@@ -127,7 +169,21 @@
         "fr": "Oumm al Qaïwaïn"
       },
       "type": "emirate",
-      "cities": []
+      "cities": [
+        {
+          "id": "ae-uq-ummalquwaincity",
+          "name": {
+            "en": "Umm Al Quwain City",
+            "fr": "Umm Al Quwain City"
+          },
+          "aliases": [
+            "Umm Al Quwain City"
+          ],
+          "metro": null,
+          "lat": 25.56473,
+          "lon": 55.55517
+        }
+      ]
     }
   ]
 }

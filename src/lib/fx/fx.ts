@@ -9,6 +9,10 @@ const liveUrl = "https://latest.currency-api.pages.dev/v1/currencies/usd.min.jso
 
 let memory: RateBook | null = null;
 
+export function listCurrencyCodes(): string[] {
+  return Object.keys(loadFallbackBook().rates).sort();
+}
+
 export function loadFallbackBook(): RateBook {
   const parsed = JSON.parse(fs.readFileSync(fallbackPath, "utf8")) as {
     asOf: string;
@@ -62,11 +66,11 @@ async function fetchLive(): Promise<RateBook | null> {
     clearTimeout(timer);
     if (!response.ok) return null;
     const body = (await response.json()) as { date: string; usd: Record<string, number> };
-    const wanted = ["usd", "cad", "aed", "eur", "gbp", "chf", "sgd", "jpy", "aud"];
     const rates: Record<string, number> = { USD: 1 };
-    for (const code of wanted) {
-      const value = body.usd[code];
-      if (typeof value === "number") rates[code.toUpperCase()] = value;
+    for (const [code, value] of Object.entries(body.usd)) {
+      if (typeof value === "number" && Number.isFinite(value) && value > 0) {
+        rates[code.toUpperCase()] = value;
+      }
     }
     const book: RateBook = {
       asOf: body.date,

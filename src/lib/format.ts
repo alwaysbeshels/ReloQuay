@@ -5,12 +5,9 @@ export function intlLocale(locale: Locale): string {
 }
 
 export function formatMoney(amount: number, currency: string, locale: Locale, digits = 0): string {
-  return new Intl.NumberFormat(intlLocale(locale), {
-    style: "currency",
-    currency,
-    minimumFractionDigits: digits,
-    maximumFractionDigits: digits,
-  }).format(amount);
+  const code = currency.trim().toUpperCase();
+  const number = formatNumber(amount, locale, digits);
+  return code ? `${number} ${code}` : number;
 }
 
 export function formatNumber(amount: number, locale: Locale, digits = 0): string {

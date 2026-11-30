@@ -1,0 +1,42 @@
+{
+  "code": "SR",
+  "iso3": "SUR",
+  "name": {
+    "en": "Suriname",
+    "fr": "Suriname"
+  },
+  "currency": "SRD",
+  "divisionLabel": {
+    "en": "Division",
+    "fr": "Division"
+  },
+  "divisionCoverage": "partial",
+  "coverageNote": {
+    "en": "Only the capital is listed, under its GeoNames name. Other cities and tax rules are not loaded yet.",
+    "fr": "Seule la capitale est listée, sous son nom GeoNames. Les autres villes et les règles d'impôt ne sont pas encore chargées."
+  },
+  "divisions": [
+    {
+      "code": "NAT",
+      "iso": "SR-NAT",
+      "name": {
+        "en": "Capital only",
+        "fr": "Capitale seulement"
+      },
+      "type": "unspecified",
+      "cities": [
+        {
+          "id": "sr-nat-paramaribo",
+          "name": {
+            "en": "Paramaribo",
+            "fr": "Paramaribo"
+          },
+          "aliases": [],
+          "metro": null,
+          "lat": 5.86638,
+          "lon": -55.16682
+        }
+      ]
+    }
+  ]
+}
