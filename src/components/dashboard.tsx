@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
+import { BrandLogo } from "@/components/brand-logo";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
@@ -410,12 +411,9 @@ export function Dashboard() {
     <>
       <header className="border-b border-border/80 bg-card/80 backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-4 md:px-6">
-          <div className="flex items-center gap-3">
-            <span className="grid size-9 place-items-center rounded-md bg-foreground font-display text-[11px] font-semibold tracking-tight text-background">RQ</span>
-            <div>
-              <p className="font-display text-xl leading-none tracking-tight">{t("brand")}</p>
-              <p className="mt-1 max-w-md text-sm text-muted-foreground">{t("tagline")}</p>
-            </div>
+          <div className="min-w-0">
+            <BrandLogo tone="on-light" priority className="h-10 sm:h-12" />
+            <p className="mt-1.5 max-w-md text-sm text-muted-foreground">{t("tagline")}</p>
           </div>
           <div className="flex items-center gap-2">
             {saved ? <span className="text-xs text-muted-foreground">{t("states.saved")}</span> : null}
