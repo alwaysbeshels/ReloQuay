@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { getColSnapshot, sourceById } from "@/lib/col/load";
+import { withElectricity } from "@/lib/col/power";
 import { selectChecklist } from "@/lib/checklist/select";
 import { getFxQuote, loadFallbackBook } from "@/lib/fx/fx";
 import { findCity } from "@/lib/locations/load";
@@ -58,7 +59,8 @@ function costView(
   currency: string,
 ): { view: PlaceCostView; snapshotItems: ReturnType<typeof getColSnapshot> } {
   const loaded = getColSnapshot(cityId);
-  if (!loaded.snapshot) {
+  const adjusted = loaded.snapshot ? withElectricity(loaded.snapshot, cityId, cityId.slice(0, 2).toUpperCase(), rentTier) : null;
+  if (!adjusted) {
     return {
       view: {
         cityId,
@@ -72,10 +74,10 @@ function costView(
         sampleCount: 0,
         sources: [],
       },
-      snapshotItems: loaded,
+      snapshotItems: { ...loaded, snapshot: adjusted },
     };
   }
-  const snapshot = loaded.snapshot;
+  const snapshot = adjusted;
   const rent = snapshot.items.find((item) => item.id === rentTier);
   const baseline = snapshot.items.filter((item) => item.basket === "baseline");
   const gaps: Gap[] = [];
@@ -89,7 +91,9 @@ function costView(
   }
   // A published ex-rent bundle already includes utilities. Don't add the planning lines on top of it.
   const bundled = snapshot.items.some((item) => item.id === "living_ex_rent");
-  const counted = baseline.filter((item) => !(bundled && item.sourceId === "wb-price-level"));
+  const counted = baseline.filter(
+    (item) => !(bundled && (item.sourceId === "wb-price-level" || item.sourceId === "global-petrol-prices-household")),
+  );
   const baselineMonthly = roundCents(counted.reduce((total, item) => total + item.monthly, 0));
   const selected = rent?.monthly ?? null;
   return {
@@ -105,7 +109,7 @@ function costView(
       sampleCount: snapshot.items.filter((item) => item.quality === "sample").length,
       sources: snapshot.sources,
     },
-    snapshotItems: loaded,
+    snapshotItems: { ...loaded, snapshot },
   };
 }
 

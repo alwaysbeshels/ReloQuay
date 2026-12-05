@@ -16,7 +16,7 @@ Il faut Node.js 22 ou plus récent (SQLite est fourni par Node, sans compilation
 npm install && npm run dev
 ```
 
-L'application écoute sur [http://127.0.0.1:4317](http://127.0.0.1:4317).
+L'application écoute sur [http://127.0.0.1:4327](http://127.0.0.1:4327).
 
 | Commande | Rôle |
 | --- | --- |

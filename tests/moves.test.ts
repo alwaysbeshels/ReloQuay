@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { getColSnapshot } from "@/lib/col/load";
+import { electricityBill } from "@/lib/col/power";
 import { buildEstimate, loadExamples } from "@/lib/estimate";
 import { crossRate, loadFallbackBook } from "@/lib/fx/fx";
 import { formatMoney } from "@/lib/format";
@@ -233,7 +234,27 @@ describe("world country list", () => {
     const brasiliaPower = estimate.col.lines.find((line) => line.id === "utilities_electric_heat");
     expect(brasiliaPower?.destinationMonthly).toBeGreaterThan(0);
     expect(brasiliaPower?.quality).toBe("sample");
-    expect(brasiliaPower?.originMonthly).toBe(150);
+    expect(brasiliaPower?.originMonthly).not.toBe(brasiliaPower?.destinationMonthly);
+  });
+});
+
+describe("electricity follows the home and the city", () => {
+  const bill = (cityId: string, country: string, currency: string, tier: "rent_condo_studio" | "rent_condo_1" | "rent_condo_3" | "rent_house_3") =>
+    electricityBill(cityId, country, currency, tier)?.monthly ?? 0;
+
+  it("charges a studio less than a three-bedroom, and a cold city more than a mild one", () => {
+    const studio = bill("ca-qc-montreal", "CA", "CAD", "rent_condo_studio");
+    const oneBed = bill("ca-qc-montreal", "CA", "CAD", "rent_condo_1");
+    const threeBed = bill("ca-qc-montreal", "CA", "CAD", "rent_condo_3");
+    const house = bill("ca-qc-montreal", "CA", "CAD", "rent_house_3");
+    expect(studio).toBeGreaterThan(0);
+    expect(studio).toBeLessThan(oneBed);
+    expect(oneBed).toBeLessThan(threeBed);
+    expect(threeBed).toBeLessThan(house);
+    expect(bill("ca-mb-winnipeg", "CA", "CAD", "rent_condo_1")).toBeGreaterThan(
+      bill("ca-bc-vancouver", "CA", "CAD", "rent_condo_1"),
+    );
+    expect(bill("ae-du-dubai", "AE", "AED", "rent_condo_1")).not.toBe(oneBed);
   });
 });
 

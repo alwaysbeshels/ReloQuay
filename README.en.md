@@ -16,7 +16,7 @@ Node.js 22 or newer. SQLite ships with Node, so nothing native has to compile.
 npm install && npm run dev
 ```
 
-The app listens on [http://127.0.0.1:4317](http://127.0.0.1:4317).
+The app listens on [http://127.0.0.1:4327](http://127.0.0.1:4327).
 
 | Command | What it does |
 | --- | --- |
