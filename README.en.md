@@ -24,13 +24,13 @@ The app listens on [http://127.0.0.1:4327](http://127.0.0.1:4327).
 | `npm run lint` | ESLint |
 | `npm run build` | Production build |
 
-No account and no API key. Exchange rates come from a public feed; if it does not answer, `data/fx/fallback.json` (rates of 29 November 2026) is used. The current move is stored in `data/runtime/reloquay.db`, which is not committed.
+No account and no API key. Exchange rates come from a public feed; if it does not answer, `data/fx/fallback.json` (rates of 29 November 2026) is used. The current move (cities, salary, date, checked boxes) stays in the browser, under the key `reloquay.plan`. Another visitor has their own.
 
 ## Stack
 
 Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS 4, shadcn/ui, next-intl, Vitest, and SQLite through `node:sqlite`.
 
-Reference data stays as JSON under `data/`. It can be read, diffed, and extended without a migration. SQLite only holds what belongs to this machine: the move, the checked boxes, and today's FX cache. No Docker. `npm install && npm run dev` is the setup.
+Reference data stays as JSON under `data/`. It can be read, diffed, and extended without a migration. SQLite only holds today's FX cache, in `data/runtime/reloquay.db`, which is not committed. No Docker. `npm install && npm run dev` is the setup.
 
 ## Architecture
 
@@ -112,7 +112,7 @@ A country with no personal income tax, such as the UAE, says so in the file (`di
 
 ## Boundary for a job-application tracker
 
-ReloQuay does not store applications, interviews, or resumes. Another project reads the move:
+ReloQuay does not store applications, interviews, or resumes. The dashboard move lives in the browser. Another project can still read a plan stored on the machine through the API:
 
 - `GET /api/v1/extension` describes the contract (version 1, read-only).
 - `GET /api/v1/relocation-context?planId=` returns the cities, the date, the gross amounts, and take-home.
@@ -173,9 +173,9 @@ Currency units per 1 USD. The dirham is at the official peg of 3.6725 per dollar
 
 Each item has a `when`: always, international, same country, division change, origin country or division, destination country or division. Present conditions are combined. Ejari appears only for the emirate of Dubai. Abu Dhabi has its own line.
 
-### Local move — SQLite
+### Move — browser
 
-`plans` (cities, date, gross amounts, rent tier) and `checklist` (ticks). One machine, no account.
+Cities, date, gross amounts, rent tier, and checked boxes live in `localStorage` (`reloquay.plan`). Each browser has its own move. None of that is sent to the server.
 
 ## Add a city
 

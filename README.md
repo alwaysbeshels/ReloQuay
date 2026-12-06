@@ -24,13 +24,13 @@ L'application écoute sur [http://127.0.0.1:4327](http://127.0.0.1:4327).
 | `npm run lint` | ESLint |
 | `npm run build` | Build de production |
 
-Aucun compte, aucune clé d'API. Les taux de change viennent d'un flux public ; s'il ne répond pas, le fichier `data/fx/fallback.json` (cours du 29 novembre 2026) prend le relais. Le trajet en cours est écrit dans `data/runtime/reloquay.db`, qui n'est pas versionné.
+Aucun compte, aucune clé d'API. Les taux de change viennent d'un flux public ; s'il ne répond pas, le fichier `data/fx/fallback.json` (cours du 29 novembre 2026) prend le relais. Le trajet en cours (villes, salaire, date, cases cochées) reste dans le navigateur, sous la clé `reloquay.plan`. Un autre visiteur a le sien.
 
 ## Pile
 
 Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS 4, shadcn/ui, next-intl, Vitest, et SQLite via `node:sqlite`.
 
-Les données de référence restent des fichiers JSON dans `data/`. On les relit, on les diff, on en ajoute un sans migration. SQLite ne garde que ce qui est personnel à la machine : le trajet, les cases cochées, et le cache de change du jour. Pas de Docker : `npm install && npm run dev` suffit.
+Les données de référence restent des fichiers JSON dans `data/`. On les relit, on les diff, on en ajoute un sans migration. SQLite ne garde que le cache de change du jour, dans `data/runtime/reloquay.db`, qui n'est pas versionné. Pas de Docker : `npm install && npm run dev` suffit.
 
 ## Architecture
 
@@ -112,7 +112,7 @@ Un pays sans impôt sur le revenu, comme les Émirats, le dit dans le fichier (`
 
 ## Frontière pour un suivi de candidatures
 
-ReloQuay ne stocke ni candidatures, ni entretiens, ni CV. Un autre projet lit le trajet :
+ReloQuay ne stocke ni candidatures, ni entretiens, ni CV. Le trajet du tableau est dans le navigateur. Un autre projet peut encore lire un plan posé sur la machine par l'API :
 
 - `GET /api/v1/extension` décrit le contrat (version 1, lecture seule).
 - `GET /api/v1/relocation-context?planId=` renvoie les villes, la date, les bruts et les nets.
@@ -173,9 +173,9 @@ Unités de devise pour 1 USD. Le dirham est au cours officiel de 3,6725 pour 1 d
 
 Chaque entrée a un `when` : toujours, international, même pays, changement de division, pays ou division d'origine, pays ou division d'arrivée. Les conditions présentes s'additionnent. Ejari n'apparaît que pour l'émirat de Dubaï ; Abou Dhabi a sa propre ligne.
 
-### Trajet local — SQLite
+### Trajet — navigateur
 
-`plans` (villes, date, bruts, palier de loyer) et `checklist` (cases cochées). Une machine, pas de compte.
+Villes, date, bruts, palier de loyer et cases cochées sont dans `localStorage` (`reloquay.plan`). Chaque navigateur a son trajet. Rien de tout cela n'est envoyé au serveur.
 
 ## Ajouter une ville
 

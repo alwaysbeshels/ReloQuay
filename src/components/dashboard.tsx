@@ -9,6 +9,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { LocationField } from "@/components/location-field";
 import { Link } from "@/i18n/navigation";
+import { clearBrowserPlan, readBrowserPlan, writeBrowserPlan, type BrowserPlan } from "@/lib/browser-plan";
 import { formatDay, formatMoney, formatNumber, formatPercent, intlLocale } from "@/lib/format";
 import { BEDROOM_COUNTS, HOUSING_FORMS, parseRentTier, type RentTier } from "@/lib/housing";
 import { encodeMovePlan, moveCountdown, parseMovePlan, SEASONS, type MovePrecision, type Season } from "@/lib/move";
@@ -27,19 +28,6 @@ import type {
   SeasonTemperatures,
   TaxLine,
 } from "@/lib/types";
-
-type SavedPlan = {
-  id: string;
-  originCityId: string | null;
-  destinationCityId: string | null;
-  moveDate: string | null;
-  grossAnnual: number | null;
-  grossCurrency: string | null;
-  destinationGrossAnnual: number | null;
-  useDestinationGross: boolean;
-  rentTier: string;
-  checklist: Record<string, boolean>;
-};
 
 const CATEGORIES = ["documents", "status", "housing", "money", "health", "admin", "arrival", "work"];
 const MOVE_YEARS = Array.from({ length: 8 }, (_, index) => new Date().getFullYear() + index);
@@ -100,7 +88,7 @@ export function Dashboard() {
   const [countries, setCountries] = useState<Country[] | null>(null);
   const [currencies, setCurrencies] = useState<string[]>(["USD", "CAD", "AED", "EUR"]);
   const [examples, setExamples] = useState<ExampleMove[]>([]);
-  const [planId, setPlanId] = useState<string | null>(null);
+  const [hasPlan, setHasPlan] = useState(false);
   const [originId, setOriginId] = useState<string | null>(null);
   const [destinationId, setDestinationId] = useState<string | null>(null);
   const [moveDate, setMoveDate] = useState("");
@@ -121,47 +109,71 @@ export function Dashboard() {
   const dirty = useRef(false);
   const currencyTouched = useRef(false);
   const currencyDefaulted = useRef(false);
-  const planRef = useRef<string | null>(null);
+  const checksRef = useRef<Record<string, boolean>>({});
+
+  function applyPlan(plan: BrowserPlan) {
+    setHasPlan(true);
+    setOriginId(plan.originCityId);
+    setDestinationId(plan.destinationCityId);
+    setMoveDate(plan.moveDate ?? "");
+    setMovePrecision(plan.moveDate ? (parseMovePlan(plan.moveDate)?.precision ?? "date") : "season");
+    setGross(plan.grossAnnual == null ? "" : String(plan.grossAnnual));
+    if (plan.grossCurrency) {
+      currencyTouched.current = true;
+      setGrossCurrency(plan.grossCurrency);
+    }
+    setOffer(plan.destinationGrossAnnual == null ? "" : String(plan.destinationGrossAnnual));
+    setUseOffer(plan.useDestinationGross);
+    setRentTier(parseRentTier(plan.rentTier).tier);
+    checksRef.current = plan.checklist;
+    setChecks(plan.checklist);
+  }
 
   useEffect(() => {
     let cancelled = false;
     async function boot() {
       try {
-        const [locationResponse, exampleResponse, planResponse] = await Promise.all([
+        const [locationResponse, exampleResponse] = await Promise.all([
           fetch("/api/v1/locations"),
           fetch("/api/v1/examples"),
-          fetch("/api/v1/plans"),
         ]);
-        if (!locationResponse.ok || !exampleResponse.ok || !planResponse.ok) throw new Error("boot");
+        if (!locationResponse.ok || !exampleResponse.ok) throw new Error("boot");
         const locationBody = (await locationResponse.json()) as { countries: Country[]; currencies?: string[] };
         const exampleBody = (await exampleResponse.json()) as { examples: ExampleMove[] };
-        const planBody = (await planResponse.json()) as { plans: SavedPlan[] };
         if (cancelled) return;
         setCountries(locationBody.countries);
         if (locationBody.currencies?.length) setCurrencies(locationBody.currencies);
         setExamples(exampleBody.examples);
-        const plan = planBody.plans[0];
-        if (plan) {
-          planRef.current = plan.id;
-          setPlanId(plan.id);
-          setOriginId(plan.originCityId);
-          setDestinationId(plan.destinationCityId);
-          setMoveDate(plan.moveDate ?? "");
-          setMovePrecision(plan.moveDate ? (parseMovePlan(plan.moveDate)?.precision ?? "date") : "season");
-          setGross(plan.grossAnnual == null ? "" : String(plan.grossAnnual));
-          if (plan.grossCurrency) {
-            currencyTouched.current = true;
-            setGrossCurrency(plan.grossCurrency);
-          }
-          setOffer(plan.destinationGrossAnnual == null ? "" : String(plan.destinationGrossAnnual));
-          setUseOffer(plan.useDestinationGross);
-          setRentTier(parseRentTier(plan.rentTier).tier);
-          setChecks(plan.checklist ?? {});
-        }
+        const stored = readBrowserPlan();
+        if (stored) applyPlan(stored);
+        else await adoptServerPlan();
         hydrated.current = true;
       } catch {
         if (!cancelled) setBootError(true);
       }
+    }
+    async function adoptServerPlan() {
+      const response = await fetch("/api/v1/plans");
+      if (!response.ok) return;
+      const body = (await response.json()) as {
+        plans: Array<BrowserPlan & { id: string }>;
+      };
+      const plan = body.plans[0];
+      if (!plan || cancelled) return;
+      const copied: BrowserPlan = {
+        originCityId: plan.originCityId,
+        destinationCityId: plan.destinationCityId,
+        moveDate: plan.moveDate,
+        grossAnnual: plan.grossAnnual,
+        grossCurrency: plan.grossCurrency,
+        destinationGrossAnnual: plan.destinationGrossAnnual,
+        useDestinationGross: plan.useDestinationGross,
+        rentTier: plan.rentTier,
+        checklist: plan.checklist ?? {},
+      };
+      writeBrowserPlan(copied);
+      applyPlan(copied);
+      await fetch(`/api/v1/plans/${plan.id}`, { method: "DELETE" });
     }
     void boot();
     return () => {
@@ -223,27 +235,23 @@ export function Dashboard() {
 
   useEffect(() => {
     if (!hydrated.current || !dirty.current) return;
-    const handle = window.setTimeout(async () => {
-      const payload = {
-        originCityId: originId || null,
-        destinationCityId: destinationId || null,
+    const handle = window.setTimeout(() => {
+      const grossAnnual = gross.trim() === "" ? null : Number(gross);
+      const destinationGrossAnnual = offer.trim() === "" ? null : Number(offer);
+      const wrote = writeBrowserPlan({
+        originCityId: originId,
+        destinationCityId: destinationId,
         moveDate: moveDate || null,
-        grossAnnual: gross.trim() === "" ? null : Number(gross),
+        grossAnnual: grossAnnual != null && Number.isFinite(grossAnnual) ? grossAnnual : null,
         grossCurrency,
-        destinationGrossAnnual: offer.trim() === "" ? null : Number(offer),
+        destinationGrossAnnual:
+          destinationGrossAnnual != null && Number.isFinite(destinationGrossAnnual) ? destinationGrossAnnual : null,
         useDestinationGross: useOffer,
         rentTier,
-      };
-      const current = planRef.current;
-      const response = await fetch(current ? `/api/v1/plans/${current}` : "/api/v1/plans", {
-        method: current ? "PUT" : "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify(payload),
+        checklist: checksRef.current,
       });
-      if (!response.ok) return;
-      const body = (await response.json()) as { plan: SavedPlan };
-      planRef.current = body.plan.id;
-      setPlanId(body.plan.id);
+      if (!wrote) return;
+      setHasPlan(true);
       setSaved(true);
     }, 400);
     return () => window.clearTimeout(handle);
@@ -309,12 +317,9 @@ export function Dashboard() {
     });
   }
 
-  async function resetPlan() {
-    if (planRef.current) {
-      await fetch(`/api/v1/plans/${planRef.current}`, { method: "DELETE" });
-    }
-    planRef.current = null;
-    setPlanId(null);
+  function resetPlan() {
+    clearBrowserPlan();
+    setHasPlan(false);
     setOriginId(null);
     setDestinationId(null);
     setMoveDate("");
@@ -324,40 +329,33 @@ export function Dashboard() {
     setOffer("");
     setUseOffer(false);
     setRentTier("rent_condo_1");
+    checksRef.current = {};
     setChecks({});
     setEstimate(null);
     setSaved(false);
     dirty.current = false;
   }
 
-  async function toggleItem(item: ChecklistView, done: boolean) {
-    setChecks((current) => ({ ...current, [item.id]: done }));
-    let id = planRef.current;
-    if (!id) {
-      dirty.current = true;
-      const response = await fetch("/api/v1/plans", {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({
-          originCityId: originId,
-          destinationCityId: destinationId,
-          moveDate: moveDate || null,
-          grossAnnual: gross.trim() === "" ? null : Number(gross),
-          grossCurrency,
-          rentTier,
-        }),
-      });
-      if (!response.ok) return;
-      const body = (await response.json()) as { plan: SavedPlan };
-      id = body.plan.id;
-      planRef.current = id;
-      setPlanId(id);
-    }
-    await fetch(`/api/v1/plans/${id}/checklist`, {
-      method: "PUT",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ itemId: item.id, done }),
+  function toggleItem(item: ChecklistView, done: boolean) {
+    const checklist = { ...checksRef.current, [item.id]: done };
+    if (!done) delete checklist[item.id];
+    checksRef.current = checklist;
+    setChecks(checklist);
+    const grossAnnual = gross.trim() === "" ? null : Number(gross);
+    const destinationGrossAnnual = offer.trim() === "" ? null : Number(offer);
+    const wrote = writeBrowserPlan({
+      originCityId: originId,
+      destinationCityId: destinationId,
+      moveDate: moveDate || null,
+      grossAnnual: grossAnnual != null && Number.isFinite(grossAnnual) ? grossAnnual : null,
+      grossCurrency,
+      destinationGrossAnnual:
+        destinationGrossAnnual != null && Number.isFinite(destinationGrossAnnual) ? destinationGrossAnnual : null,
+      useDestinationGross: useOffer,
+      rentTier,
+      checklist,
     });
+    if (wrote) setHasPlan(true);
   }
 
   const countdown = moveCountdown(moveDate);
@@ -462,8 +460,8 @@ export function Dashboard() {
           <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">{t("places.kicker")}</p>
           <div className="mt-2 flex flex-wrap items-end justify-between gap-3">
             <h2 className="font-display text-4xl tracking-tight">{t("places.title")}</h2>
-            {planId ? (
-              <Button variant="outline" onClick={() => void resetPlan()}>
+            {hasPlan ? (
+              <Button variant="outline" onClick={resetPlan}>
                 {t("states.reset")}
               </Button>
             ) : null}
