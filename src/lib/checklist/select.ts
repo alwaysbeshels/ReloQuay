@@ -1,5 +1,4 @@
-import fs from "node:fs";
-import path from "node:path";
+import { catalog } from "@/lib/data/catalog";
 import type { ChecklistItem, ChecklistLink, ChecklistView, ChecklistWhen } from "@/lib/types";
 
 export type PlaceRef = { countryCode: string; divisionCode: string };
@@ -13,17 +12,14 @@ let itemsCache: ChecklistItem[] | null = null;
 let portalCache: PortalBook | null = null;
 
 export function loadChecklistItems(): ChecklistItem[] {
-  if (itemsCache && process.env.NODE_ENV !== "development") return itemsCache;
-  const file = path.join(process.cwd(), "data", "checklists", "items.json");
-  const parsed = JSON.parse(fs.readFileSync(file, "utf8")) as { items: ChecklistItem[] };
-  itemsCache = parsed.items;
+  if (itemsCache) return itemsCache;
+  itemsCache = catalog.checklist;
   return itemsCache;
 }
 
 function loadPortals(): PortalBook {
-  if (portalCache && process.env.NODE_ENV !== "development") return portalCache;
-  const file = path.join(process.cwd(), "data", "checklists", "portals.json");
-  portalCache = JSON.parse(fs.readFileSync(file, "utf8")) as PortalBook;
+  if (portalCache) return portalCache;
+  portalCache = catalog.portals;
   return portalCache;
 }
 

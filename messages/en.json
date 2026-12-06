@@ -153,7 +153,7 @@
   "footer": {
     "disclaimer": "ReloQuay is a planning tool. It is not tax, legal, or immigration advice. Lines marked sample or simplified are not official measurements.",
     "local": "The move stays in this browser.",
-    "extension": "A separate job tracker can read this move. The contract is in the README."
+    "extension": "Job applications stay outside this site."
   },
   "states": {
     "loading": "Loading places…",

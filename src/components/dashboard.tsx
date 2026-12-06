@@ -10,6 +10,9 @@ import { Label } from "@/components/ui/label";
 import { LocationField } from "@/components/location-field";
 import { Link } from "@/i18n/navigation";
 import { clearBrowserPlan, readBrowserPlan, writeBrowserPlan, type BrowserPlan } from "@/lib/browser-plan";
+import { buildEstimate, loadExamples } from "@/lib/estimate";
+import { listCurrencyCodes } from "@/lib/fx/fx";
+import { loadCountries } from "@/lib/locations/load";
 import { formatDay, formatMoney, formatNumber, formatPercent, intlLocale } from "@/lib/format";
 import { BEDROOM_COUNTS, HOUSING_FORMS, parseRentTier, type RentTier } from "@/lib/housing";
 import { encodeMovePlan, moveCountdown, parseMovePlan, SEASONS, type MovePrecision, type Season } from "@/lib/move";
@@ -130,55 +133,17 @@ export function Dashboard() {
   }
 
   useEffect(() => {
-    let cancelled = false;
-    async function boot() {
-      try {
-        const [locationResponse, exampleResponse] = await Promise.all([
-          fetch("/api/v1/locations"),
-          fetch("/api/v1/examples"),
-        ]);
-        if (!locationResponse.ok || !exampleResponse.ok) throw new Error("boot");
-        const locationBody = (await locationResponse.json()) as { countries: Country[]; currencies?: string[] };
-        const exampleBody = (await exampleResponse.json()) as { examples: ExampleMove[] };
-        if (cancelled) return;
-        setCountries(locationBody.countries);
-        if (locationBody.currencies?.length) setCurrencies(locationBody.currencies);
-        setExamples(exampleBody.examples);
-        const stored = readBrowserPlan();
-        if (stored) applyPlan(stored);
-        else await adoptServerPlan();
-        hydrated.current = true;
-      } catch {
-        if (!cancelled) setBootError(true);
-      }
+    try {
+      setCountries(loadCountries());
+      const currencies = listCurrencyCodes();
+      if (currencies.length) setCurrencies(currencies);
+      setExamples(loadExamples());
+      const stored = readBrowserPlan();
+      if (stored) applyPlan(stored);
+      hydrated.current = true;
+    } catch {
+      setBootError(true);
     }
-    async function adoptServerPlan() {
-      const response = await fetch("/api/v1/plans");
-      if (!response.ok) return;
-      const body = (await response.json()) as {
-        plans: Array<BrowserPlan & { id: string }>;
-      };
-      const plan = body.plans[0];
-      if (!plan || cancelled) return;
-      const copied: BrowserPlan = {
-        originCityId: plan.originCityId,
-        destinationCityId: plan.destinationCityId,
-        moveDate: plan.moveDate,
-        grossAnnual: plan.grossAnnual,
-        grossCurrency: plan.grossCurrency,
-        destinationGrossAnnual: plan.destinationGrossAnnual,
-        useDestinationGross: plan.useDestinationGross,
-        rentTier: plan.rentTier,
-        checklist: plan.checklist ?? {},
-      };
-      writeBrowserPlan(copied);
-      applyPlan(copied);
-      await fetch(`/api/v1/plans/${plan.id}`, { method: "DELETE" });
-    }
-    void boot();
-    return () => {
-      cancelled = true;
-    };
   }, []);
 
   useEffect(() => {
@@ -204,23 +169,18 @@ export function Dashboard() {
       try {
         const grossAnnual = gross.trim() === "" ? null : Number(gross);
         const destinationGrossAnnual = offer.trim() === "" ? null : Number(offer);
-        const response = await fetch("/api/v1/estimate", {
-          method: "POST",
-          headers: { "content-type": "application/json" },
-          body: JSON.stringify({
-            originCityId: originId,
-            destinationCityId: destinationId,
-            grossCurrency,
-            grossAnnual: grossAnnual != null && Number.isFinite(grossAnnual) ? grossAnnual : null,
-            destinationGrossAnnual:
-              destinationGrossAnnual != null && Number.isFinite(destinationGrossAnnual) ? destinationGrossAnnual : null,
-            useDestinationGross: useOffer,
-            rentTier,
-          }),
+        const next = await buildEstimate({
+          originCityId: originId,
+          destinationCityId: destinationId,
+          grossCurrency,
+          grossAnnual: grossAnnual != null && Number.isFinite(grossAnnual) ? grossAnnual : null,
+          destinationGrossAnnual:
+            destinationGrossAnnual != null && Number.isFinite(destinationGrossAnnual) ? destinationGrossAnnual : null,
+          useDestinationGross: useOffer,
+          rentTier,
         });
-        if (!response.ok) throw new Error("estimate");
         if (cancelled) return;
-        setEstimate((await response.json()) as EstimateResponse);
+        setEstimate(next);
       } catch {
         if (!cancelled) setEstimateError(true);
       } finally {

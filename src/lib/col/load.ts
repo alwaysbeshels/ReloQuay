@@ -1,9 +1,7 @@
-import fs from "node:fs";
-import path from "node:path";
+import { catalog } from "@/lib/data/catalog";
 import { RENT_TIERS, parseRentTier, rentLabel } from "@/lib/housing";
 import type { ColItem, ColSnapshot, Localized, SourceRef } from "@/lib/types";
 
-const dir = path.join(process.cwd(), "data", "col");
 const BENCHMARK_SOURCE = "wb-price-level";
 
 const BASELINE_LABELS: Record<string, Localized> = {
@@ -25,13 +23,8 @@ type BenchmarkFile = {
 let benchmarkCache: BenchmarkFile | null = null;
 
 function loadBenchmarks(): BenchmarkFile | null {
-  if (benchmarkCache && process.env.NODE_ENV !== "development") return benchmarkCache;
-  const file = path.join(dir, "benchmarks.json");
-  if (!fs.existsSync(file)) {
-    benchmarkCache = null;
-    return null;
-  }
-  benchmarkCache = JSON.parse(fs.readFileSync(file, "utf8")) as BenchmarkFile;
+  if (benchmarkCache) return benchmarkCache;
+  benchmarkCache = catalog.benchmarks;
   return benchmarkCache;
 }
 
@@ -97,9 +90,7 @@ export const seedFileProvider: CostOfLivingProvider = {
   id: "seed-files",
   getSnapshot(cityId: string): ColSnapshot | null {
     if (cityId === "benchmarks" || cityId.startsWith("_")) return null;
-    const file = path.join(dir, `${cityId}.json`);
-    if (!fs.existsSync(file)) return null;
-    return JSON.parse(fs.readFileSync(file, "utf8")) as ColSnapshot;
+    return catalog.col[cityId] ?? null;
   },
 };
 

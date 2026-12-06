@@ -1,6 +1,5 @@
-import fs from "node:fs";
-import path from "node:path";
 import { getColSnapshot, sourceById } from "@/lib/col/load";
+import { catalog } from "@/lib/data/catalog";
 import { withElectricity } from "@/lib/col/power";
 import { selectChecklist } from "@/lib/checklist/select";
 import { getFxQuote, loadFallbackBook } from "@/lib/fx/fx";
@@ -42,8 +41,7 @@ const REQUIRED_LABELS: Record<(typeof REQUIRED_BASELINE)[number], Localized> = {
 const OPTIONAL_BASELINE = ["transport_pass", "groceries"] as const;
 
 export function loadExamples(): ExampleMove[] {
-  const file = path.join(process.cwd(), "data", "examples.json");
-  return JSON.parse(fs.readFileSync(file, "utf8")) as ExampleMove[];
+  return catalog.examples;
 }
 
 function placeLabel(cityName: Localized, divisionName: Localized, countryName: Localized): Localized {

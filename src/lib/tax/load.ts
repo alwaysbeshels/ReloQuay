@@ -1,8 +1,5 @@
-import fs from "node:fs";
-import path from "node:path";
+import { catalog } from "@/lib/data/catalog";
 import type { DivisionIncomeTax, Gap, TaxRuleset } from "@/lib/types";
-
-const dataRoot = path.join(process.cwd(), "data", "tax");
 
 let cache: Map<number, TaxRuleset[]> | null = null;
 
@@ -10,28 +7,19 @@ export function loadTaxYear(year: number): TaxRuleset[] {
   if (!cache) cache = new Map();
   const hit = cache.get(year);
   if (hit) return hit;
-  const dir = path.join(dataRoot, String(year));
-  if (!fs.existsSync(dir)) {
-    cache.set(year, []);
-    return [];
-  }
-  const rulesets: TaxRuleset[] = [];
-  for (const file of fs.readdirSync(dir).filter((name) => name.endsWith(".json") && !name.startsWith("_"))) {
-    const raw = fs.readFileSync(path.join(dir, file), "utf8");
-    const parsed = JSON.parse(raw) as TaxRuleset;
-    if (!parsed.profiles?.single) {
-      throw new Error(`Tax ruleset ${file} is missing profiles.single`);
+  const files = catalog.taxYears[String(year)];
+  const rulesets = files ? Object.values(files) : [];
+  for (const ruleset of rulesets) {
+    if (!ruleset.profiles?.single) {
+      throw new Error(`Tax ruleset ${ruleset.id ?? ruleset.countryCode} is missing profiles.single`);
     }
-    rulesets.push(parsed);
   }
   cache.set(year, rulesets);
   return rulesets;
 }
 
 export function defaultTaxYear(): number {
-  const indexPath = path.join(dataRoot, "index.json");
-  const parsed = JSON.parse(fs.readFileSync(indexPath, "utf8")) as { defaultTaxYear: number };
-  return parsed.defaultTaxYear;
+  return catalog.taxIndex.defaultTaxYear;
 }
 
 export function resolveRulesets(

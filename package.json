@@ -7,9 +7,10 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "next dev --turbopack --port 4327 --hostname 0.0.0.0",
-    "build": "next build",
+    "dev": "node scripts/build-catalog.mjs && next dev --turbopack --port 4327 --hostname 0.0.0.0",
+    "build": "node scripts/build-catalog.mjs && next build && node scripts/copy-default-locale.mjs",
     "start": "next start --port 4327 --hostname 0.0.0.0",
+    "pretest": "node scripts/build-catalog.mjs",
     "lint": "eslint",
     "test": "vitest run"
   },

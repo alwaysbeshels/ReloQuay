@@ -153,7 +153,7 @@
   "footer": {
     "disclaimer": "ReloQuay est un outil de planification. Ce n'est pas un avis fiscal, juridique ou d'immigration. Les lignes marquées « exemple » ou « simplifié » ne sont pas des mesures officielles.",
     "local": "Le trajet reste dans ce navigateur.",
-    "extension": "Un suivi de candidatures séparé peut lire ce trajet. Le contrat est dans le README."
+    "extension": "Les candidatures restent en dehors de ce site."
   },
   "states": {
     "loading": "Chargement des lieux…",

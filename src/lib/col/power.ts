@@ -1,5 +1,4 @@
-import fs from "node:fs";
-import path from "node:path";
+import { catalog } from "@/lib/data/catalog";
 import { loadFallbackBook } from "@/lib/fx/fx";
 import { parseRentTier, type RentTier } from "@/lib/housing";
 import { placeFacts } from "@/lib/places/facts";
@@ -34,9 +33,8 @@ type PriceFile = {
 let priceFile: PriceFile | null = null;
 
 function loadPrices(): PriceFile {
-  if (priceFile && process.env.NODE_ENV !== "development") return priceFile;
-  const file = path.join(process.cwd(), "data", "col", "electricity-prices.json");
-  priceFile = JSON.parse(fs.readFileSync(file, "utf8")) as PriceFile;
+  if (priceFile) return priceFile;
+  priceFile = catalog.electricity;
   return priceFile;
 }
 

@@ -1,11 +1,10 @@
-import fs from "node:fs";
-import path from "node:path";
+import { catalog } from "@/lib/data/catalog";
 import type { FxQuote } from "@/lib/types";
 
 type RateBook = { asOf: string; rates: Record<string, number>; provider: string };
 
-const fallbackPath = path.join(process.cwd(), "data", "fx", "fallback.json");
 const liveUrl = "https://latest.currency-api.pages.dev/v1/currencies/usd.min.json";
+const CACHE_KEY = "reloquay.fx";
 
 let memory: RateBook | null = null;
 
@@ -14,12 +13,7 @@ export function listCurrencyCodes(): string[] {
 }
 
 export function loadFallbackBook(): RateBook {
-  const parsed = JSON.parse(fs.readFileSync(fallbackPath, "utf8")) as {
-    asOf: string;
-    source: string;
-    rates: Record<string, number>;
-  };
-  return { asOf: parsed.asOf, rates: parsed.rates, provider: parsed.source };
+  return { asOf: catalog.fx.asOf, rates: catalog.fx.rates, provider: catalog.fx.source };
 }
 
 export function crossRate(rates: Record<string, number>, from: string, to: string): number {
@@ -31,29 +25,25 @@ export function crossRate(rates: Record<string, number>, from: string, to: strin
   return quote / base;
 }
 
-async function readCache(asOf: string): Promise<RateBook | null> {
+function readCache(day: string): RateBook | null {
+  if (typeof localStorage === "undefined") return null;
   try {
-    const { getDb } = await import("@/lib/db");
-    const row = getDb()
-      .prepare("SELECT payload FROM fx_cache WHERE as_of = ?")
-      .get(asOf) as { payload: string } | undefined;
-    if (!row) return null;
-    return JSON.parse(row.payload) as RateBook;
+    const raw = localStorage.getItem(CACHE_KEY);
+    if (!raw) return null;
+    const stored = JSON.parse(raw) as { day: string; book: RateBook };
+    if (stored.day !== day) return null;
+    return stored.book;
   } catch {
     return null;
   }
 }
 
-async function writeCache(book: RateBook): Promise<void> {
+function writeCache(day: string, book: RateBook): void {
+  if (typeof localStorage === "undefined") return;
   try {
-    const { getDb } = await import("@/lib/db");
-    getDb()
-      .prepare(
-        "INSERT INTO fx_cache (as_of, payload, fetched_at) VALUES (?, ?, ?) ON CONFLICT(as_of) DO UPDATE SET payload = excluded.payload, fetched_at = excluded.fetched_at",
-      )
-      .run(book.asOf, JSON.stringify(book), new Date().toISOString());
+    localStorage.setItem(CACHE_KEY, JSON.stringify({ day, book }));
   } catch {
-    // The estimate still works from memory or the fallback file.
+    // The estimate still works from memory or the bundled fallback.
   }
 }
 
@@ -78,7 +68,7 @@ async function fetchLive(): Promise<RateBook | null> {
       provider: "fawazahmed0/currency-api",
     };
     memory = book;
-    await writeCache(book);
+    writeCache(new Date().toISOString().slice(0, 10), book);
     return book;
   } catch {
     return null;
@@ -121,7 +111,7 @@ export async function getFxQuote(from: string, to: string): Promise<FxQuote> {
     };
   }
 
-  const cached = await readCache(today);
+  const cached = readCache(today);
   if (cached?.rates[from] && cached.rates[to]) {
     memory = cached;
     return {

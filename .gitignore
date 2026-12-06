@@ -42,3 +42,6 @@ next-env.d.ts
 
 # local plans and cached exchange rates
 /data/runtime
+
+# bundled reference data, rebuilt by scripts/build-catalog.mjs
+/src/generated

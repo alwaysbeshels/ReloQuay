@@ -10,7 +10,7 @@ This is not a tax return, and it is not tax, legal, or immigration advice.
 
 ## Run it locally
 
-Node.js 22 or newer. SQLite ships with Node, so nothing native has to compile.
+Node.js 22 or newer.
 
 ```bash
 npm install && npm run dev
@@ -18,19 +18,25 @@ npm install && npm run dev
 
 The app listens on [http://127.0.0.1:4327](http://127.0.0.1:4327).
 
+## GitHub Pages
+
+`npm run build` writes a static site to `out/`. The calculations (tax, cost of living, paperwork, exchange rates) run in the browser: the files under `data/` are bundled into the page. GitHub Pages publishes that folder at [https://alwaysbeshels.github.io/ReloQuay/](https://alwaysbeshels.github.io/ReloQuay/). The account site, [https://alwaysbeshels.github.io/](https://alwaysbeshels.github.io/), comes from a different repository and is left as it is.
+
+`.github/workflows/pages.yml` runs the tests, builds with the `/ReloQuay` prefix, and deploys.
+
 | Command | What it does |
 | --- | --- |
 | `npm test` | Tax engine, the place hierarchy, and both example moves |
 | `npm run lint` | ESLint |
 | `npm run build` | Production build |
 
-No account and no API key. Exchange rates come from a public feed; if it does not answer, `data/fx/fallback.json` (rates of 29 November 2026) is used. The current move (cities, salary, date, checked boxes) stays in the browser, under the key `reloquay.plan`. Another visitor has their own.
+No account and no API key. Exchange rates come from a public feed; if it does not answer, `data/fx/fallback.json` (rates of 29 November 2026) is used. The current move (cities, salary, date, checked boxes) stays in the browser, under the key `reloquay.plan`. Another visitor has their own. A rate downloaded today stays in that browser too.
 
 ## Stack
 
-Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS 4, shadcn/ui, next-intl, Vitest, and SQLite through `node:sqlite`.
+Next.js 15 (App Router, static export), React 19, TypeScript, Tailwind CSS 4, shadcn/ui, next-intl, Vitest.
 
-Reference data stays as JSON under `data/`. It can be read, diffed, and extended without a migration. SQLite only holds today's FX cache, in `data/runtime/reloquay.db`, which is not committed. No Docker. `npm install && npm run dev` is the setup.
+Reference data stays as JSON under `data/`. It can be read, diffed, and extended without a migration. `scripts/build-catalog.mjs` bundles it for the browser. No Docker. `npm install && npm run dev` is the setup.
 
 ## Architecture
 
@@ -38,56 +44,48 @@ Reference data stays as JSON under `data/`. It can be read, diffed, and extended
 flowchart LR
   subgraph browser
     UI[Dashboard FR / EN]
-  end
-  subgraph next [Next.js]
-    API["/api/v1"]
     Engine[Tax engine]
     Places[Places]
     Baskets[Cost of living]
     FX[FX]
     List[Checklist]
   end
-  subgraph files [data/]
+  subgraph files [bundled data/]
     Tax[tax/year/*.json]
     Loc[locations/*.json]
     Col[col/*.json]
     Check[checklists/items.json]
     Rates[fx/fallback.json]
   end
-  DB[(Local SQLite)]
   Live[Public FX feed]
 
-  UI --> API
-  API --> Engine
-  API --> Places
-  API --> Baskets
-  API --> FX
-  API --> List
+  UI --> Engine
+  UI --> Places
+  UI --> Baskets
+  UI --> FX
+  UI --> List
   Engine --> Tax
   Places --> Loc
   Baskets --> Col
   List --> Check
   FX --> Live
   FX --> Rates
-  API --> DB
 ```
 
-An estimate always takes the same path.
+An estimate always takes the same path, inside the page.
 
 ```mermaid
 sequenceDiagram
   participant UI
-  participant API as POST /api/v1/estimate
   participant Places
   participant FX
   participant Tax
   participant Basket
-  UI->>API: cities, gross, rent tier
-  API->>Places: city → division → country
-  API->>FX: origin currency to destination currency
-  API->>Tax: country rules, then division rules
-  API->>Basket: snapshot for each city
-  API-->>UI: take-home, sourced lines, checklist, data gaps
+  UI->>Places: city → division → country
+  UI->>FX: origin currency to destination currency
+  UI->>Tax: country rules, then division rules
+  UI->>Basket: snapshot for each city
+  UI->>UI: take-home, sourced lines, checklist, data gaps
 ```
 
 Tax is not hardcoded per country. The engine applies, in this order, whatever the files declare:
@@ -112,19 +110,7 @@ A country with no personal income tax, such as the UAE, says so in the file (`di
 
 ## Boundary for a job-application tracker
 
-ReloQuay does not store applications, interviews, or resumes. The dashboard move lives in the browser. Another project can still read a plan stored on the machine through the API:
-
-- `GET /api/v1/extension` describes the contract (version 1, read-only).
-- `GET /api/v1/relocation-context?planId=` returns the cities, the date, the gross amounts, and take-home.
-
-The types live in `src/lib/extensions/job-tracker.ts`. A tracker should depend on that module and these routes, not on the UI.
-
-```mermaid
-flowchart LR
-  ReloQuay[ReloQuay]
-  Tracker[Job tracker, separate repository]
-  ReloQuay -->|GET /api/v1/relocation-context| Tracker
-```
+ReloQuay does not store applications, interviews, or resumes. The dashboard move stays in the browser. The published site has no API: GitHub Pages does not run a server. The types sketched for a separate tracker live in `src/lib/extensions/job-tracker.ts`.
 
 ## Data model
 

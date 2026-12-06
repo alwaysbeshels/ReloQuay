@@ -1,5 +1,4 @@
-import fs from "node:fs";
-import path from "node:path";
+import { catalog } from "@/lib/data/catalog";
 import type { PlaceClimate, SeasonTemperatures } from "@/lib/types";
 
 type FactRow = {
@@ -11,18 +10,8 @@ type FactFile = {
   cities: Record<string, FactRow>;
 };
 
-const file = path.join(process.cwd(), "data", "places", "facts.json");
-
-let cache: FactFile | null = null;
-
 function loadFacts(): FactFile {
-  if (cache && process.env.NODE_ENV !== "development") return cache;
-  if (!fs.existsSync(file)) {
-    cache = { cities: {} };
-    return cache;
-  }
-  cache = JSON.parse(fs.readFileSync(file, "utf8")) as FactFile;
-  return cache;
+  return catalog.facts;
 }
 
 function temperatures(value: SeasonTemperatures | undefined): SeasonTemperatures | null {

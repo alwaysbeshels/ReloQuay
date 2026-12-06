@@ -10,7 +10,7 @@ Ce n'est pas une déclaration de revenus, ni un avis fiscal, juridique ou d'immi
 
 ## Lancer en local
 
-Il faut Node.js 22 ou plus récent (SQLite est fourni par Node, sans compilation native).
+Il faut Node.js 22 ou plus récent.
 
 ```bash
 npm install && npm run dev
@@ -18,19 +18,25 @@ npm install && npm run dev
 
 L'application écoute sur [http://127.0.0.1:4327](http://127.0.0.1:4327).
 
+## GitHub Pages
+
+`npm run build` produit un site statique dans `out/`. Le calcul (impôt, coût de la vie, démarches, taux de change) tourne dans le navigateur : les données de `data/` sont empaquetées avec la page. GitHub Pages publie ce dossier à [https://alwaysbeshels.github.io/ReloQuay/](https://alwaysbeshels.github.io/ReloQuay/). Le site du compte, [https://alwaysbeshels.github.io/](https://alwaysbeshels.github.io/), vient d'un autre dépôt et n'est pas remplacé.
+
+Le flux `.github/workflows/pages.yml` lance les tests, construit avec le préfixe `/ReloQuay`, puis déploie.
+
 | Commande | Rôle |
 | --- | --- |
 | `npm test` | Moteur d'impôt, hiérarchie des lieux, les deux trajets d'exemple |
 | `npm run lint` | ESLint |
 | `npm run build` | Build de production |
 
-Aucun compte, aucune clé d'API. Les taux de change viennent d'un flux public ; s'il ne répond pas, le fichier `data/fx/fallback.json` (cours du 29 novembre 2026) prend le relais. Le trajet en cours (villes, salaire, date, cases cochées) reste dans le navigateur, sous la clé `reloquay.plan`. Un autre visiteur a le sien.
+Aucun compte, aucune clé d'API. Les taux de change viennent d'un flux public ; s'il ne répond pas, le fichier `data/fx/fallback.json` (cours du 29 novembre 2026) prend le relais. Le trajet en cours (villes, salaire, date, cases cochées) reste dans le navigateur, sous la clé `reloquay.plan`. Un autre visiteur a le sien. Le taux du jour, s'il a pu être téléchargé, reste aussi dans ce navigateur.
 
 ## Pile
 
-Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS 4, shadcn/ui, next-intl, Vitest, et SQLite via `node:sqlite`.
+Next.js 15 (App Router, export statique), React 19, TypeScript, Tailwind CSS 4, shadcn/ui, next-intl, Vitest.
 
-Les données de référence restent des fichiers JSON dans `data/`. On les relit, on les diff, on en ajoute un sans migration. SQLite ne garde que le cache de change du jour, dans `data/runtime/reloquay.db`, qui n'est pas versionné. Pas de Docker : `npm install && npm run dev` suffit.
+Les données de référence restent des fichiers JSON dans `data/`. On les relit, on les diff, on en ajoute un sans migration. `scripts/build-catalog.mjs` les regroupe pour le navigateur. Pas de Docker : `npm install && npm run dev` suffit.
 
 ## Architecture
 
@@ -38,56 +44,48 @@ Les données de référence restent des fichiers JSON dans `data/`. On les relit
 flowchart LR
   subgraph navigateur
     UI[Tableau FR / EN]
-  end
-  subgraph next [Next.js]
-    API["/api/v1"]
     Moteur[Moteur d'impôt]
     Lieux[Lieux]
     Paniers[Coût de la vie]
     FX[Change]
     Liste[Liste de démarches]
   end
-  subgraph fichiers [data/]
+  subgraph fichiers [data/ empaqueté]
     Tax[tax/année/*.json]
     Loc[locations/*.json]
     Col[col/*.json]
     Check[checklists/items.json]
     Rates[fx/fallback.json]
   end
-  DB[(SQLite local)]
   Live[Flux de change public]
 
-  UI --> API
-  API --> Moteur
-  API --> Lieux
-  API --> Paniers
-  API --> FX
-  API --> Liste
+  UI --> Moteur
+  UI --> Lieux
+  UI --> Paniers
+  UI --> FX
+  UI --> Liste
   Moteur --> Tax
   Lieux --> Loc
   Paniers --> Col
   Liste --> Check
   FX --> Live
   FX --> Rates
-  API --> DB
 ```
 
-Un estimé suit toujours le même chemin.
+Un estimé suit toujours le même chemin, dans la page.
 
 ```mermaid
 sequenceDiagram
   participant UI
-  participant API as POST /api/v1/estimate
   participant Lieux
   participant FX
   participant Impôt
   participant Panier
-  UI->>API: villes, brut, palier de loyer
-  API->>Lieux: ville → division → pays
-  API->>FX: devise d'origine vers devise d'arrivée
-  API->>Impôt: règles du pays, puis de la division
-  API->>Panier: instantané de chaque ville
-  API-->>UI: net, lignes sourcées, liste, trous de données
+  UI->>Lieux: ville → division → pays
+  UI->>FX: devise d'origine vers devise d'arrivée
+  UI->>Impôt: règles du pays, puis de la division
+  UI->>Panier: instantané de chaque ville
+  UI->>UI: net, lignes sourcées, liste, trous de données
 ```
 
 L'impôt n'est pas codé par pays. Le moteur applique, dans cet ordre, ce que les fichiers déclarent :
@@ -112,19 +110,7 @@ Un pays sans impôt sur le revenu, comme les Émirats, le dit dans le fichier (`
 
 ## Frontière pour un suivi de candidatures
 
-ReloQuay ne stocke ni candidatures, ni entretiens, ni CV. Le trajet du tableau est dans le navigateur. Un autre projet peut encore lire un plan posé sur la machine par l'API :
-
-- `GET /api/v1/extension` décrit le contrat (version 1, lecture seule).
-- `GET /api/v1/relocation-context?planId=` renvoie les villes, la date, les bruts et les nets.
-
-Les types vivent dans `src/lib/extensions/job-tracker.ts`. Le suivi dépend de ce module et de ces routes, pas des composants.
-
-```mermaid
-flowchart LR
-  ReloQuay[ReloQuay]
-  Tracker[Suivi de candidatures, autre dépôt]
-  ReloQuay -->|GET /api/v1/relocation-context| Tracker
-```
+ReloQuay ne stocke ni candidatures, ni entretiens, ni CV. Le trajet du tableau reste dans le navigateur. Le site publié n'a pas d'API : GitHub Pages ne fait pas tourner de serveur. Les types prévus pour un suivi séparé vivent dans `src/lib/extensions/job-tracker.ts`.
 
 ## Modèle de données
 
